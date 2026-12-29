@@ -1,0 +1,6 @@
+lang,signal,tokens_ge_1.0_B,tokens_ge_1.5_B,tokens_ge_2.0_B,tokens_ge_2.5_B,tokens_ge_3.0_B,total_B
+nob_Latn,bsc-edu,20.52,12.50,7.50,3.68,0.64,32.42
+nob_Latn,finepdfs-edu,15.22,4.75,2.37,1.25,0.58,32.42
+nno_Latn,bsc-edu,0.93,0.52,0.26,0.08,0.01,1.23
+nno_Latn,finepdfs-edu,0.94,0.26,0.13,0.06,0.03,1.23
+eng_Latn,bsc-edu,2.46,1.69,0.99,0.39,0.04,3.43

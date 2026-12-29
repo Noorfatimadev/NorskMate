@@ -1,0 +1,363 @@
+experiment,bench,run,step,raw_task,task,prompt,metric,score,stderr
+main,nocola,m4-1b-5b,,nocola_zero,NoCoLA,–,acc,88.4963073570362,0.10134714453560029
+main,nocola,tnn-7b-cd2-76506,76506.0,nocola_zero,NoCoLA,–,acc,89.10771217563259,0.09895722508023183
+main,nocola,tnn-7b-final-58937,58937.0,nocola_zero,NoCoLA,–,acc,89.26611243391581,0.09832232486797028
+main,nocola,tnn-7b-it0030560,30560.0,nocola_zero,NoCoLA,–,acc,88.7606440937891,0.10032547896548294
+main,nocola,tnn-7b-it0035144,35144.0,nocola_zero,NoCoLA,–,acc,88.33185358569756,0.10197410782669215
+main,nocola,tnn-7b-it0037054,37054.0,nocola_zero,NoCoLA,–,acc,88.88978570563783,0.0998199745515546
+main,nocola,tnn-7b-it0038964,38964.0,nocola_zero,NoCoLA,–,acc,88.7606440937891,0.10032547896548294
+main,nocola,tnn-7b-it0040874,40874.0,nocola_zero,NoCoLA,–,acc,88.60930626740385,0.10091252266187509
+main,nocola,tnn-7b-it0042784,42784.0,nocola_zero,NoCoLA,–,acc,88.60224383550587,0.10093977874554864
+main,nocola,tnn-7b-it0044694,44694.0,nocola_zero,NoCoLA,–,acc,88.20170305500625,0.10246568648379134
+main,nocola,tnn-7b-it0048514,48514.0,nocola_zero,NoCoLA,–,acc,88.60224383550587,0.10093977874554864
+main,nocola,tnn-7b-it0050424,50424.0,nocola_zero,NoCoLA,–,acc,88.86355381573107,0.09992299839249376
+main,nocola,tnn-7b-it0052334,52334.0,nocola_zero,NoCoLA,–,acc,88.67791274869849,0.1006471049543981
+main,nocola,tnn-7b-it0053098,53098.0,nocola_zero,NoCoLA,–,acc,88.5951814036079,0.10096702248730059
+main,nocola,tnn-7b-it0053480,53480.0,nocola_zero,NoCoLA,–,acc,89.03002542475484,0.09926619303969081
+main,nocola,tnn-7b-it0053862,53862.0,nocola_zero,NoCoLA,–,acc,88.8655716534162,0.09991507972001781
+main,nocola,tnn-7b-it0054244,54244.0,nocola_zero,NoCoLA,–,acc,88.97655272609872,0.09947794606044728
+main,nocola,tnn-7b-it0054626,54626.0,nocola_zero,NoCoLA,–,acc,89.0280075870697,0.09927419719626354
+main,nocola,tnn-7b-it0055008,55008.0,nocola_zero,NoCoLA,–,acc,88.93821381008111,0.0996293137292859
+main,nocola,tnn-7b-it0055390,55390.0,nocola_zero,NoCoLA,–,acc,89.25602324549014,0.0983629633122998
+main,nocola,tnn-7b-it0055772,55772.0,nocola_zero,NoCoLA,–,acc,89.09358731183663,0.09901351852676404
+main,nocola,tnn-7b-it0056154,56154.0,nocola_zero,NoCoLA,–,acc,89.11679244521571,0.09892100877404403
+main,nocola,tnn-7b-it0056536,56536.0,nocola_zero,NoCoLA,–,acc,88.93922272892368,0.09962533522314948
+main,nocola,tnn-7b-it0056918,56918.0,nocola_zero,NoCoLA,–,acc,89.02598974938456,0.09928220029376657
+main,nocola,tnn-7b-it0057300,57300.0,nocola_zero,NoCoLA,–,acc,89.31252270067395,0.09813503647905238
+main,nocola,tnn-7b-it0057682,57682.0,nocola_zero,NoCoLA,–,acc,89.21465757294483,0.0985292967184201
+main,nocola,tnn-7b-it0058064,58064.0,nocola_zero,NoCoLA,–,acc,89.24593405706445,0.09840357453720125
+main,nocola,tnn-7b-it0058446,58446.0,nocola_zero,NoCoLA,–,acc,89.21768432947253,0.09851714144600865
+main,nocola,tnn-7b-it0058828,58828.0,nocola_zero,NoCoLA,–,acc,89.26712135275838,0.09831825952516951
+main,nocola,tnn-7b-pretrain-52937,52937.0,nocola_zero,NoCoLA,–,acc,89.01892731748659,0.09931020279854942
+main,noreval-1.1,m4-1b-5b,,ncb,NCB,–,acc,83.45238095238095,1.28293939939616
+main,noreval-1.1,m4-1b-5b,,norcommonsenseqa_nob_p0,NorCommonsenseQA nob,p0,acc,35.47094188376754,1.5151877282404882
+main,noreval-1.1,m4-1b-5b,,norcommonsenseqa_nno_p0,NorCommonsenseQA nno,p0,acc,27.368421052631582,4.59857937631926
+main,noreval-1.1,m4-1b-5b,,noropenbookqa_nob_p0,NorOpenBookQA nob,p0,acc,35.56149732620321,2.478610719867102
+main,noreval-1.1,m4-1b-5b,,nrk_quiz_qa_nob_p0,NRK quiz nob,p0,acc,34.44444444444444,0.7920879746870273
+main,noreval-1.1,m4-1b-5b,,norbelebele_p0,NorBelebele,p0,acc,25.11111111111111,1.4463114105170876
+main,noreval-1.1,tnn-7b-cd2-76506,76506.0,ncb,NCB,–,acc,83.21428571428572,1.290291623073734
+main,noreval-1.1,tnn-7b-cd2-76506,76506.0,norcommonsenseqa_nob_p0,NorCommonsenseQA nob,p0,acc,50.70140280561122,1.5833600732204558
+main,noreval-1.1,tnn-7b-cd2-76506,76506.0,norcommonsenseqa_nno_p0,NorCommonsenseQA nno,p0,acc,35.78947368421053,4.944436957628255
+main,noreval-1.1,tnn-7b-cd2-76506,76506.0,noropenbookqa_nob_p0,NorOpenBookQA nob,p0,acc,44.6524064171123,2.574052439140091
+main,noreval-1.1,tnn-7b-cd2-76506,76506.0,nrk_quiz_qa_nob_p0,NRK quiz nob,p0,acc,48.69444444444444,0.8331649310666923
+main,noreval-1.1,tnn-7b-cd2-76506,76506.0,norbelebele_p0,NorBelebele,p0,acc,27.111111111111114,1.482601644658186
+main,noreval-1.1,tnn-7b-final-58937,58937.0,ncb,NCB,–,acc,86.54761904761905,1.1780023604913272
+main,noreval-1.1,tnn-7b-final-58937,58937.0,norcommonsenseqa_nob_p0,NorCommonsenseQA nob,p0,acc,50.50100200400801,1.5834363926032016
+main,noreval-1.1,tnn-7b-final-58937,58937.0,norcommonsenseqa_nno_p0,NorCommonsenseQA nno,p0,acc,43.15789473684211,5.108592673308944
+main,noreval-1.1,tnn-7b-final-58937,58937.0,noropenbookqa_nob_p0,NorOpenBookQA nob,p0,acc,44.38502673796791,2.572525529756918
+main,noreval-1.1,tnn-7b-final-58937,58937.0,nrk_quiz_qa_nob_p0,NRK quiz nob,p0,acc,47.13888888888889,0.8320834637123015
+main,noreval-1.1,tnn-7b-final-58937,58937.0,norbelebele_p0,NorBelebele,p0,acc,26.333333333333332,1.4689553047342467
+main,noreval-1.1,tnn-7b-it0030560,30560.0,ncb,NCB,–,acc,85.0,1.232747447520495
+main,noreval-1.1,tnn-7b-it0030560,30560.0,norcommonsenseqa_nob_p0,NorCommonsenseQA nob,p0,acc,43.587174348697395,1.5704376748658027
+main,noreval-1.1,tnn-7b-it0030560,30560.0,norcommonsenseqa_nno_p0,NorCommonsenseQA nno,p0,acc,32.631578947368425,4.835966701461422
+main,noreval-1.1,tnn-7b-it0030560,30560.0,noropenbookqa_nob_p0,NorOpenBookQA nob,p0,acc,39.3048128342246,2.5289810659382335
+main,noreval-1.1,tnn-7b-it0030560,30560.0,nrk_quiz_qa_nob_p0,NRK quiz nob,p0,acc,40.75,0.8190625338075855
+main,noreval-1.1,tnn-7b-it0030560,30560.0,norbelebele_p0,NorBelebele,p0,acc,23.88888888888889,1.4221393731276089
+main,noreval-1.1,tnn-7b-it0035144,35144.0,ncb,NCB,–,acc,84.04761904761905,1.2641379907196453
+main,noreval-1.1,tnn-7b-it0035144,35144.0,norcommonsenseqa_nob_p0,NorCommonsenseQA nob,p0,acc,42.28456913827655,1.5645496391415583
+main,noreval-1.1,tnn-7b-it0035144,35144.0,norcommonsenseqa_nno_p0,NorCommonsenseQA nno,p0,acc,27.368421052631582,4.59857937631926
+main,noreval-1.1,tnn-7b-it0035144,35144.0,noropenbookqa_nob_p0,NorOpenBookQA nob,p0,acc,42.780748663101605,2.561774273161974
+main,noreval-1.1,tnn-7b-it0035144,35144.0,nrk_quiz_qa_nob_p0,NRK quiz nob,p0,acc,40.72222222222222,0.8189752336405081
+main,noreval-1.1,tnn-7b-it0035144,35144.0,norbelebele_p0,NorBelebele,p0,acc,23.555555555555554,1.4152716079132643
+main,noreval-1.1,tnn-7b-it0037054,37054.0,ncb,NCB,–,acc,84.16666666666667,1.260303844065776
+main,noreval-1.1,tnn-7b-it0037054,37054.0,norcommonsenseqa_nob_p0,NorCommonsenseQA nob,p0,acc,45.190380761523045,1.5761727457210821
+main,noreval-1.1,tnn-7b-it0037054,37054.0,norcommonsenseqa_nno_p0,NorCommonsenseQA nno,p0,acc,33.68421052631579,4.874810431502905
+main,noreval-1.1,tnn-7b-it0037054,37054.0,noropenbookqa_nob_p0,NorOpenBookQA nob,p0,acc,41.711229946524064,2.553080613553861
+main,noreval-1.1,tnn-7b-it0037054,37054.0,nrk_quiz_qa_nob_p0,NRK quiz nob,p0,acc,42.80555555555556,0.824776101731351
+main,noreval-1.1,tnn-7b-it0037054,37054.0,norbelebele_p0,NorBelebele,p0,acc,24.444444444444443,1.4333209259632436
+main,noreval-1.1,tnn-7b-it0038964,38964.0,ncb,NCB,–,acc,84.52380952380952,1.248649604763174
+main,noreval-1.1,tnn-7b-it0038964,38964.0,norcommonsenseqa_nob_p0,NorCommonsenseQA nob,p0,acc,42.88577154308617,1.5674048703335952
+main,noreval-1.1,tnn-7b-it0038964,38964.0,norcommonsenseqa_nno_p0,NorCommonsenseQA nno,p0,acc,33.68421052631579,4.874810431502905
+main,noreval-1.1,tnn-7b-it0038964,38964.0,noropenbookqa_nob_p0,NorOpenBookQA nob,p0,acc,41.44385026737968,2.5507147196633313
+main,noreval-1.1,tnn-7b-it0038964,38964.0,nrk_quiz_qa_nob_p0,NRK quiz nob,p0,acc,41.75,0.8220254838399144
+main,noreval-1.1,tnn-7b-it0038964,38964.0,norbelebele_p0,NorBelebele,p0,acc,24.88888888888889,1.442032345164256
+main,noreval-1.1,tnn-7b-it0040874,40874.0,ncb,NCB,–,acc,85.0,1.232747447520495
+main,noreval-1.1,tnn-7b-it0040874,40874.0,norcommonsenseqa_nob_p0,NorCommonsenseQA nob,p0,acc,44.789579158316634,1.5748944065644643
+main,noreval-1.1,tnn-7b-it0040874,40874.0,norcommonsenseqa_nno_p0,NorCommonsenseQA nno,p0,acc,33.68421052631579,4.874810431502905
+main,noreval-1.1,tnn-7b-it0040874,40874.0,noropenbookqa_nob_p0,NorOpenBookQA nob,p0,acc,41.711229946524064,2.553080613553861
+main,noreval-1.1,tnn-7b-it0040874,40874.0,nrk_quiz_qa_nob_p0,NRK quiz nob,p0,acc,41.833333333333336,0.8222566613311907
+main,noreval-1.1,tnn-7b-it0040874,40874.0,norbelebele_p0,NorBelebele,p0,acc,25.0,1.4441782171967503
+main,noreval-1.1,tnn-7b-it0042784,42784.0,ncb,NCB,–,acc,84.04761904761905,1.2641379907196453
+main,noreval-1.1,tnn-7b-it0042784,42784.0,norcommonsenseqa_nob_p0,NorCommonsenseQA nob,p0,acc,43.08617234468938,1.5683040905110217
+main,noreval-1.1,tnn-7b-it0042784,42784.0,norcommonsenseqa_nno_p0,NorCommonsenseQA nno,p0,acc,35.78947368421053,4.944436957628255
+main,noreval-1.1,tnn-7b-it0042784,42784.0,noropenbookqa_nob_p0,NorOpenBookQA nob,p0,acc,42.780748663101605,2.561774273161974
+main,noreval-1.1,tnn-7b-it0042784,42784.0,nrk_quiz_qa_nob_p0,NRK quiz nob,p0,acc,42.138888888888886,0.8230837001579
+main,noreval-1.1,tnn-7b-it0042784,42784.0,norbelebele_p0,NorBelebele,p0,acc,28.444444444444443,1.5046675709606125
+main,noreval-1.1,tnn-7b-it0044694,44694.0,ncb,NCB,–,acc,84.52380952380952,1.248649604763174
+main,noreval-1.1,tnn-7b-it0044694,44694.0,norcommonsenseqa_nob_p0,NorCommonsenseQA nob,p0,acc,43.587174348697395,1.5704376748658027
+main,noreval-1.1,tnn-7b-it0044694,44694.0,norcommonsenseqa_nno_p0,NorCommonsenseQA nno,p0,acc,36.84210526315789,4.975332562491167
+main,noreval-1.1,tnn-7b-it0044694,44694.0,noropenbookqa_nob_p0,NorOpenBookQA nob,p0,acc,41.17647058823529,2.548271415756938
+main,noreval-1.1,tnn-7b-it0044694,44694.0,nrk_quiz_qa_nob_p0,NRK quiz nob,p0,acc,43.361111111111114,0.8260696004618286
+main,noreval-1.1,tnn-7b-it0044694,44694.0,norbelebele_p0,NorBelebele,p0,acc,26.555555555555554,1.4729137787585134
+main,noreval-1.1,tnn-7b-it0048514,48514.0,ncb,NCB,–,acc,84.04761904761905,1.2641379907196453
+main,noreval-1.1,tnn-7b-it0048514,48514.0,norcommonsenseqa_nob_p0,NorCommonsenseQA nob,p0,acc,48.897795591182366,1.583131092997047
+main,noreval-1.1,tnn-7b-it0048514,48514.0,norcommonsenseqa_nno_p0,NorCommonsenseQA nno,p0,acc,37.89473684210527,5.0036822652392035
+main,noreval-1.1,tnn-7b-it0048514,48514.0,noropenbookqa_nob_p0,NorOpenBookQA nob,p0,acc,41.97860962566845,2.5553693124391987
+main,noreval-1.1,tnn-7b-it0048514,48514.0,nrk_quiz_qa_nob_p0,NRK quiz nob,p0,acc,44.138888888888886,0.8277030581500968
+main,noreval-1.1,tnn-7b-it0048514,48514.0,norbelebele_p0,NorBelebele,p0,acc,25.0,1.4441782171967503
+main,noreval-1.1,tnn-7b-it0050424,50424.0,ncb,NCB,–,acc,84.76190476190476,1.2407512321863503
+main,noreval-1.1,tnn-7b-it0050424,50424.0,norcommonsenseqa_nob_p0,NorCommonsenseQA nob,p0,acc,44.08817635270541,1.5724082626329836
+main,noreval-1.1,tnn-7b-it0050424,50424.0,norcommonsenseqa_nno_p0,NorCommonsenseQA nno,p0,acc,35.78947368421053,4.944436957628255
+main,noreval-1.1,tnn-7b-it0050424,50424.0,noropenbookqa_nob_p0,NorOpenBookQA nob,p0,acc,42.780748663101605,2.561774273161974
+main,noreval-1.1,tnn-7b-it0050424,50424.0,nrk_quiz_qa_nob_p0,NRK quiz nob,p0,acc,44.5,0.8283913850024747
+main,noreval-1.1,tnn-7b-it0050424,50424.0,norbelebele_p0,NorBelebele,p0,acc,27.22222222222222,1.4845038794434005
+main,noreval-1.1,tnn-7b-it0052334,52334.0,ncb,NCB,–,acc,82.5,1.311792121384278
+main,noreval-1.1,tnn-7b-it0052334,52334.0,norcommonsenseqa_nob_p0,NorCommonsenseQA nob,p0,acc,45.09018036072144,1.5758628437197202
+main,noreval-1.1,tnn-7b-it0052334,52334.0,norcommonsenseqa_nno_p0,NorCommonsenseQA nno,p0,acc,30.526315789473685,4.749888714562777
+main,noreval-1.1,tnn-7b-it0052334,52334.0,noropenbookqa_nob_p0,NorOpenBookQA nob,p0,acc,41.711229946524064,2.553080613553861
+main,noreval-1.1,tnn-7b-it0052334,52334.0,nrk_quiz_qa_nob_p0,NRK quiz nob,p0,acc,43.19444444444444,0.8256926691444729
+main,noreval-1.1,tnn-7b-it0052334,52334.0,norbelebele_p0,NorBelebele,p0,acc,23.88888888888889,1.4221393731276089
+main,noreval-1.1,tnn-7b-it0053098,53098.0,ncb,NCB,–,acc,85.35714285714285,1.2205395790795286
+main,noreval-1.1,tnn-7b-it0053098,53098.0,norcommonsenseqa_nob_p0,NorCommonsenseQA nob,p0,acc,44.28857715430862,1.5731509976036944
+main,noreval-1.1,tnn-7b-it0053098,53098.0,norcommonsenseqa_nno_p0,NorCommonsenseQA nno,p0,acc,32.631578947368425,4.835966701461422
+main,noreval-1.1,tnn-7b-it0053098,53098.0,noropenbookqa_nob_p0,NorOpenBookQA nob,p0,acc,43.31550802139038,2.5656618684121004
+main,noreval-1.1,tnn-7b-it0053098,53098.0,nrk_quiz_qa_nob_p0,NRK quiz nob,p0,acc,42.66666666666667,0.8244361570187129
+main,noreval-1.1,tnn-7b-it0053098,53098.0,norbelebele_p0,NorBelebele,p0,acc,23.333333333333332,1.4106258477755742
+main,noreval-1.1,tnn-7b-it0053480,53480.0,ncb,NCB,–,acc,86.42857142857143,1.182389241763769
+main,noreval-1.1,tnn-7b-it0053480,53480.0,norcommonsenseqa_nob_p0,NorCommonsenseQA nob,p0,acc,45.190380761523045,1.5761727457210821
+main,noreval-1.1,tnn-7b-it0053480,53480.0,norcommonsenseqa_nno_p0,NorCommonsenseQA nno,p0,acc,31.57894736842105,4.794350420740795
+main,noreval-1.1,tnn-7b-it0053480,53480.0,noropenbookqa_nob_p0,NorOpenBookQA nob,p0,acc,42.780748663101605,2.561774273161974
+main,noreval-1.1,tnn-7b-it0053480,53480.0,nrk_quiz_qa_nob_p0,NRK quiz nob,p0,acc,43.888888888888886,0.8272005301861337
+main,noreval-1.1,tnn-7b-it0053480,53480.0,norbelebele_p0,NorBelebele,p0,acc,23.11111111111111,1.4059256663218207
+main,noreval-1.1,tnn-7b-it0053862,53862.0,ncb,NCB,–,acc,86.07142857142858,1.1953685159543208
+main,noreval-1.1,tnn-7b-it0053862,53862.0,norcommonsenseqa_nob_p0,NorCommonsenseQA nob,p0,acc,44.388777555110224,1.5735126337910559
+main,noreval-1.1,tnn-7b-it0053862,53862.0,norcommonsenseqa_nno_p0,NorCommonsenseQA nno,p0,acc,32.631578947368425,4.835966701461422
+main,noreval-1.1,tnn-7b-it0053862,53862.0,noropenbookqa_nob_p0,NorOpenBookQA nob,p0,acc,43.85026737967914,2.5692451967901757
+main,noreval-1.1,tnn-7b-it0053862,53862.0,nrk_quiz_qa_nob_p0,NRK quiz nob,p0,acc,42.75,0.8246409206180385
+main,noreval-1.1,tnn-7b-it0053862,53862.0,norbelebele_p0,NorBelebele,p0,acc,23.666666666666668,1.4175742474392101
+main,noreval-1.1,tnn-7b-it0054244,54244.0,ncb,NCB,–,acc,84.64285714285714,1.2447134689401953
+main,noreval-1.1,tnn-7b-it0054244,54244.0,norcommonsenseqa_nob_p0,NorCommonsenseQA nob,p0,acc,45.09018036072144,1.5758628437197202
+main,noreval-1.1,tnn-7b-it0054244,54244.0,norcommonsenseqa_nno_p0,NorCommonsenseQA nno,p0,acc,31.57894736842105,4.794350420740795
+main,noreval-1.1,tnn-7b-it0054244,54244.0,noropenbookqa_nob_p0,NorOpenBookQA nob,p0,acc,44.11764705882353,2.5709231627011384
+main,noreval-1.1,tnn-7b-it0054244,54244.0,nrk_quiz_qa_nob_p0,NRK quiz nob,p0,acc,42.72222222222222,0.8245729317412074
+main,noreval-1.1,tnn-7b-it0054244,54244.0,norbelebele_p0,NorBelebele,p0,acc,22.77777777777778,1.3987721523687968
+main,noreval-1.1,tnn-7b-it0054626,54626.0,ncb,NCB,–,acc,85.23809523809524,1.2246361839600686
+main,noreval-1.1,tnn-7b-it0054626,54626.0,norcommonsenseqa_nob_p0,NorCommonsenseQA nob,p0,acc,47.09418837675351,1.5808394665706598
+main,noreval-1.1,tnn-7b-it0054626,54626.0,norcommonsenseqa_nno_p0,NorCommonsenseQA nno,p0,acc,36.84210526315789,4.975332562491167
+main,noreval-1.1,tnn-7b-it0054626,54626.0,noropenbookqa_nob_p0,NorOpenBookQA nob,p0,acc,41.97860962566845,2.5553693124391987
+main,noreval-1.1,tnn-7b-it0054626,54626.0,nrk_quiz_qa_nob_p0,NRK quiz nob,p0,acc,44.02777777777778,0.8274823409920146
+main,noreval-1.1,tnn-7b-it0054626,54626.0,norbelebele_p0,NorBelebele,p0,acc,23.555555555555554,1.4152716079132643
+main,noreval-1.1,tnn-7b-it0055008,55008.0,ncb,NCB,–,acc,85.47619047619047,1.216415291444454
+main,noreval-1.1,tnn-7b-it0055008,55008.0,norcommonsenseqa_nob_p0,NorCommonsenseQA nob,p0,acc,45.390781563126254,1.5767732071040232
+main,noreval-1.1,tnn-7b-it0055008,55008.0,norcommonsenseqa_nno_p0,NorCommonsenseQA nno,p0,acc,34.73684210526316,4.91094740077666
+main,noreval-1.1,tnn-7b-it0055008,55008.0,noropenbookqa_nob_p0,NorOpenBookQA nob,p0,acc,44.11764705882353,2.5709231627011384
+main,noreval-1.1,tnn-7b-it0055008,55008.0,nrk_quiz_qa_nob_p0,NRK quiz nob,p0,acc,44.52777777777778,0.8284424979916456
+main,noreval-1.1,tnn-7b-it0055008,55008.0,norbelebele_p0,NorBelebele,p0,acc,22.666666666666664,1.3963598349030473
+main,noreval-1.1,tnn-7b-it0055390,55390.0,ncb,NCB,–,acc,85.0,1.232747447520495
+main,noreval-1.1,tnn-7b-it0055390,55390.0,norcommonsenseqa_nob_p0,NorCommonsenseQA nob,p0,acc,47.394789579158314,1.5813649242772336
+main,noreval-1.1,tnn-7b-it0055390,55390.0,norcommonsenseqa_nno_p0,NorCommonsenseQA nno,p0,acc,38.94736842105263,5.0295291171453975
+main,noreval-1.1,tnn-7b-it0055390,55390.0,noropenbookqa_nob_p0,NorOpenBookQA nob,p0,acc,43.58288770053476,2.5674914838027414
+main,noreval-1.1,tnn-7b-it0055390,55390.0,nrk_quiz_qa_nob_p0,NRK quiz nob,p0,acc,45.166666666666664,0.8295458990863582
+main,noreval-1.1,tnn-7b-it0055390,55390.0,norbelebele_p0,NorBelebele,p0,acc,23.77777777777778,1.419863480930816
+main,noreval-1.1,tnn-7b-it0055772,55772.0,ncb,NCB,–,acc,84.64285714285714,1.2447134689401953
+main,noreval-1.1,tnn-7b-it0055772,55772.0,norcommonsenseqa_nob_p0,NorCommonsenseQA nob,p0,acc,47.99599198396793,1.5822434816352415
+main,noreval-1.1,tnn-7b-it0055772,55772.0,norcommonsenseqa_nno_p0,NorCommonsenseQA nno,p0,acc,31.57894736842105,4.794350420740795
+main,noreval-1.1,tnn-7b-it0055772,55772.0,noropenbookqa_nob_p0,NorOpenBookQA nob,p0,acc,44.11764705882353,2.5709231627011384
+main,noreval-1.1,tnn-7b-it0055772,55772.0,nrk_quiz_qa_nob_p0,NRK quiz nob,p0,acc,44.333333333333336,0.8280792038165933
+main,noreval-1.1,tnn-7b-it0055772,55772.0,norbelebele_p0,NorBelebele,p0,acc,27.444444444444443,1.4882733736391496
+main,noreval-1.1,tnn-7b-it0056154,56154.0,ncb,NCB,–,acc,85.83333333333333,1.2038734773596989
+main,noreval-1.1,tnn-7b-it0056154,56154.0,norcommonsenseqa_nob_p0,NorCommonsenseQA nob,p0,acc,48.296593186372746,1.5825966769689452
+main,noreval-1.1,tnn-7b-it0056154,56154.0,norcommonsenseqa_nno_p0,NorCommonsenseQA nno,p0,acc,38.94736842105263,5.0295291171453975
+main,noreval-1.1,tnn-7b-it0056154,56154.0,noropenbookqa_nob_p0,NorOpenBookQA nob,p0,acc,44.919786096256686,2.575504025057822
+main,noreval-1.1,tnn-7b-it0056154,56154.0,nrk_quiz_qa_nob_p0,NRK quiz nob,p0,acc,45.22222222222222,0.8296353171835488
+main,noreval-1.1,tnn-7b-it0056154,56154.0,norbelebele_p0,NorBelebele,p0,acc,26.77777777777778,1.476824448121448
+main,noreval-1.1,tnn-7b-it0056536,56536.0,ncb,NCB,–,acc,85.23809523809524,1.2246361839600686
+main,noreval-1.1,tnn-7b-it0056536,56536.0,norcommonsenseqa_nob_p0,NorCommonsenseQA nob,p0,acc,45.791583166332664,1.5778968607814317
+main,noreval-1.1,tnn-7b-it0056536,56536.0,norcommonsenseqa_nno_p0,NorCommonsenseQA nno,p0,acc,40.0,5.0529115263991145
+main,noreval-1.1,tnn-7b-it0056536,56536.0,noropenbookqa_nob_p0,NorOpenBookQA nob,p0,acc,45.72192513368984,2.5794080806943533
+main,noreval-1.1,tnn-7b-it0056536,56536.0,nrk_quiz_qa_nob_p0,NRK quiz nob,p0,acc,45.72222222222222,0.8303931749660955
+main,noreval-1.1,tnn-7b-it0056536,56536.0,norbelebele_p0,NorBelebele,p0,acc,24.77777777777778,1.4398737377336075
+main,noreval-1.1,tnn-7b-it0056918,56918.0,ncb,NCB,–,acc,85.71428571428571,1.208082531930309
+main,noreval-1.1,tnn-7b-it0056918,56918.0,norcommonsenseqa_nob_p0,NorCommonsenseQA nob,p0,acc,47.49498997995992,1.5815273031571073
+main,noreval-1.1,tnn-7b-it0056918,56918.0,norcommonsenseqa_nno_p0,NorCommonsenseQA nno,p0,acc,40.0,5.0529115263991145
+main,noreval-1.1,tnn-7b-it0056918,56918.0,noropenbookqa_nob_p0,NorOpenBookQA nob,p0,acc,44.11764705882353,2.5709231627011384
+main,noreval-1.1,tnn-7b-it0056918,56918.0,nrk_quiz_qa_nob_p0,NRK quiz nob,p0,acc,45.94444444444444,0.8307029380301719
+main,noreval-1.1,tnn-7b-it0056918,56918.0,norbelebele_p0,NorBelebele,p0,acc,24.88888888888889,1.442032345164256
+main,noreval-1.1,tnn-7b-it0057300,57300.0,ncb,NCB,–,acc,86.42857142857143,1.182389241763769
+main,noreval-1.1,tnn-7b-it0057300,57300.0,norcommonsenseqa_nob_p0,NorCommonsenseQA nob,p0,acc,48.99799599198397,1.5831978823165584
+main,noreval-1.1,tnn-7b-it0057300,57300.0,norcommonsenseqa_nno_p0,NorCommonsenseQA nno,p0,acc,35.78947368421053,4.944436957628255
+main,noreval-1.1,tnn-7b-it0057300,57300.0,noropenbookqa_nob_p0,NorOpenBookQA nob,p0,acc,45.45454545454545,2.578181728804853
+main,noreval-1.1,tnn-7b-it0057300,57300.0,nrk_quiz_qa_nob_p0,NRK quiz nob,p0,acc,46.08333333333333,0.8308880953616297
+main,noreval-1.1,tnn-7b-it0057300,57300.0,norbelebele_p0,NorBelebele,p0,acc,26.222222222222225,1.4669580202217825
+main,noreval-1.1,tnn-7b-it0057682,57682.0,ncb,NCB,–,acc,85.0,1.232747447520495
+main,noreval-1.1,tnn-7b-it0057682,57682.0,norcommonsenseqa_nob_p0,NorCommonsenseQA nob,p0,acc,48.39679358717434,1.5827016657875022
+main,noreval-1.1,tnn-7b-it0057682,57682.0,norcommonsenseqa_nno_p0,NorCommonsenseQA nno,p0,acc,42.10526315789473,5.092415229967335
+main,noreval-1.1,tnn-7b-it0057682,57682.0,noropenbookqa_nob_p0,NorOpenBookQA nob,p0,acc,46.25668449197861,2.5816363189128277
+main,noreval-1.1,tnn-7b-it0057682,57682.0,nrk_quiz_qa_nob_p0,NRK quiz nob,p0,acc,46.77777777777778,0.8317166044561
+main,noreval-1.1,tnn-7b-it0057682,57682.0,norbelebele_p0,NorBelebele,p0,acc,26.111111111111114,1.4649486385262194
+main,noreval-1.1,tnn-7b-it0058064,58064.0,ncb,NCB,–,acc,85.95238095238096,1.1996355743099778
+main,noreval-1.1,tnn-7b-it0058064,58064.0,norcommonsenseqa_nob_p0,NorCommonsenseQA nob,p0,acc,48.39679358717434,1.5827016657875022
+main,noreval-1.1,tnn-7b-it0058064,58064.0,norcommonsenseqa_nno_p0,NorCommonsenseQA nno,p0,acc,40.0,5.0529115263991145
+main,noreval-1.1,tnn-7b-it0058064,58064.0,noropenbookqa_nob_p0,NorOpenBookQA nob,p0,acc,44.38502673796791,2.572525529756918
+main,noreval-1.1,tnn-7b-it0058064,58064.0,nrk_quiz_qa_nob_p0,NRK quiz nob,p0,acc,47.333333333333336,0.832262904247389
+main,noreval-1.1,tnn-7b-it0058064,58064.0,norbelebele_p0,NorBelebele,p0,acc,25.77777777777778,1.4588474089651613
+main,noreval-1.1,tnn-7b-it0058446,58446.0,ncb,NCB,–,acc,85.59523809523809,1.2122630385131217
+main,noreval-1.1,tnn-7b-it0058446,58446.0,norcommonsenseqa_nob_p0,NorCommonsenseQA nob,p0,acc,49.39879759519038,1.5834014133427374
+main,noreval-1.1,tnn-7b-it0058446,58446.0,norcommonsenseqa_nno_p0,NorCommonsenseQA nno,p0,acc,37.89473684210527,5.0036822652392035
+main,noreval-1.1,tnn-7b-it0058446,58446.0,noropenbookqa_nob_p0,NorOpenBookQA nob,p0,acc,44.6524064171123,2.574052439140091
+main,noreval-1.1,tnn-7b-it0058446,58446.0,nrk_quiz_qa_nob_p0,NRK quiz nob,p0,acc,46.55555555555556,0.8314691053494623
+main,noreval-1.1,tnn-7b-it0058446,58446.0,norbelebele_p0,NorBelebele,p0,acc,24.444444444444443,1.4333209259632436
+main,noreval-1.1,tnn-7b-it0058828,58828.0,ncb,NCB,–,acc,86.66666666666667,1.1735846879251988
+main,noreval-1.1,tnn-7b-it0058828,58828.0,norcommonsenseqa_nob_p0,NorCommonsenseQA nob,p0,acc,50.0,1.583515888048841
+main,noreval-1.1,tnn-7b-it0058828,58828.0,norcommonsenseqa_nno_p0,NorCommonsenseQA nno,p0,acc,43.15789473684211,5.108592673308944
+main,noreval-1.1,tnn-7b-it0058828,58828.0,noropenbookqa_nob_p0,NorOpenBookQA nob,p0,acc,44.919786096256686,2.575504025057822
+main,noreval-1.1,tnn-7b-it0058828,58828.0,nrk_quiz_qa_nob_p0,NRK quiz nob,p0,acc,47.083333333333336,0.8320298687978107
+main,noreval-1.1,tnn-7b-it0058828,58828.0,norbelebele_p0,NorBelebele,p0,acc,25.555555555555554,1.4547185072254176
+main,noreval-1.1,tnn-7b-pretrain-52937,52937.0,ncb,NCB,–,acc,83.80952380952381,1.2717317596029785
+main,noreval-1.1,tnn-7b-pretrain-52937,52937.0,norcommonsenseqa_nob_p0,NorCommonsenseQA nob,p0,acc,43.08617234468938,1.5683040905110217
+main,noreval-1.1,tnn-7b-pretrain-52937,52937.0,norcommonsenseqa_nno_p0,NorCommonsenseQA nno,p0,acc,38.94736842105263,5.0295291171453975
+main,noreval-1.1,tnn-7b-pretrain-52937,52937.0,noropenbookqa_nob_p0,NorOpenBookQA nob,p0,acc,41.17647058823529,2.548271415756938
+main,noreval-1.1,tnn-7b-pretrain-52937,52937.0,nrk_quiz_qa_nob_p0,NRK quiz nob,p0,acc,43.44444444444445,0.8262544987026045
+main,noreval-1.1,tnn-7b-pretrain-52937,52937.0,norbelebele_p0,NorBelebele,p0,acc,25.444444444444443,1.452635475105529
+main,noreval-1.3,m4-1b-5b,,ncb_nob,NCB,–,acc,82.85714285714286,1.301144707013009
+main,noreval-1.3,m4-1b-5b,,nocola_nob,NoCoLA,–,acc,88.4902538439808,0.10137033939861732
+main,noreval-1.3,m4-1b-5b,,norcommonsenseqa_nob_cf_p0,NorCommonsenseQA nob,p0,acc,35.671342685370746,1.5171006435460586
+main,noreval-1.3,m4-1b-5b,,norcommonsenseqa_nob_cf_p1,NorCommonsenseQA nob,p1,acc,31.462925851703403,1.4706683781382945
+main,noreval-1.3,m4-1b-5b,,norcommonsenseqa_nob_cf_p2,NorCommonsenseQA nob,p2,acc,34.168336673346694,1.5020408838516301
+main,noreval-1.3,m4-1b-5b,,norcommonsenseqa_nob_cf_p3,NorCommonsenseQA nob,p3,acc,34.3687374749499,1.5041446023662242
+main,noreval-1.3,m4-1b-5b,,norcommonsenseqa_nob_cf_p4,NorCommonsenseQA nob,p4,acc,32.565130260521045,1.4841270891732472
+main,noreval-1.3,m4-1b-5b,,norcommonsenseqa_nno_cf_p0,NorCommonsenseQA nno,p0,acc,28.421052631578945,4.652097479896195
+main,noreval-1.3,m4-1b-5b,,norcommonsenseqa_nno_cf_p1,NorCommonsenseQA nno,p1,acc,23.157894736842106,4.350961479755293
+main,noreval-1.3,m4-1b-5b,,norcommonsenseqa_nno_cf_p2,NorCommonsenseQA nno,p2,acc,27.368421052631582,4.59857937631926
+main,noreval-1.3,m4-1b-5b,,norcommonsenseqa_nno_cf_p3,NorCommonsenseQA nno,p3,acc,23.157894736842106,4.350961479755293
+main,noreval-1.3,m4-1b-5b,,norcommonsenseqa_nno_cf_p4,NorCommonsenseQA nno,p4,acc,24.210526315789473,4.418172153936913
+main,noreval-1.3,m4-1b-5b,,noropenbookqa_nob_cf_p0,NorOpenBookQA nob,p0,acc,35.294117647058826,2.47439272709203
+main,noreval-1.3,m4-1b-5b,,noropenbookqa_nob_cf_p1,NorOpenBookQA nob,p1,acc,27.00534759358289,2.298878360791621
+main,noreval-1.3,m4-1b-5b,,noropenbookqa_nob_cf_p2,NorOpenBookQA nob,p2,acc,29.144385026737968,2.352936288950051
+main,noreval-1.3,m4-1b-5b,,noropenbookqa_nob_cf_p3,NorOpenBookQA nob,p3,acc,30.213903743315505,2.377570794282752
+main,noreval-1.3,m4-1b-5b,,noropenbookqa_nob_cf_p4,NorOpenBookQA nob,p4,acc,30.481283422459892,2.383488613556506
+main,noreval-1.3,m4-1b-5b,,nrk_quiz_qa_nob_cf_p0,NRK quiz nob,p0,acc,34.41410693970421,0.8013288993805028
+main,noreval-1.3,m4-1b-5b,,nrk_quiz_qa_nob_cf_p1,NRK quiz nob,p1,acc,33.617747440273035,0.7967968950188077
+main,noreval-1.3,m4-1b-5b,,nrk_quiz_qa_nob_cf_p2,NRK quiz nob,p2,acc,33.56086461888509,0.7964635254335585
+main,noreval-1.3,m4-1b-5b,,nrk_quiz_qa_nob_cf_p3,NRK quiz nob,p3,acc,34.41410693970421,0.8013288993805028
+main,noreval-1.3,m4-1b-5b,,nrk_quiz_qa_nob_cf_p4,NRK quiz nob,p4,acc,34.55631399317406,0.8021118218980513
+main,noreval-1.3,tnn-7b-cd2-76506,76506.0,ncb_nob,NCB,–,acc,83.21428571428572,1.290291623073734
+main,noreval-1.3,tnn-7b-cd2-76506,76506.0,nocola_nob,NoCoLA,–,acc,89.10771217563259,0.09895722508023183
+main,noreval-1.3,tnn-7b-cd2-76506,76506.0,norcommonsenseqa_nob_cf_p0,NorCommonsenseQA nob,p0,acc,50.70140280561122,1.5833600732204558
+main,noreval-1.3,tnn-7b-cd2-76506,76506.0,norcommonsenseqa_nob_cf_p1,NorCommonsenseQA nob,p1,acc,46.9939879759519,1.580651533235532
+main,noreval-1.3,tnn-7b-cd2-76506,76506.0,norcommonsenseqa_nob_cf_p2,NorCommonsenseQA nob,p2,acc,51.10220440881763,1.583131092997047
+main,noreval-1.3,tnn-7b-cd2-76506,76506.0,norcommonsenseqa_nob_cf_p3,NorCommonsenseQA nob,p3,acc,49.39879759519038,1.5834014133427374
+main,noreval-1.3,tnn-7b-cd2-76506,76506.0,norcommonsenseqa_nob_cf_p4,NorCommonsenseQA nob,p4,acc,47.99599198396793,1.5822434816352415
+main,noreval-1.3,tnn-7b-cd2-76506,76506.0,norcommonsenseqa_nno_cf_p0,NorCommonsenseQA nno,p0,acc,35.78947368421053,4.944436957628255
+main,noreval-1.3,tnn-7b-cd2-76506,76506.0,norcommonsenseqa_nno_cf_p1,NorCommonsenseQA nno,p1,acc,31.57894736842105,4.794350420740795
+main,noreval-1.3,tnn-7b-cd2-76506,76506.0,norcommonsenseqa_nno_cf_p2,NorCommonsenseQA nno,p2,acc,41.05263157894737,5.073863564551212
+main,noreval-1.3,tnn-7b-cd2-76506,76506.0,norcommonsenseqa_nno_cf_p3,NorCommonsenseQA nno,p3,acc,35.78947368421053,4.944436957628255
+main,noreval-1.3,tnn-7b-cd2-76506,76506.0,norcommonsenseqa_nno_cf_p4,NorCommonsenseQA nno,p4,acc,31.57894736842105,4.794350420740795
+main,noreval-1.3,tnn-7b-cd2-76506,76506.0,noropenbookqa_nob_cf_p0,NorOpenBookQA nob,p0,acc,44.6524064171123,2.574052439140091
+main,noreval-1.3,tnn-7b-cd2-76506,76506.0,noropenbookqa_nob_cf_p1,NorOpenBookQA nob,p1,acc,36.63101604278075,2.4946431981743116
+main,noreval-1.3,tnn-7b-cd2-76506,76506.0,noropenbookqa_nob_cf_p2,NorOpenBookQA nob,p2,acc,38.50267379679144,2.5195277495799733
+main,noreval-1.3,tnn-7b-cd2-76506,76506.0,noropenbookqa_nob_cf_p3,NorOpenBookQA nob,p3,acc,41.44385026737968,2.5507147196633313
+main,noreval-1.3,tnn-7b-cd2-76506,76506.0,noropenbookqa_nob_cf_p4,NorOpenBookQA nob,p4,acc,40.64171122994652,2.543151678378501
+main,noreval-1.3,tnn-7b-cd2-76506,76506.0,nrk_quiz_qa_nob_cf_p0,NRK quiz nob,p0,acc,49.00455062571103,0.8431818556461109
+main,noreval-1.3,tnn-7b-cd2-76506,76506.0,nrk_quiz_qa_nob_cf_p1,NRK quiz nob,p1,acc,45.961319681456196,0.8405933454917139
+main,noreval-1.3,tnn-7b-cd2-76506,76506.0,nrk_quiz_qa_nob_cf_p2,NRK quiz nob,p2,acc,45.477815699658706,0.8398926045879105
+main,noreval-1.3,tnn-7b-cd2-76506,76506.0,nrk_quiz_qa_nob_cf_p3,NRK quiz nob,p3,acc,49.00455062571103,0.8431818556461109
+main,noreval-1.3,tnn-7b-cd2-76506,76506.0,nrk_quiz_qa_nob_cf_p4,NRK quiz nob,p4,acc,48.40728100113766,0.8429210280410036
+main,noreval-1.3,tnn-7b-final-58937,58937.0,ncb_nob,NCB,–,acc,86.19047619047619,1.191071988942964
+main,noreval-1.3,tnn-7b-final-58937,58937.0,nocola_nob,NoCoLA,–,acc,89.28326405423948,0.09825317694841224
+main,noreval-1.3,tnn-7b-final-58937,58937.0,norcommonsenseqa_nob_cf_p0,NorCommonsenseQA nob,p0,acc,50.1002004008016,1.583512708307639
+main,noreval-1.3,tnn-7b-final-58937,58937.0,norcommonsenseqa_nob_cf_p1,NorCommonsenseQA nob,p1,acc,40.78156312625251,1.5563699057277796
+main,noreval-1.3,tnn-7b-final-58937,58937.0,norcommonsenseqa_nob_cf_p2,NorCommonsenseQA nob,p2,acc,50.1002004008016,1.583512708307639
+main,noreval-1.3,tnn-7b-final-58937,58937.0,norcommonsenseqa_nob_cf_p3,NorCommonsenseQA nob,p3,acc,47.89579158316633,1.5821130021567067
+main,noreval-1.3,tnn-7b-final-58937,58937.0,norcommonsenseqa_nob_cf_p4,NorCommonsenseQA nob,p4,acc,43.08617234468938,1.5683040905110217
+main,noreval-1.3,tnn-7b-final-58937,58937.0,norcommonsenseqa_nno_cf_p0,NorCommonsenseQA nno,p0,acc,42.10526315789473,5.092415229967335
+main,noreval-1.3,tnn-7b-final-58937,58937.0,norcommonsenseqa_nno_cf_p1,NorCommonsenseQA nno,p1,acc,32.631578947368425,4.835966701461422
+main,noreval-1.3,tnn-7b-final-58937,58937.0,norcommonsenseqa_nno_cf_p2,NorCommonsenseQA nno,p2,acc,42.10526315789473,5.092415229967335
+main,noreval-1.3,tnn-7b-final-58937,58937.0,norcommonsenseqa_nno_cf_p3,NorCommonsenseQA nno,p3,acc,37.89473684210527,5.0036822652392035
+main,noreval-1.3,tnn-7b-final-58937,58937.0,norcommonsenseqa_nno_cf_p4,NorCommonsenseQA nno,p4,acc,31.57894736842105,4.794350420740795
+main,noreval-1.3,tnn-7b-final-58937,58937.0,noropenbookqa_nob_cf_p0,NorOpenBookQA nob,p0,acc,44.38502673796791,2.572525529756918
+main,noreval-1.3,tnn-7b-final-58937,58937.0,noropenbookqa_nob_cf_p1,NorOpenBookQA nob,p1,acc,36.898395721925134,2.4984434646839215
+main,noreval-1.3,tnn-7b-final-58937,58937.0,noropenbookqa_nob_cf_p2,NorOpenBookQA nob,p2,acc,39.57219251336899,2.531972935566066
+main,noreval-1.3,tnn-7b-final-58937,58937.0,noropenbookqa_nob_cf_p3,NorOpenBookQA nob,p3,acc,41.17647058823529,2.548271415756938
+main,noreval-1.3,tnn-7b-final-58937,58937.0,noropenbookqa_nob_cf_p4,NorOpenBookQA nob,p4,acc,43.85026737967914,2.5692451967901757
+main,noreval-1.3,tnn-7b-final-58937,58937.0,nrk_quiz_qa_nob_cf_p0,NRK quiz nob,p0,acc,47.610921501706486,0.8423857443162895
+main,noreval-1.3,tnn-7b-final-58937,58937.0,nrk_quiz_qa_nob_cf_p1,NRK quiz nob,p1,acc,44.027303754266214,0.8373104166740645
+main,noreval-1.3,tnn-7b-final-58937,58937.0,nrk_quiz_qa_nob_cf_p2,NRK quiz nob,p2,acc,43.828213879408416,0.8368995575575487
+main,noreval-1.3,tnn-7b-final-58937,58937.0,nrk_quiz_qa_nob_cf_p3,NRK quiz nob,p3,acc,47.610921501706486,0.8423857443162895
+main,noreval-1.3,tnn-7b-final-58937,58937.0,nrk_quiz_qa_nob_cf_p4,NRK quiz nob,p4,acc,47.781569965870304,0.8425185045405358
+main,noreval-1.3,tnn-7b-it0035144,35144.0,ncb_nob,NCB,–,acc,84.64285714285714,1.2447134689401953
+main,noreval-1.3,tnn-7b-it0035144,35144.0,nocola_nob,NoCoLA,–,acc,88.35909439444691,0.10187070675269516
+main,noreval-1.3,tnn-7b-it0035144,35144.0,norcommonsenseqa_nob_cf_p0,NorCommonsenseQA nob,p0,acc,42.48496993987976,1.5655276918846446
+main,noreval-1.3,tnn-7b-it0035144,35144.0,norcommonsenseqa_nob_cf_p1,NorCommonsenseQA nob,p1,acc,42.38476953907816,1.5650419591912337
+main,noreval-1.3,tnn-7b-it0035144,35144.0,norcommonsenseqa_nob_cf_p2,NorCommonsenseQA nob,p2,acc,43.8877755511022,1.5716395467412172
+main,noreval-1.3,tnn-7b-it0035144,35144.0,norcommonsenseqa_nob_cf_p3,NorCommonsenseQA nob,p3,acc,42.48496993987976,1.5655276918846446
+main,noreval-1.3,tnn-7b-it0035144,35144.0,norcommonsenseqa_nob_cf_p4,NorCommonsenseQA nob,p4,acc,41.48296593186373,1.5603731681729434
+main,noreval-1.3,tnn-7b-it0035144,35144.0,norcommonsenseqa_nno_cf_p0,NorCommonsenseQA nno,p0,acc,27.368421052631582,4.59857937631926
+main,noreval-1.3,tnn-7b-it0035144,35144.0,norcommonsenseqa_nno_cf_p1,NorCommonsenseQA nno,p1,acc,32.631578947368425,4.835966701461422
+main,noreval-1.3,tnn-7b-it0035144,35144.0,norcommonsenseqa_nno_cf_p2,NorCommonsenseQA nno,p2,acc,30.526315789473685,4.749888714562777
+main,noreval-1.3,tnn-7b-it0035144,35144.0,norcommonsenseqa_nno_cf_p3,NorCommonsenseQA nno,p3,acc,30.526315789473685,4.749888714562777
+main,noreval-1.3,tnn-7b-it0035144,35144.0,norcommonsenseqa_nno_cf_p4,NorCommonsenseQA nno,p4,acc,28.421052631578945,4.652097479896195
+main,noreval-1.3,tnn-7b-it0035144,35144.0,noropenbookqa_nob_cf_p0,NorOpenBookQA nob,p0,acc,43.58288770053476,2.5674914838027414
+main,noreval-1.3,tnn-7b-it0035144,35144.0,noropenbookqa_nob_cf_p1,NorOpenBookQA nob,p1,acc,34.75935828877005,2.4657019079239335
+main,noreval-1.3,tnn-7b-it0035144,35144.0,noropenbookqa_nob_cf_p2,NorOpenBookQA nob,p2,acc,34.75935828877005,2.4657019079239335
+main,noreval-1.3,tnn-7b-it0035144,35144.0,noropenbookqa_nob_cf_p3,NorOpenBookQA nob,p3,acc,38.23529411764706,2.5162164112323038
+main,noreval-1.3,tnn-7b-it0035144,35144.0,noropenbookqa_nob_cf_p4,NorOpenBookQA nob,p4,acc,37.4331550802139,2.50579725090296
+main,noreval-1.3,tnn-7b-it0035144,35144.0,nrk_quiz_qa_nob_cf_p0,NRK quiz nob,p0,acc,41.09783845278726,0.8298745418879755
+main,noreval-1.3,tnn-7b-it0035144,35144.0,nrk_quiz_qa_nob_cf_p1,NRK quiz nob,p1,acc,39.22070534698521,0.8235175580152835
+main,noreval-1.3,tnn-7b-it0035144,35144.0,nrk_quiz_qa_nob_cf_p2,NRK quiz nob,p2,acc,38.96473265073948,0.8225524709305497
+main,noreval-1.3,tnn-7b-it0035144,35144.0,nrk_quiz_qa_nob_cf_p3,NRK quiz nob,p3,acc,41.09783845278726,0.8298745418879755
+main,noreval-1.3,tnn-7b-it0035144,35144.0,nrk_quiz_qa_nob_cf_p4,NRK quiz nob,p4,acc,41.09783845278726,0.8298745418879755
+main,noreval-1.3,tnn-7b-pretrain-52937,52937.0,ncb_nob,NCB,–,acc,83.92857142857143,1.26794722126725
+main,noreval-1.3,tnn-7b-pretrain-52937,52937.0,nocola_nob,NoCoLA,–,acc,89.04112353202308,0.0992221512362145
+main,noreval-1.3,tnn-7b-pretrain-52937,52937.0,norcommonsenseqa_nob_cf_p0,NorCommonsenseQA nob,p0,acc,43.08617234468938,1.5683040905110217
+main,noreval-1.3,tnn-7b-pretrain-52937,52937.0,norcommonsenseqa_nob_cf_p1,NorCommonsenseQA nob,p1,acc,39.078156312625254,1.5452756910508267
+main,noreval-1.3,tnn-7b-pretrain-52937,52937.0,norcommonsenseqa_nob_cf_p2,NorCommonsenseQA nob,p2,acc,44.28857715430862,1.5731509976036944
+main,noreval-1.3,tnn-7b-pretrain-52937,52937.0,norcommonsenseqa_nob_cf_p3,NorCommonsenseQA nob,p3,acc,41.883767535070135,1.5625143595970756
+main,noreval-1.3,tnn-7b-pretrain-52937,52937.0,norcommonsenseqa_nob_cf_p4,NorCommonsenseQA nob,p4,acc,38.677354709418836,1.5423794951778615
+main,noreval-1.3,tnn-7b-pretrain-52937,52937.0,norcommonsenseqa_nno_cf_p0,NorCommonsenseQA nno,p0,acc,38.94736842105263,5.0295291171453975
+main,noreval-1.3,tnn-7b-pretrain-52937,52937.0,norcommonsenseqa_nno_cf_p1,NorCommonsenseQA nno,p1,acc,29.47368421052631,4.702500873924838
+main,noreval-1.3,tnn-7b-pretrain-52937,52937.0,norcommonsenseqa_nno_cf_p2,NorCommonsenseQA nno,p2,acc,31.57894736842105,4.794350420740795
+main,noreval-1.3,tnn-7b-pretrain-52937,52937.0,norcommonsenseqa_nno_cf_p3,NorCommonsenseQA nno,p3,acc,32.631578947368425,4.835966701461422
+main,noreval-1.3,tnn-7b-pretrain-52937,52937.0,norcommonsenseqa_nno_cf_p4,NorCommonsenseQA nno,p4,acc,28.421052631578945,4.652097479896195
+main,noreval-1.3,tnn-7b-pretrain-52937,52937.0,noropenbookqa_nob_cf_p0,NorOpenBookQA nob,p0,acc,41.17647058823529,2.548271415756938
+main,noreval-1.3,tnn-7b-pretrain-52937,52937.0,noropenbookqa_nob_cf_p1,NorOpenBookQA nob,p1,acc,32.62032085561498,2.4274716559245273
+main,noreval-1.3,tnn-7b-pretrain-52937,52937.0,noropenbookqa_nob_cf_p2,NorOpenBookQA nob,p2,acc,33.68983957219251,2.4472880798745233
+main,noreval-1.3,tnn-7b-pretrain-52937,52937.0,noropenbookqa_nob_cf_p3,NorOpenBookQA nob,p3,acc,36.898395721925134,2.4984434646839215
+main,noreval-1.3,tnn-7b-pretrain-52937,52937.0,noropenbookqa_nob_cf_p4,NorOpenBookQA nob,p4,acc,37.967914438502675,2.5128244349456796
+main,noreval-1.3,tnn-7b-pretrain-52937,52937.0,nrk_quiz_qa_nob_cf_p0,NRK quiz nob,p0,acc,43.77133105802048,0.8367796570006889
+main,noreval-1.3,tnn-7b-pretrain-52937,52937.0,nrk_quiz_qa_nob_cf_p1,NRK quiz nob,p1,acc,40.870307167235495,0.8291709871724444
+main,noreval-1.3,tnn-7b-pretrain-52937,52937.0,nrk_quiz_qa_nob_cf_p2,NRK quiz nob,p2,acc,40.64277588168373,0.8284490568358989
+main,noreval-1.3,tnn-7b-pretrain-52937,52937.0,nrk_quiz_qa_nob_cf_p3,NRK quiz nob,p3,acc,43.77133105802048,0.8367796570006889
+main,noreval-1.3,tnn-7b-pretrain-52937,52937.0,nrk_quiz_qa_nob_cf_p4,NRK quiz nob,p4,acc,43.714448236632535,0.8366586390187302
+wsm_kf,nocola,ema0.01,,nocola_zero,NoCoLA,–,acc,89.28931756729489,0.09822875296447982
+wsm_kf,nocola,ema0.1,,nocola_zero,NoCoLA,–,acc,89.24996973243472,0.09838733331141433
+wsm_kf,nocola,ema1,,nocola_zero,NoCoLA,–,acc,89.13999757859477,0.09882835745358294
+wsm_kf,nocola,global,,nocola_zero,NoCoLA,–,acc,89.1046854191049,0.09896929236936312
+wsm_kf,nocola,kalman,,nocola_zero,NoCoLA,–,acc,89.11780136405828,0.09891698340239077
+wsm_kf,nocola,mean,,nocola_zero,NoCoLA,–,acc,89.27519270349893,0.09828572696755764
+wsm_kf,noreval-1.1,ema0.01,,ncb,NCB,–,acc,84.64285714285714,1.2447134689401953
+wsm_kf,noreval-1.1,ema0.01,,norcommonsenseqa_nob_p0,NorCommonsenseQA nob,p0,acc,47.69539078156313,1.5818329123006667
+wsm_kf,noreval-1.1,ema0.01,,norcommonsenseqa_nno_p0,NorCommonsenseQA nno,p0,acc,41.05263157894737,5.073863564551212
+wsm_kf,noreval-1.1,ema0.01,,noropenbookqa_nob_p0,NorOpenBookQA nob,p0,acc,44.11764705882353,2.5709231627011384
+wsm_kf,noreval-1.1,ema0.01,,nrk_quiz_qa_nob_p0,NRK quiz nob,p0,acc,46.69444444444444,0.8316257344354877
+wsm_kf,noreval-1.1,ema0.01,,norbelebele_p0,NorBelebele,p0,acc,25.666666666666664,1.4567891342380044
+wsm_kf,noreval-1.1,ema0.1,,ncb,NCB,–,acc,84.88095238095238,1.2367626436417245
+wsm_kf,noreval-1.1,ema0.1,,norcommonsenseqa_nob_p0,NorCommonsenseQA nob,p0,acc,46.9939879759519,1.580651533235532
+wsm_kf,noreval-1.1,ema0.1,,norcommonsenseqa_nno_p0,NorCommonsenseQA nno,p0,acc,40.0,5.0529115263991145
+wsm_kf,noreval-1.1,ema0.1,,noropenbookqa_nob_p0,NorOpenBookQA nob,p0,acc,43.58288770053476,2.5674914838027414
+wsm_kf,noreval-1.1,ema0.1,,nrk_quiz_qa_nob_p0,NRK quiz nob,p0,acc,45.77777777777778,0.8304721755223365
+wsm_kf,noreval-1.1,ema0.1,,norbelebele_p0,NorBelebele,p0,acc,26.111111111111114,1.4649486385262194
+wsm_kf,noreval-1.1,ema1,,ncb,NCB,–,acc,84.52380952380952,1.248649604763174
+wsm_kf,noreval-1.1,ema1,,norcommonsenseqa_nob_p0,NorCommonsenseQA nob,p0,acc,46.09218436873748,1.5786720982437676
+wsm_kf,noreval-1.1,ema1,,norcommonsenseqa_nno_p0,NorCommonsenseQA nno,p0,acc,36.84210526315789,4.975332562491167
+wsm_kf,noreval-1.1,ema1,,noropenbookqa_nob_p0,NorOpenBookQA nob,p0,acc,43.04812834224599,2.5637561881158257
+wsm_kf,noreval-1.1,ema1,,nrk_quiz_qa_nob_p0,NRK quiz nob,p0,acc,44.97222222222222,0.8292247155972192
+wsm_kf,noreval-1.1,ema1,,norbelebele_p0,NorBelebele,p0,acc,25.555555555555554,1.4547185072254176
+wsm_kf,noreval-1.1,global,,ncb,NCB,–,acc,84.4047619047619,1.252559885719735
+wsm_kf,noreval-1.1,global,,norcommonsenseqa_nob_p0,NorCommonsenseQA nob,p0,acc,43.587174348697395,1.5704376748658027
+wsm_kf,noreval-1.1,global,,norcommonsenseqa_nno_p0,NorCommonsenseQA nno,p0,acc,36.84210526315789,4.975332562491167
+wsm_kf,noreval-1.1,global,,noropenbookqa_nob_p0,NorOpenBookQA nob,p0,acc,42.513368983957214,2.5597159464715973
+wsm_kf,noreval-1.1,global,,nrk_quiz_qa_nob_p0,NRK quiz nob,p0,acc,44.083333333333336,0.8275932250443812
+wsm_kf,noreval-1.1,global,,norbelebele_p0,NorBelebele,p0,acc,25.222222222222225,1.4484319811433868
+wsm_kf,noreval-1.1,kalman,,ncb,NCB,–,acc,84.4047619047619,1.252559885719735
+wsm_kf,noreval-1.1,kalman,,norcommonsenseqa_nob_p0,NorCommonsenseQA nob,p0,acc,43.7875751503006,1.5712454340838116
+wsm_kf,noreval-1.1,kalman,,norcommonsenseqa_nno_p0,NorCommonsenseQA nno,p0,acc,36.84210526315789,4.975332562491167
+wsm_kf,noreval-1.1,kalman,,noropenbookqa_nob_p0,NorOpenBookQA nob,p0,acc,42.513368983957214,2.5597159464715973
+wsm_kf,noreval-1.1,kalman,,nrk_quiz_qa_nob_p0,NRK quiz nob,p0,acc,44.30555555555556,0.8280262559493974
+wsm_kf,noreval-1.1,kalman,,norbelebele_p0,NorBelebele,p0,acc,24.88888888888889,1.442032345164256
+wsm_kf,noreval-1.1,mean,,ncb,NCB,–,acc,85.47619047619047,1.216415291444454
+wsm_kf,noreval-1.1,mean,,norcommonsenseqa_nob_p0,NorCommonsenseQA nob,p0,acc,48.09619238476954,1.5823675862764903
+wsm_kf,noreval-1.1,mean,,norcommonsenseqa_nno_p0,NorCommonsenseQA nno,p0,acc,42.10526315789473,5.092415229967335
+wsm_kf,noreval-1.1,mean,,noropenbookqa_nob_p0,NorOpenBookQA nob,p0,acc,44.38502673796791,2.572525529756918
+wsm_kf,noreval-1.1,mean,,nrk_quiz_qa_nob_p0,NRK quiz nob,p0,acc,46.88888888888889,0.831834140734934
+wsm_kf,noreval-1.1,mean,,norbelebele_p0,NorBelebele,p0,acc,26.666666666666668,1.474875065147082

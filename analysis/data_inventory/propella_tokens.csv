@@ -1,0 +1,16 @@
+lang,field,category,tokens_B
+nob_Latn,educational_value,high,2.34
+nob_Latn,educational_value,moderate,7.15
+nob_Latn,educational_value,basic,6.37
+nob_Latn,educational_value,minimal,9.58
+nob_Latn,educational_value,none,6.98
+nob_Latn,content_quality,excellent,3.17
+nob_Latn,content_quality,good,20.21
+nob_Latn,content_quality,adequate,5.16
+nob_Latn,content_quality,poor,3.27
+nob_Latn,content_quality,unacceptable,0.62
+nno_Latn,educational_value,high,0.11
+nno_Latn,educational_value,moderate,0.24
+nno_Latn,educational_value,basic,0.27
+nno_Latn,educational_value,minimal,0.42
+nno_Latn,educational_value,none,0.19

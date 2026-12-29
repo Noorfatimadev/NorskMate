@@ -1,0 +1,13 @@
+error_type,n,acc_HF_model_0.6B_0.2Btok,acc_scaling_100m_r10_1Btok
+inflection,20731,0.7802,0.9208
+word choice,15801,0.7001,0.8603
+punctuation,15498,0.6511,0.7026
+missing,12996,0.3727,0.6753
+spelling,12604,0.9541,0.9860
+superfluous,10156,0.9741,0.9820
+order,5936,0.7551,0.9153
+compounding,2758,0.8049,0.9318
+case,2022,0.8353,0.9387
+derivation,547,0.9049,0.9762
+miscellaneous,67,0.9403,0.9851
+TOTAL,99116,0.7369,0.8601

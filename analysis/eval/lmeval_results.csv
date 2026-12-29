@@ -1,0 +1,13 @@
+model,task,metric,value,stderr
+HF_model(0.6B;0.2B tok),nocola_zero,acc,0.7369,0.0014
+HF_model(0.6B;0.2B tok),ncb,acc,0.6524,0.0164
+HF_model(0.6B;0.2B tok),norbelebele_p0,acc,0.2733,0.0149
+HF_model(0.6B;0.2B tok),norcommonsenseqa_nob_p0,acc,0.1844,0.0123
+HF_model(0.6B;0.2B tok),norcommonsenseqa_nob_p0,acc_norm,0.2425,0.0136
+HF_model(0.6B;0.2B tok),norcommonsenseqa_nno_p0,acc,0.2000,0.0413
+HF_model(0.6B;0.2B tok),norcommonsenseqa_nno_p0,acc_norm,0.1368,0.0354
+HF_model(0.6B;0.2B tok),noropenbookqa_nob_p0,acc,0.1818,0.0200
+HF_model(0.6B;0.2B tok),noropenbookqa_nob_p0,acc_norm,0.2941,0.0236
+HF_model(0.6B;0.2B tok),nrk_quiz_qa_nob_p0,acc,0.2697,0.0074
+HF_model(0.6B;0.2B tok),nrk_quiz_qa_nob_p0,acc_norm,0.2936,0.0076
+scaling 100m r10 (1.0B tok),nocola_zero,acc,0.8601,0.0011
