@@ -1,0 +1,23 @@
+# lang name rate   — sampling ratios from README "Training Data" (issue #9): ~10B words, 55% nob/nno, 45% eng
+nob_Latn 10_1 1.0
+nob_Latn 9_1 0.2605
+nob_Latn 8_1 0.2316
+nob_Latn 8_2 0.2316
+nob_Latn 7_1 0.2026
+nob_Latn 7_2 0.2026
+nob_Latn 6_1 0.1737
+nob_Latn 5_1 0.1447
+nno_Latn 10_1 1.0
+nno_Latn 9_1 1.0
+nno_Latn 8_1 1.0
+nno_Latn 7_1 1.0
+nno_Latn 6_1 1.0
+nno_Latn 5_1 1.0
+eng_Latn 10_1.ab 0.1338
+eng_Latn 10_1.ia 0.1338
+eng_Latn 10_1.cc 0.1338
+eng_Latn 10_2.cc 0.1338
+eng_Latn 10_3.cc 0.1338
+eng_Latn 10_4.cc 0.1338
+eng_Latn 10_5.cc 0.1338
+eng_Latn 10_6.cc 0.1338

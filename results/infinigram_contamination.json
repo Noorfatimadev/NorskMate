@@ -1,0 +1,55 @@
+{
+ "index": "v2_dclm_all",
+ "window_chars": 50,
+ "threshold": 0.8,
+ "datasets": {
+  "facebook--belebele": {
+   "items_total": 0,
+   "sampled": 0,
+   "scored": 0,
+   "contaminated": 0,
+   "rate": null,
+   "examples": []
+  },
+  "hcfa--ncb": {
+   "items_total": 807,
+   "sampled": 100,
+   "scored": 100,
+   "contaminated": 0,
+   "rate": 0.0,
+   "examples": []
+  },
+  "ltg--nocola": {
+   "items_total": 116526,
+   "sampled": 100,
+   "scored": 97,
+   "contaminated": 0,
+   "rate": 0.0,
+   "examples": []
+  },
+  "ltg--norcommonsenseqa": {
+   "items_total": 752,
+   "sampled": 100,
+   "scored": 98,
+   "contaminated": 0,
+   "rate": 0.0,
+   "examples": []
+  },
+  "ltg--noropenbookqa": {
+   "items_total": 1538,
+   "sampled": 100,
+   "scored": 97,
+   "contaminated": 0,
+   "rate": 0.0,
+   "examples": []
+  },
+  "ltg--nrk_quiz_qa": {
+   "items_total": 2589,
+   "sampled": 100,
+   "scored": 99,
+   "contaminated": 0,
+   "rate": 0.0,
+   "examples": []
+  }
+ }
+}

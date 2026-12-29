@@ -1,0 +1,22 @@
+
+============================================================================================
+PII SUMMARY
+============================================================================================
+Documents processed:       2,064,727
+Documents with PII:        6,802
+Documents modified:        6,695
+Annotations detected:      13,177
+Annotations modified:      13,018
+Annotations unchanged:     159
+Invalid spans:             0
+Overlapping spans skipped: 0
+
+Type                        Detected    Modified   Unchanged   Invalid   Overlap   Modified %
+--------------------------------------------------------------------------------------------
+private_email                  5,802       5,802           0         0         0       100.0%
+private_phone                  3,977       3,976           1         0         0       100.0%
+private_url                    2,324       2,324           0         0         0       100.0%
+account_number                   778         620         158         0         0        79.7%
+secret                           296         296           0         0         0       100.0%
+
+Elapsed: 680.46 seconds

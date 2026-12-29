@@ -1,0 +1,2937 @@
+{
+  "results": {
+    "ncb_nob": {
+      "name": "ncb_nob",
+      "alias": "ncb_nob",
+      "sample_len": 840,
+      "acc,none": 0.8464285714285714,
+      "acc_stderr,none": 0.012447134689401953,
+      "prob_correct,none": 0.784854380106238,
+      "prob_correct_stderr,none": 0.009534601738489457,
+      "loglikelihood_correct,none": -79.44107142857143,
+      "loglikelihood_correct_stderr,none": 0.8311822011897265,
+      "acc_norm,none": 0.8511904761904762,
+      "acc_norm_stderr,none": 0.012287053829758511,
+      "prob_correct_norm,none": 0.510188088335914,
+      "prob_correct_norm_stderr,none": 0.00043322013036803093,
+      "loglikelihood_correct_norm,none": -0.7659731991720289,
+      "loglikelihood_correct_norm_stderr,none": 0.0062148779596579865
+    },
+    "nocola_nob": {
+      "name": "nocola_nob",
+      "alias": "nocola_nob",
+      "sample_len": 99116,
+      "acc,none": 0.8835909439444691,
+      "acc_stderr,none": 0.0010187070675269517,
+      "prob_correct,none": 0.8536676367284267,
+      "prob_correct_stderr,none": 0.0008691841601312903,
+      "loglikelihood_correct,none": -83.43573817547116,
+      "loglikelihood_correct_stderr,none": 0.12160097835367027,
+      "acc_norm,none": 0.9089450744582106,
+      "acc_norm_stderr,none": 0.0009137993597072765,
+      "prob_correct_norm,none": 0.5187804773118215,
+      "prob_correct_norm_stderr,none": 6.885999235735287e-05,
+      "loglikelihood_correct_norm,none": -0.8414449989995061,
+      "loglikelihood_correct_norm_stderr,none": 0.0005905373424627214
+    },
+    "norcommonsenseqa_nob_cf_p0": {
+      "name": "norcommonsenseqa_nob_cf_p0",
+      "alias": "norcommonsenseqa_nob_cf_p0",
+      "sample_len": 998,
+      "acc,none": 0.4248496993987976,
+      "acc_stderr,none": 0.015655276918846446,
+      "prob_correct,none": 0.40700118228672977,
+      "prob_correct_stderr,none": 0.012150677312295743,
+      "loglikelihood_correct,none": -12.161878444388778,
+      "loglikelihood_correct_stderr,none": 0.140732490942297,
+      "acc_norm,none": 0.4709418837675351,
+      "acc_norm_stderr,none": 0.015808394665706597,
+      "prob_correct_norm,none": 0.26209346247297016,
+      "prob_correct_norm_stderr,none": 0.0031438631949213796,
+      "loglikelihood_correct_norm,none": -1.2467562012831315,
+      "loglikelihood_correct_norm_stderr,none": 0.020099807427419514,
+      "acc_mutual_info,none": 0.4498997995991984,
+      "acc_mutual_info_stderr,none": 0.01575546489132023,
+      "prob_correct_mutual_info,none": 0.42566352211533137,
+      "prob_correct_mutual_info_stderr,none": 0.012493447971785534,
+      "loglikelihood_correct_mutual_info,none": 7.048761585671342,
+      "loglikelihood_correct_mutual_info_stderr,none": 0.14369640750774743
+    },
+    "norcommonsenseqa_nob_cf_p1": {
+      "name": "norcommonsenseqa_nob_cf_p1",
+      "alias": "norcommonsenseqa_nob_cf_p1",
+      "sample_len": 998,
+      "acc,none": 0.42384769539078154,
+      "acc_stderr,none": 0.015650419591912337,
+      "prob_correct,none": 0.38908779263422405,
+      "prob_correct_stderr,none": 0.011871804290568751,
+      "loglikelihood_correct,none": -11.65407377254509,
+      "loglikelihood_correct_stderr,none": 0.14000066288151858,
+      "acc_norm,none": 0.45490981963927857,
+      "acc_norm_stderr,none": 0.01577063773850236,
+      "prob_correct_norm,none": 0.25761021953464774,
+      "prob_correct_norm_stderr,none": 0.0029533420438731363,
+      "loglikelihood_correct_norm,none": -1.1822881545142383,
+      "loglikelihood_correct_norm_stderr,none": 0.018739957662941342,
+      "acc_mutual_info,none": 0.43286573146292584,
+      "acc_mutual_info_stderr,none": 0.015691771252574434,
+      "prob_correct_mutual_info,none": 0.4128224374824312,
+      "prob_correct_mutual_info_stderr,none": 0.012370843809359398,
+      "loglikelihood_correct_mutual_info,none": 7.55656625751503,
+      "loglikelihood_correct_mutual_info_stderr,none": 0.1325839257238021
+    },
+    "norcommonsenseqa_nob_cf_p2": {
+      "name": "norcommonsenseqa_nob_cf_p2",
+      "alias": "norcommonsenseqa_nob_cf_p2",
+      "sample_len": 998,
+      "acc,none": 0.43887775551102204,
+      "acc_stderr,none": 0.015716395467412173,
+      "prob_correct,none": 0.415124689071895,
+      "prob_correct_stderr,none": 0.012137424385822613,
+      "loglikelihood_correct,none": -11.427750031312625,
+      "loglikelihood_correct_stderr,none": 0.1387509647415139,
+      "acc_norm,none": 0.48096192384769537,
+      "acc_norm_stderr,none": 0.015823675862764904,
+      "prob_correct_norm,none": 0.2631480926063883,
+      "prob_correct_norm_stderr,none": 0.00305195828924963,
+      "loglikelihood_correct_norm,none": -1.1652608867758005,
+      "loglikelihood_correct_norm_stderr,none": 0.018880978712684356,
+      "acc_mutual_info,none": 0.46392785571142287,
+      "acc_mutual_info_stderr,none": 0.015793895714228325,
+      "prob_correct_mutual_info,none": 0.4348445768552421,
+      "prob_correct_mutual_info_stderr,none": 0.01255401398173833,
+      "loglikelihood_correct_mutual_info,none": 7.782889998747495,
+      "loglikelihood_correct_mutual_info_stderr,none": 0.1396197790637658
+    },
+    "norcommonsenseqa_nob_cf_p3": {
+      "name": "norcommonsenseqa_nob_cf_p3",
+      "alias": "norcommonsenseqa_nob_cf_p3",
+      "sample_len": 998,
+      "acc,none": 0.4248496993987976,
+      "acc_stderr,none": 0.015655276918846446,
+      "prob_correct,none": 0.40623043565652567,
+      "prob_correct_stderr,none": 0.012074356152277782,
+      "loglikelihood_correct,none": -11.8354717246994,
+      "loglikelihood_correct_stderr,none": 0.137367101354941,
+      "acc_norm,none": 0.4759519038076152,
+      "acc_norm_stderr,none": 0.015816832985353975,
+      "prob_correct_norm,none": 0.2621074311442658,
+      "prob_correct_norm_stderr,none": 0.0030830790013011105,
+      "loglikelihood_correct_norm,none": -1.2094245825225889,
+      "loglikelihood_correct_norm_stderr,none": 0.019301900121354458,
+      "acc_mutual_info,none": 0.44488977955911824,
+      "acc_mutual_info_stderr,none": 0.015738677884358655,
+      "prob_correct_mutual_info,none": 0.42558202560367675,
+      "prob_correct_mutual_info_stderr,none": 0.012447836986456733,
+      "loglikelihood_correct_mutual_info,none": 7.375168305360721,
+      "loglikelihood_correct_mutual_info_stderr,none": 0.13938767377460706
+    },
+    "norcommonsenseqa_nob_cf_p4": {
+      "name": "norcommonsenseqa_nob_cf_p4",
+      "alias": "norcommonsenseqa_nob_cf_p4",
+      "sample_len": 998,
+      "acc,none": 0.4148296593186373,
+      "acc_stderr,none": 0.015603731681729432,
+      "prob_correct,none": 0.3832192068370433,
+      "prob_correct_stderr,none": 0.011818073464505483,
+      "loglikelihood_correct,none": -11.972695390781563,
+      "loglikelihood_correct_stderr,none": 0.1410171281618968,
+      "acc_norm,none": 0.43887775551102204,
+      "acc_norm_stderr,none": 0.015716395467412173,
+      "prob_correct_norm,none": 0.2563379616803732,
+      "prob_correct_norm_stderr,none": 0.002977451544440189,
+      "loglikelihood_correct_norm,none": -1.2166319833997645,
+      "loglikelihood_correct_norm_stderr,none": 0.01915437273429429,
+      "acc_mutual_info,none": 0.4338677354709419,
+      "acc_mutual_info_stderr,none": 0.015696038367996157,
+      "prob_correct_mutual_info,none": 0.4080129670470018,
+      "prob_correct_mutual_info_stderr,none": 0.012272114957570284,
+      "loglikelihood_correct_mutual_info,none": 7.237944639278557,
+      "loglikelihood_correct_mutual_info_stderr,none": 0.1329948840272847
+    },
+    "norcommonsenseqa_nno_cf_p0": {
+      "name": "norcommonsenseqa_nno_cf_p0",
+      "alias": "norcommonsenseqa_nno_cf_p0",
+      "sample_len": 95,
+      "acc,none": 0.2736842105263158,
+      "acc_stderr,none": 0.0459857937631926,
+      "prob_correct,none": 0.30032803597290114,
+      "prob_correct_stderr,none": 0.038805193372712536,
+      "loglikelihood_correct,none": -14.405263157894737,
+      "loglikelihood_correct_stderr,none": 0.5918871164806454,
+      "acc_norm,none": 0.35789473684210527,
+      "acc_norm_stderr,none": 0.04944436957628256,
+      "prob_correct_norm,none": 0.233391137722333,
+      "prob_correct_norm_stderr,none": 0.006912716997476887,
+      "loglikelihood_correct_norm,none": -1.0790282063777537,
+      "loglikelihood_correct_norm_stderr,none": 0.04715755276932141,
+      "acc_mutual_info,none": 0.42105263157894735,
+      "acc_mutual_info_stderr,none": 0.05092415229967335,
+      "prob_correct_mutual_info,none": 0.3890586192444051,
+      "prob_correct_mutual_info_stderr,none": 0.04113656231282,
+      "loglikelihood_correct_mutual_info,none": 11.932236842105263,
+      "loglikelihood_correct_mutual_info_stderr,none": 0.6291998539575185
+    },
+    "norcommonsenseqa_nno_cf_p1": {
+      "name": "norcommonsenseqa_nno_cf_p1",
+      "alias": "norcommonsenseqa_nno_cf_p1",
+      "sample_len": 95,
+      "acc,none": 0.3263157894736842,
+      "acc_stderr,none": 0.04835966701461422,
+      "prob_correct,none": 0.29423720149577226,
+      "prob_correct_stderr,none": 0.03841764836778416,
+      "loglikelihood_correct,none": -14.480263157894736,
+      "loglikelihood_correct_stderr,none": 0.5727963893920472,
+      "acc_norm,none": 0.3263157894736842,
+      "acc_norm_stderr,none": 0.04835966701461422,
+      "prob_correct_norm,none": 0.22962698044728178,
+      "prob_correct_norm_stderr,none": 0.006709433508046668,
+      "loglikelihood_correct_norm,none": -1.0851958900687362,
+      "loglikelihood_correct_norm_stderr,none": 0.04752978889657054,
+      "acc_mutual_info,none": 0.37894736842105264,
+      "acc_mutual_info_stderr,none": 0.05003682265239203,
+      "prob_correct_mutual_info,none": 0.37460065546934807,
+      "prob_correct_mutual_info_stderr,none": 0.04159656841262595,
+      "loglikelihood_correct_mutual_info,none": 11.857236842105262,
+      "loglikelihood_correct_mutual_info_stderr,none": 0.6245704102833992
+    },
+    "norcommonsenseqa_nno_cf_p2": {
+      "name": "norcommonsenseqa_nno_cf_p2",
+      "alias": "norcommonsenseqa_nno_cf_p2",
+      "sample_len": 95,
+      "acc,none": 0.30526315789473685,
+      "acc_stderr,none": 0.04749888714562777,
+      "prob_correct,none": 0.31159609366801055,
+      "prob_correct_stderr,none": 0.0397569112433373,
+      "loglikelihood_correct,none": -13.399506578947369,
+      "loglikelihood_correct_stderr,none": 0.569148126386204,
+      "acc_norm,none": 0.37894736842105264,
+      "acc_norm_stderr,none": 0.05003682265239203,
+      "prob_correct_norm,none": 0.2350347956369569,
+      "prob_correct_norm_stderr,none": 0.006908524546615,
+      "loglikelihood_correct_norm,none": -1.003177944893921,
+      "loglikelihood_correct_norm_stderr,none": 0.04603089608813007,
+      "acc_mutual_info,none": 0.3894736842105263,
+      "acc_mutual_info_stderr,none": 0.050295291171453975,
+      "prob_correct_mutual_info,none": 0.40234414621770287,
+      "prob_correct_mutual_info_stderr,none": 0.042245679402732834,
+      "loglikelihood_correct_mutual_info,none": 12.937993421052632,
+      "loglikelihood_correct_mutual_info_stderr,none": 0.6224663639132776
+    },
+    "norcommonsenseqa_nno_cf_p3": {
+      "name": "norcommonsenseqa_nno_cf_p3",
+      "alias": "norcommonsenseqa_nno_cf_p3",
+      "sample_len": 95,
+      "acc,none": 0.30526315789473685,
+      "acc_stderr,none": 0.04749888714562777,
+      "prob_correct,none": 0.2991843586215232,
+      "prob_correct_stderr,none": 0.038932281573819935,
+      "loglikelihood_correct,none": -14.208717105263158,
+      "loglikelihood_correct_stderr,none": 0.59872848882336,
+      "acc_norm,none": 0.3263157894736842,
+      "acc_norm_stderr,none": 0.04835966701461422,
+      "prob_correct_norm,none": 0.2329420320379565,
+      "prob_correct_norm_stderr,none": 0.006934409600865524,
+      "loglikelihood_correct_norm,none": -1.0589449103252462,
+      "loglikelihood_correct_norm_stderr,none": 0.04748638616080001,
+      "acc_mutual_info,none": 0.3894736842105263,
+      "acc_mutual_info_stderr,none": 0.050295291171453975,
+      "prob_correct_mutual_info,none": 0.39138605133028503,
+      "prob_correct_mutual_info_stderr,none": 0.041173206647657536,
+      "loglikelihood_correct_mutual_info,none": 12.128782894736842,
+      "loglikelihood_correct_mutual_info_stderr,none": 0.6222802541643766
+    },
+    "norcommonsenseqa_nno_cf_p4": {
+      "name": "norcommonsenseqa_nno_cf_p4",
+      "alias": "norcommonsenseqa_nno_cf_p4",
+      "sample_len": 95,
+      "acc,none": 0.28421052631578947,
+      "acc_stderr,none": 0.04652097479896195,
+      "prob_correct,none": 0.28941181523003,
+      "prob_correct_stderr,none": 0.0383869067558733,
+      "loglikelihood_correct,none": -14.620230263157895,
+      "loglikelihood_correct_stderr,none": 0.5796917174081826,
+      "acc_norm,none": 0.35789473684210527,
+      "acc_norm_stderr,none": 0.04944436957628256,
+      "prob_correct_norm,none": 0.22954120761324265,
+      "prob_correct_norm_stderr,none": 0.006793432177568919,
+      "loglikelihood_correct_norm,none": -1.1008508129998906,
+      "loglikelihood_correct_norm_stderr,none": 0.05185395638153585,
+      "acc_mutual_info,none": 0.3473684210526316,
+      "acc_mutual_info_stderr,none": 0.0491094740077666,
+      "prob_correct_mutual_info,none": 0.37563460910544433,
+      "prob_correct_mutual_info_stderr,none": 0.04139582049246507,
+      "loglikelihood_correct_mutual_info,none": 11.717269736842105,
+      "loglikelihood_correct_mutual_info_stderr,none": 0.64313231042501
+    },
+    "noropenbookqa_nob_cf_p0": {
+      "name": "noropenbookqa_nob_cf_p0",
+      "alias": "noropenbookqa_nob_cf_p0",
+      "sample_len": 374,
+      "acc,none": 0.4358288770053476,
+      "acc_stderr,none": 0.025674914838027415,
+      "prob_correct,none": 0.40086142407659564,
+      "prob_correct_stderr,none": 0.02126789567462249,
+      "loglikelihood_correct,none": -15.756416198404077,
+      "loglikelihood_correct_stderr,none": 0.5541761457681375,
+      "acc_norm,none": 0.5401069518716578,
+      "acc_norm_stderr,none": 0.025805595773423885,
+      "prob_correct_norm,none": 0.3168650433756517,
+      "prob_correct_norm_stderr,none": 0.006257961389604188,
+      "loglikelihood_correct_norm,none": -1.0396009272934068,
+      "loglikelihood_correct_norm_stderr,none": 0.034571258691688755,
+      "acc_mutual_info,none": 0.5213903743315508,
+      "acc_mutual_info_stderr,none": 0.02586531686092858,
+      "prob_correct_mutual_info,none": 0.5052386522793234,
+      "prob_correct_mutual_info_stderr,none": 0.021994306747100206,
+      "loglikelihood_correct_mutual_info,none": 10.379195432611965,
+      "loglikelihood_correct_mutual_info_stderr,none": 0.30593758044600233
+    },
+    "noropenbookqa_nob_cf_p1": {
+      "name": "noropenbookqa_nob_cf_p1",
+      "alias": "noropenbookqa_nob_cf_p1",
+      "sample_len": 374,
+      "acc,none": 0.34759358288770054,
+      "acc_stderr,none": 0.024657019079239336,
+      "prob_correct,none": 0.3369416712917335,
+      "prob_correct_stderr,none": 0.020212707202941847,
+      "loglikelihood_correct,none": -19.024419284759357,
+      "loglikelihood_correct_stderr,none": 0.5795546766075692,
+      "acc_norm,none": 0.4679144385026738,
+      "acc_norm_stderr,none": 0.02583565904196065,
+      "prob_correct_norm,none": 0.30449644576678464,
+      "prob_correct_norm_stderr,none": 0.0061429165677560705,
+      "loglikelihood_correct_norm,none": -1.3024759520957545,
+      "loglikelihood_correct_norm_stderr,none": 0.03665469741308643,
+      "acc_mutual_info,none": 0.45989304812834225,
+      "acc_mutual_info_stderr,none": 0.025805595773423885,
+      "prob_correct_mutual_info,none": 0.4392391751099889,
+      "prob_correct_mutual_info_stderr,none": 0.021128855212710095,
+      "loglikelihood_correct_mutual_info,none": 7.111192346256685,
+      "loglikelihood_correct_mutual_info_stderr,none": 0.29127531459454964
+    },
+    "noropenbookqa_nob_cf_p2": {
+      "name": "noropenbookqa_nob_cf_p2",
+      "alias": "noropenbookqa_nob_cf_p2",
+      "sample_len": 374,
+      "acc,none": 0.34759358288770054,
+      "acc_stderr,none": 0.024657019079239336,
+      "prob_correct,none": 0.3447464290322281,
+      "prob_correct_stderr,none": 0.020386472851677582,
+      "loglikelihood_correct,none": -17.299548796791445,
+      "loglikelihood_correct_stderr,none": 0.5781030874341888,
+      "acc_norm,none": 0.4625668449197861,
+      "acc_norm_stderr,none": 0.025816363189128277,
+      "prob_correct_norm,none": 0.3022919526291987,
+      "prob_correct_norm_stderr,none": 0.005509381039094939,
+      "loglikelihood_correct_norm,none": -1.1473778866963082,
+      "loglikelihood_correct_norm_stderr,none": 0.0327800268911974,
+      "acc_mutual_info,none": 0.4625668449197861,
+      "acc_mutual_info_stderr,none": 0.025816363189128277,
+      "prob_correct_mutual_info,none": 0.45092679920620377,
+      "prob_correct_mutual_info_stderr,none": 0.021424385804970237,
+      "loglikelihood_correct_mutual_info,none": 8.836062834224599,
+      "loglikelihood_correct_mutual_info_stderr,none": 0.2970775474226277
+    },
+    "noropenbookqa_nob_cf_p3": {
+      "name": "noropenbookqa_nob_cf_p3",
+      "alias": "noropenbookqa_nob_cf_p3",
+      "sample_len": 374,
+      "acc,none": 0.38235294117647056,
+      "acc_stderr,none": 0.025162164112323037,
+      "prob_correct,none": 0.36311713926063865,
+      "prob_correct_stderr,none": 0.020803669633185026,
+      "loglikelihood_correct,none": -17.935552097259357,
+      "loglikelihood_correct_stderr,none": 0.5715415734348168,
+      "acc_norm,none": 0.48128342245989303,
+      "acc_norm_stderr,none": 0.025870873916930163,
+      "prob_correct_norm,none": 0.3092218699061786,
+      "prob_correct_norm_stderr,none": 0.006228543901082261,
+      "loglikelihood_correct_norm,none": -1.2189354430003507,
+      "loglikelihood_correct_norm_stderr,none": 0.03645280405081319,
+      "acc_mutual_info,none": 0.4839572192513369,
+      "acc_mutual_info_stderr,none": 0.025875689066777792,
+      "prob_correct_mutual_info,none": 0.46741372573079765,
+      "prob_correct_mutual_info_stderr,none": 0.02168614783375968,
+      "loglikelihood_correct_mutual_info,none": 8.200059533756685,
+      "loglikelihood_correct_mutual_info_stderr,none": 0.311285385293938
+    },
+    "noropenbookqa_nob_cf_p4": {
+      "name": "noropenbookqa_nob_cf_p4",
+      "alias": "noropenbookqa_nob_cf_p4",
+      "sample_len": 374,
+      "acc,none": 0.37433155080213903,
+      "acc_stderr,none": 0.0250579725090296,
+      "prob_correct,none": 0.3652823812127837,
+      "prob_correct_stderr,none": 0.02090982453439932,
+      "loglikelihood_correct,none": -17.281845337566846,
+      "loglikelihood_correct_stderr,none": 0.5793564576426631,
+      "acc_norm,none": 0.4679144385026738,
+      "acc_norm_stderr,none": 0.02583565904196065,
+      "prob_correct_norm,none": 0.3073420337173268,
+      "prob_correct_norm_stderr,none": 0.005829998177534765,
+      "loglikelihood_correct_norm,none": -1.1416458602761814,
+      "loglikelihood_correct_norm_stderr,none": 0.03191344660873265,
+      "acc_mutual_info,none": 0.48128342245989303,
+      "acc_mutual_info_stderr,none": 0.025870873916930163,
+      "prob_correct_mutual_info,none": 0.464276130828911,
+      "prob_correct_mutual_info_stderr,none": 0.0216458236921548,
+      "loglikelihood_correct_mutual_info,none": 8.853766293449198,
+      "loglikelihood_correct_mutual_info_stderr,none": 0.30358648085772005
+    },
+    "nrk_quiz_qa_nob_cf_p0": {
+      "name": "nrk_quiz_qa_nob_cf_p0",
+      "alias": "nrk_quiz_qa_nob_cf_p0",
+      "sample_len": 3516,
+      "acc,none": 0.4109783845278726,
+      "acc_stderr,none": 0.008298745418879755,
+      "prob_correct,none": 0.3976057374725225,
+      "prob_correct_stderr,none": 0.00634788226715047,
+      "loglikelihood_correct,none": -13.76095049861348,
+      "loglikelihood_correct_stderr,none": 0.20769672463071343,
+      "acc_norm,none": 0.41638225255972694,
+      "acc_norm_stderr,none": 0.008314721084786016,
+      "prob_correct_norm,none": 0.3117151502117407,
+      "prob_correct_norm_stderr,none": 0.0019679607590498034,
+      "loglikelihood_correct_norm,none": -1.0914255657433636,
+      "loglikelihood_correct_norm_stderr,none": 0.014655299743926122,
+      "acc_mutual_info,none": 0.4058589306029579,
+      "acc_mutual_info_stderr,none": 0.00828265697457051,
+      "prob_correct_mutual_info,none": 0.3904827353950541,
+      "prob_correct_mutual_info_stderr,none": 0.006368737725707214,
+      "loglikelihood_correct_mutual_info,none": 10.56470365383248,
+      "loglikelihood_correct_mutual_info_stderr,none": 0.10185310066766395
+    },
+    "nrk_quiz_qa_nob_cf_p1": {
+      "name": "nrk_quiz_qa_nob_cf_p1",
+      "alias": "nrk_quiz_qa_nob_cf_p1",
+      "sample_len": 3516,
+      "acc,none": 0.39220705346985213,
+      "acc_stderr,none": 0.008235175580152835,
+      "prob_correct,none": 0.3799116185087005,
+      "prob_correct_stderr,none": 0.006199295889466725,
+      "loglikelihood_correct,none": -13.873330733610636,
+      "loglikelihood_correct_stderr,none": 0.21104778637866287,
+      "acc_norm,none": 0.4044368600682594,
+      "acc_norm_stderr,none": 0.008278022562754336,
+      "prob_correct_norm,none": 0.3069731416204709,
+      "prob_correct_norm_stderr,none": 0.0018897006754072737,
+      "loglikelihood_correct_norm,none": -1.0690223428087728,
+      "loglikelihood_correct_norm_stderr,none": 0.01307691089564224,
+      "acc_mutual_info,none": 0.38026166097838454,
+      "acc_mutual_info_stderr,none": 0.008188093395144484,
+      "prob_correct_mutual_info,none": 0.3715390425675852,
+      "prob_correct_mutual_info_stderr,none": 0.0062314695900634095,
+      "loglikelihood_correct_mutual_info,none": 10.452323418835324,
+      "loglikelihood_correct_mutual_info_stderr,none": 0.09620059677891935
+    },
+    "nrk_quiz_qa_nob_cf_p2": {
+      "name": "nrk_quiz_qa_nob_cf_p2",
+      "alias": "nrk_quiz_qa_nob_cf_p2",
+      "sample_len": 3516,
+      "acc,none": 0.38964732650739475,
+      "acc_stderr,none": 0.008225524709305498,
+      "prob_correct,none": 0.3788326088698918,
+      "prob_correct_stderr,none": 0.006216521907309486,
+      "loglikelihood_correct,none": -14.124728917804322,
+      "loglikelihood_correct_stderr,none": 0.2113826539514794,
+      "acc_norm,none": 0.40159271899886234,
+      "acc_norm_stderr,none": 0.008268537207523127,
+      "prob_correct_norm,none": 0.30688599689607093,
+      "prob_correct_norm_stderr,none": 0.0019048129991085102,
+      "loglikelihood_correct_norm,none": -1.0958553877848967,
+      "loglikelihood_correct_norm_stderr,none": 0.013274489887586512,
+      "acc_mutual_info,none": 0.3808304891922639,
+      "acc_mutual_info_stderr,none": 0.008190453932293715,
+      "prob_correct_mutual_info,none": 0.37102898361847747,
+      "prob_correct_mutual_info_stderr,none": 0.006235409704742014,
+      "loglikelihood_correct_mutual_info,none": 10.200925234641637,
+      "loglikelihood_correct_mutual_info_stderr,none": 0.09642507896550565
+    },
+    "nrk_quiz_qa_nob_cf_p3": {
+      "name": "nrk_quiz_qa_nob_cf_p3",
+      "alias": "nrk_quiz_qa_nob_cf_p3",
+      "sample_len": 3516,
+      "acc,none": 0.4109783845278726,
+      "acc_stderr,none": 0.008298745418879755,
+      "prob_correct,none": 0.3976057374725225,
+      "prob_correct_stderr,none": 0.00634788226715047,
+      "loglikelihood_correct,none": -13.76095049861348,
+      "loglikelihood_correct_stderr,none": 0.20769672463071343,
+      "acc_norm,none": 0.41638225255972694,
+      "acc_norm_stderr,none": 0.008314721084786016,
+      "prob_correct_norm,none": 0.3117151502117407,
+      "prob_correct_norm_stderr,none": 0.0019679607590498034,
+      "loglikelihood_correct_norm,none": -1.0914255657433636,
+      "loglikelihood_correct_norm_stderr,none": 0.014655299743926122,
+      "acc_mutual_info,none": 0.4058589306029579,
+      "acc_mutual_info_stderr,none": 0.00828265697457051,
+      "prob_correct_mutual_info,none": 0.3904827353950541,
+      "prob_correct_mutual_info_stderr,none": 0.006368737725707214,
+      "loglikelihood_correct_mutual_info,none": 10.56470365383248,
+      "loglikelihood_correct_mutual_info_stderr,none": 0.10185310066766395
+    },
+    "nrk_quiz_qa_nob_cf_p4": {
+      "name": "nrk_quiz_qa_nob_cf_p4",
+      "alias": "nrk_quiz_qa_nob_cf_p4",
+      "sample_len": 3516,
+      "acc,none": 0.4109783845278726,
+      "acc_stderr,none": 0.008298745418879755,
+      "prob_correct,none": 0.3923098475941608,
+      "prob_correct_stderr,none": 0.006303455378281441,
+      "loglikelihood_correct,none": -13.503946245733788,
+      "loglikelihood_correct_stderr,none": 0.20729744108787299,
+      "acc_norm,none": 0.41439135381114905,
+      "acc_norm_stderr,none": 0.008308955214472266,
+      "prob_correct_norm,none": 0.31057597569567846,
+      "prob_correct_norm_stderr,none": 0.0019249036815335247,
+      "loglikelihood_correct_norm,none": -1.0423432575951066,
+      "loglikelihood_correct_norm_stderr,none": 0.013202728109962269,
+      "acc_mutual_info,none": 0.39618885096700796,
+      "acc_mutual_info_stderr,none": 0.00824971649733068,
+      "prob_correct_mutual_info,none": 0.38554869882116016,
+      "prob_correct_mutual_info_stderr,none": 0.006343218344031764,
+      "loglikelihood_correct_mutual_info,none": 10.821707906712174,
+      "loglikelihood_correct_mutual_info_stderr,none": 0.1003290566512463
+    }
+  },
+  "group_subtasks": {},
+  "configs": {
+    "ncb_nob": {
+      "task": "ncb_nob",
+      "dataset_path": "hcfa/ncb",
+      "dataset_kwargs": {
+        "revision": "12ac3a4cb6a33fd8dd9862ce6bdc2f91933b4480"
+      },
+      "test_split": "train",
+      "doc_to_text": "",
+      "doc_to_target": 0,
+      "unsafe_code": false,
+      "doc_to_choice": "def choices(doc):\n    return [doc[\"correct\"], doc[\"wrong\"]]\n",
+      "process_results": "    def process_results(doc, results):\n        metrics, predictions = score_choices(\n            results, choices(doc), gold_indices(doc), expect_mutual_info\n        )\n        if postprocess is not None:\n            postprocess(metrics, predictions, doc)\n        return metrics\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "",
+        "doc_to_choice": "<function choices at 0x14f00815fd80>",
+        "doc_to_target": 0,
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "acc_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "prob_correct",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "prob_correct_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "loglikelihood_correct",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "loglikelihood_correct_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.3,
+        "primary_metric": "acc",
+        "random_baseline": 0.5,
+        "category": "linguistic_knowledge",
+        "language": "nob",
+        "pretrained": "/cluster/work/projects/nn12345k/noorfa/hf_ckpts/tnn-7b-it0035144",
+        "dtype": "bfloat16",
+        "config_source": "/cluster/work/projects/nn12345k/noorfa/noreval13/tasks/ncb/nob/ncb_nob.yaml"
+      }
+    },
+    "nocola_nob": {
+      "task": "nocola_nob",
+      "dataset_path": "ltg/nocola",
+      "dataset_kwargs": {
+        "revision": "f967876aaf35a55aa651cf122b81ba33fe6c2bfe"
+      },
+      "test_split": "test",
+      "doc_to_text": "",
+      "doc_to_target": 0,
+      "unsafe_code": false,
+      "doc_to_choice": "def choices(doc):\n    return [doc[\"correct_text\"], doc[\"incorrect_text\"]]\n",
+      "process_results": "    def process_results(doc, results):\n        metrics, predictions = score_choices(\n            results, choices(doc), gold_indices(doc), expect_mutual_info\n        )\n        if postprocess is not None:\n            postprocess(metrics, predictions, doc)\n        return metrics\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "",
+        "doc_to_choice": "<function choices at 0x14f006eff600>",
+        "doc_to_target": 0,
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "acc_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "prob_correct",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "prob_correct_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "loglikelihood_correct",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "loglikelihood_correct_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.3,
+        "primary_metric": "acc",
+        "random_baseline": 0.5,
+        "category": "linguistic_knowledge",
+        "language": "nob",
+        "pretrained": "/cluster/work/projects/nn12345k/noorfa/hf_ckpts/tnn-7b-it0035144",
+        "dtype": "bfloat16",
+        "config_source": "/cluster/work/projects/nn12345k/noorfa/noreval13/tasks/nocola/nob/nocola_nob.yaml"
+      }
+    },
+    "norcommonsenseqa_nno_cf_p0": {
+      "task": "norcommonsenseqa_nno_cf_p0",
+      "dataset_path": "ltg/norcommonsenseqa",
+      "dataset_name": "nn",
+      "dataset_kwargs": {
+        "revision": "c8a282bc55cec9583466ccfd5884310b47ba9894"
+      },
+      "test_split": "train",
+      "doc_to_text": "Spørsmål: {{question}}\n\nSvar:",
+      "doc_to_target": "{{choices.label.index(answer)}}",
+      "unsafe_code": false,
+      "doc_to_choice": "def choices_text(doc):\n    return doc[\"choices\"][\"text\"]\n",
+      "process_results": "    def process_results(doc, results):\n        metrics, predictions = score_choices(\n            results, choices(doc), gold_indices(doc), expect_mutual_info\n        )\n        if postprocess is not None:\n            postprocess(metrics, predictions, doc)\n        return metrics\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "Spørsmål: {{question}}\n\nSvar:",
+        "doc_to_choice": "<function choices_text at 0x14efed91f880>",
+        "doc_to_target": "{{choices.label.index(answer)}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "acc_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "acc_mutual_info",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "prob_correct",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "prob_correct_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "prob_correct_mutual_info",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "loglikelihood_correct",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "loglikelihood_correct_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "loglikelihood_correct_mutual_info",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.3,
+        "primary_metric": "acc_norm",
+        "random_baseline": 0.2,
+        "category": "world_knowledge_and_reasoning",
+        "language": "nno",
+        "pretrained": "/cluster/work/projects/nn12345k/noorfa/hf_ckpts/tnn-7b-it0035144",
+        "dtype": "bfloat16",
+        "config_source": "/cluster/work/projects/nn12345k/noorfa/noreval13/tasks/norcommonsenseqa/nno/norcommonsenseqa_nno_cf_p0.yaml"
+      }
+    },
+    "norcommonsenseqa_nno_cf_p1": {
+      "task": "norcommonsenseqa_nno_cf_p1",
+      "dataset_path": "ltg/norcommonsenseqa",
+      "dataset_name": "nn",
+      "dataset_kwargs": {
+        "revision": "c8a282bc55cec9583466ccfd5884310b47ba9894"
+      },
+      "test_split": "train",
+      "doc_to_text": "{{question}}\nKva er rett svar på spørsmålet?\n\nSvar:",
+      "doc_to_target": "{{choices.label.index(answer)}}",
+      "unsafe_code": false,
+      "doc_to_choice": "def choices_text(doc):\n    return doc[\"choices\"][\"text\"]\n",
+      "process_results": "    def process_results(doc, results):\n        metrics, predictions = score_choices(\n            results, choices(doc), gold_indices(doc), expect_mutual_info\n        )\n        if postprocess is not None:\n            postprocess(metrics, predictions, doc)\n        return metrics\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question}}\nKva er rett svar på spørsmålet?\n\nSvar:",
+        "doc_to_choice": "<function choices_text at 0x14efed91f880>",
+        "doc_to_target": "{{choices.label.index(answer)}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "acc_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "acc_mutual_info",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "prob_correct",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "prob_correct_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "prob_correct_mutual_info",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "loglikelihood_correct",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "loglikelihood_correct_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "loglikelihood_correct_mutual_info",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.3,
+        "primary_metric": "acc_norm",
+        "random_baseline": 0.2,
+        "category": "world_knowledge_and_reasoning",
+        "language": "nno",
+        "pretrained": "/cluster/work/projects/nn12345k/noorfa/hf_ckpts/tnn-7b-it0035144",
+        "dtype": "bfloat16",
+        "config_source": "/cluster/work/projects/nn12345k/noorfa/noreval13/tasks/norcommonsenseqa/nno/norcommonsenseqa_nno_cf_p1.yaml"
+      }
+    },
+    "norcommonsenseqa_nno_cf_p2": {
+      "task": "norcommonsenseqa_nno_cf_p2",
+      "dataset_path": "ltg/norcommonsenseqa",
+      "dataset_name": "nn",
+      "dataset_kwargs": {
+        "revision": "c8a282bc55cec9583466ccfd5884310b47ba9894"
+      },
+      "test_split": "train",
+      "doc_to_text": "Kva er svaret på følgande spørsmål: {{question}}\n\nSvar:",
+      "doc_to_target": "{{choices.label.index(answer)}}",
+      "unsafe_code": false,
+      "doc_to_choice": "def choices_text(doc):\n    return doc[\"choices\"][\"text\"]\n",
+      "process_results": "    def process_results(doc, results):\n        metrics, predictions = score_choices(\n            results, choices(doc), gold_indices(doc), expect_mutual_info\n        )\n        if postprocess is not None:\n            postprocess(metrics, predictions, doc)\n        return metrics\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "Kva er svaret på følgande spørsmål: {{question}}\n\nSvar:",
+        "doc_to_choice": "<function choices_text at 0x14efed91f880>",
+        "doc_to_target": "{{choices.label.index(answer)}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "acc_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "acc_mutual_info",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "prob_correct",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "prob_correct_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "prob_correct_mutual_info",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "loglikelihood_correct",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "loglikelihood_correct_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "loglikelihood_correct_mutual_info",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.3,
+        "primary_metric": "acc_norm",
+        "random_baseline": 0.2,
+        "category": "world_knowledge_and_reasoning",
+        "language": "nno",
+        "pretrained": "/cluster/work/projects/nn12345k/noorfa/hf_ckpts/tnn-7b-it0035144",
+        "dtype": "bfloat16",
+        "config_source": "/cluster/work/projects/nn12345k/noorfa/noreval13/tasks/norcommonsenseqa/nno/norcommonsenseqa_nno_cf_p2.yaml"
+      }
+    },
+    "norcommonsenseqa_nno_cf_p3": {
+      "task": "norcommonsenseqa_nno_cf_p3",
+      "dataset_path": "ltg/norcommonsenseqa",
+      "dataset_name": "nn",
+      "dataset_kwargs": {
+        "revision": "c8a282bc55cec9583466ccfd5884310b47ba9894"
+      },
+      "test_split": "train",
+      "doc_to_text": "{{question}}\n\nSvar:",
+      "doc_to_target": "{{choices.label.index(answer)}}",
+      "unsafe_code": false,
+      "doc_to_choice": "def choices_text(doc):\n    return doc[\"choices\"][\"text\"]\n",
+      "process_results": "    def process_results(doc, results):\n        metrics, predictions = score_choices(\n            results, choices(doc), gold_indices(doc), expect_mutual_info\n        )\n        if postprocess is not None:\n            postprocess(metrics, predictions, doc)\n        return metrics\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question}}\n\nSvar:",
+        "doc_to_choice": "<function choices_text at 0x14efed91f880>",
+        "doc_to_target": "{{choices.label.index(answer)}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "acc_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "acc_mutual_info",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "prob_correct",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "prob_correct_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "prob_correct_mutual_info",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "loglikelihood_correct",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "loglikelihood_correct_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "loglikelihood_correct_mutual_info",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.3,
+        "primary_metric": "acc_norm",
+        "random_baseline": 0.2,
+        "category": "world_knowledge_and_reasoning",
+        "language": "nno",
+        "pretrained": "/cluster/work/projects/nn12345k/noorfa/hf_ckpts/tnn-7b-it0035144",
+        "dtype": "bfloat16",
+        "config_source": "/cluster/work/projects/nn12345k/noorfa/noreval13/tasks/norcommonsenseqa/nno/norcommonsenseqa_nno_cf_p3.yaml"
+      }
+    },
+    "norcommonsenseqa_nno_cf_p4": {
+      "task": "norcommonsenseqa_nno_cf_p4",
+      "dataset_path": "ltg/norcommonsenseqa",
+      "dataset_name": "nn",
+      "dataset_kwargs": {
+        "revision": "c8a282bc55cec9583466ccfd5884310b47ba9894"
+      },
+      "test_split": "train",
+      "doc_to_text": "{{question}}\n\nKva er det rette svaret?\n\nSvar:",
+      "doc_to_target": "{{choices.label.index(answer)}}",
+      "unsafe_code": false,
+      "doc_to_choice": "def choices_text(doc):\n    return doc[\"choices\"][\"text\"]\n",
+      "process_results": "    def process_results(doc, results):\n        metrics, predictions = score_choices(\n            results, choices(doc), gold_indices(doc), expect_mutual_info\n        )\n        if postprocess is not None:\n            postprocess(metrics, predictions, doc)\n        return metrics\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question}}\n\nKva er det rette svaret?\n\nSvar:",
+        "doc_to_choice": "<function choices_text at 0x14efed91f880>",
+        "doc_to_target": "{{choices.label.index(answer)}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "acc_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "acc_mutual_info",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "prob_correct",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "prob_correct_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "prob_correct_mutual_info",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "loglikelihood_correct",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "loglikelihood_correct_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "loglikelihood_correct_mutual_info",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.3,
+        "primary_metric": "acc_norm",
+        "random_baseline": 0.2,
+        "category": "world_knowledge_and_reasoning",
+        "language": "nno",
+        "pretrained": "/cluster/work/projects/nn12345k/noorfa/hf_ckpts/tnn-7b-it0035144",
+        "dtype": "bfloat16",
+        "config_source": "/cluster/work/projects/nn12345k/noorfa/noreval13/tasks/norcommonsenseqa/nno/norcommonsenseqa_nno_cf_p4.yaml"
+      }
+    },
+    "norcommonsenseqa_nob_cf_p0": {
+      "task": "norcommonsenseqa_nob_cf_p0",
+      "dataset_path": "ltg/norcommonsenseqa",
+      "dataset_name": "nb",
+      "dataset_kwargs": {
+        "revision": "c8a282bc55cec9583466ccfd5884310b47ba9894"
+      },
+      "test_split": "train",
+      "doc_to_text": "Spørsmål: {{question}}\n\nSvar:",
+      "doc_to_target": "{{choices.label.index(answer)}}",
+      "unsafe_code": false,
+      "doc_to_choice": "def choices_text(doc):\n    return doc[\"choices\"][\"text\"]\n",
+      "process_results": "    def process_results(doc, results):\n        metrics, predictions = score_choices(\n            results, choices(doc), gold_indices(doc), expect_mutual_info\n        )\n        if postprocess is not None:\n            postprocess(metrics, predictions, doc)\n        return metrics\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "Spørsmål: {{question}}\n\nSvar:",
+        "doc_to_choice": "<function choices_text at 0x14efede896c0>",
+        "doc_to_target": "{{choices.label.index(answer)}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "acc_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "acc_mutual_info",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "prob_correct",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "prob_correct_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "prob_correct_mutual_info",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "loglikelihood_correct",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "loglikelihood_correct_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "loglikelihood_correct_mutual_info",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.3,
+        "primary_metric": "acc_norm",
+        "random_baseline": 0.2,
+        "category": "world_knowledge_and_reasoning",
+        "language": "nob",
+        "pretrained": "/cluster/work/projects/nn12345k/noorfa/hf_ckpts/tnn-7b-it0035144",
+        "dtype": "bfloat16",
+        "config_source": "/cluster/work/projects/nn12345k/noorfa/noreval13/tasks/norcommonsenseqa/nob/norcommonsenseqa_nob_cf_p0.yaml"
+      }
+    },
+    "norcommonsenseqa_nob_cf_p1": {
+      "task": "norcommonsenseqa_nob_cf_p1",
+      "dataset_path": "ltg/norcommonsenseqa",
+      "dataset_name": "nb",
+      "dataset_kwargs": {
+        "revision": "c8a282bc55cec9583466ccfd5884310b47ba9894"
+      },
+      "test_split": "train",
+      "doc_to_text": "{{question}}\nHva er riktig svar på spørsmålet?\n\nSvar:",
+      "doc_to_target": "{{choices.label.index(answer)}}",
+      "unsafe_code": false,
+      "doc_to_choice": "def choices_text(doc):\n    return doc[\"choices\"][\"text\"]\n",
+      "process_results": "    def process_results(doc, results):\n        metrics, predictions = score_choices(\n            results, choices(doc), gold_indices(doc), expect_mutual_info\n        )\n        if postprocess is not None:\n            postprocess(metrics, predictions, doc)\n        return metrics\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question}}\nHva er riktig svar på spørsmålet?\n\nSvar:",
+        "doc_to_choice": "<function choices_text at 0x14efede896c0>",
+        "doc_to_target": "{{choices.label.index(answer)}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "acc_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "acc_mutual_info",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "prob_correct",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "prob_correct_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "prob_correct_mutual_info",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "loglikelihood_correct",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "loglikelihood_correct_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "loglikelihood_correct_mutual_info",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.3,
+        "primary_metric": "acc_norm",
+        "random_baseline": 0.2,
+        "category": "world_knowledge_and_reasoning",
+        "language": "nob",
+        "pretrained": "/cluster/work/projects/nn12345k/noorfa/hf_ckpts/tnn-7b-it0035144",
+        "dtype": "bfloat16",
+        "config_source": "/cluster/work/projects/nn12345k/noorfa/noreval13/tasks/norcommonsenseqa/nob/norcommonsenseqa_nob_cf_p1.yaml"
+      }
+    },
+    "norcommonsenseqa_nob_cf_p2": {
+      "task": "norcommonsenseqa_nob_cf_p2",
+      "dataset_path": "ltg/norcommonsenseqa",
+      "dataset_name": "nb",
+      "dataset_kwargs": {
+        "revision": "c8a282bc55cec9583466ccfd5884310b47ba9894"
+      },
+      "test_split": "train",
+      "doc_to_text": "Hva er svaret på følgende spørsmål: {{question}}\n\nSvar:",
+      "doc_to_target": "{{choices.label.index(answer)}}",
+      "unsafe_code": false,
+      "doc_to_choice": "def choices_text(doc):\n    return doc[\"choices\"][\"text\"]\n",
+      "process_results": "    def process_results(doc, results):\n        metrics, predictions = score_choices(\n            results, choices(doc), gold_indices(doc), expect_mutual_info\n        )\n        if postprocess is not None:\n            postprocess(metrics, predictions, doc)\n        return metrics\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "Hva er svaret på følgende spørsmål: {{question}}\n\nSvar:",
+        "doc_to_choice": "<function choices_text at 0x14efede896c0>",
+        "doc_to_target": "{{choices.label.index(answer)}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "acc_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "acc_mutual_info",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "prob_correct",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "prob_correct_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "prob_correct_mutual_info",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "loglikelihood_correct",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "loglikelihood_correct_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "loglikelihood_correct_mutual_info",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.3,
+        "primary_metric": "acc_norm",
+        "random_baseline": 0.2,
+        "category": "world_knowledge_and_reasoning",
+        "language": "nob",
+        "pretrained": "/cluster/work/projects/nn12345k/noorfa/hf_ckpts/tnn-7b-it0035144",
+        "dtype": "bfloat16",
+        "config_source": "/cluster/work/projects/nn12345k/noorfa/noreval13/tasks/norcommonsenseqa/nob/norcommonsenseqa_nob_cf_p2.yaml"
+      }
+    },
+    "norcommonsenseqa_nob_cf_p3": {
+      "task": "norcommonsenseqa_nob_cf_p3",
+      "dataset_path": "ltg/norcommonsenseqa",
+      "dataset_name": "nb",
+      "dataset_kwargs": {
+        "revision": "c8a282bc55cec9583466ccfd5884310b47ba9894"
+      },
+      "test_split": "train",
+      "doc_to_text": "{{question}}\n\nSvar:",
+      "doc_to_target": "{{choices.label.index(answer)}}",
+      "unsafe_code": false,
+      "doc_to_choice": "def choices_text(doc):\n    return doc[\"choices\"][\"text\"]\n",
+      "process_results": "    def process_results(doc, results):\n        metrics, predictions = score_choices(\n            results, choices(doc), gold_indices(doc), expect_mutual_info\n        )\n        if postprocess is not None:\n            postprocess(metrics, predictions, doc)\n        return metrics\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question}}\n\nSvar:",
+        "doc_to_choice": "<function choices_text at 0x14efede896c0>",
+        "doc_to_target": "{{choices.label.index(answer)}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "acc_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "acc_mutual_info",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "prob_correct",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "prob_correct_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "prob_correct_mutual_info",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "loglikelihood_correct",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "loglikelihood_correct_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "loglikelihood_correct_mutual_info",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.3,
+        "primary_metric": "acc_norm",
+        "random_baseline": 0.2,
+        "category": "world_knowledge_and_reasoning",
+        "language": "nob",
+        "pretrained": "/cluster/work/projects/nn12345k/noorfa/hf_ckpts/tnn-7b-it0035144",
+        "dtype": "bfloat16",
+        "config_source": "/cluster/work/projects/nn12345k/noorfa/noreval13/tasks/norcommonsenseqa/nob/norcommonsenseqa_nob_cf_p3.yaml"
+      }
+    },
+    "norcommonsenseqa_nob_cf_p4": {
+      "task": "norcommonsenseqa_nob_cf_p4",
+      "dataset_path": "ltg/norcommonsenseqa",
+      "dataset_name": "nb",
+      "dataset_kwargs": {
+        "revision": "c8a282bc55cec9583466ccfd5884310b47ba9894"
+      },
+      "test_split": "train",
+      "doc_to_text": "{{question}}\n\nHva er det riktige svaret?\n\nSvar:",
+      "doc_to_target": "{{choices.label.index(answer)}}",
+      "unsafe_code": false,
+      "doc_to_choice": "def choices_text(doc):\n    return doc[\"choices\"][\"text\"]\n",
+      "process_results": "    def process_results(doc, results):\n        metrics, predictions = score_choices(\n            results, choices(doc), gold_indices(doc), expect_mutual_info\n        )\n        if postprocess is not None:\n            postprocess(metrics, predictions, doc)\n        return metrics\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{question}}\n\nHva er det riktige svaret?\n\nSvar:",
+        "doc_to_choice": "<function choices_text at 0x14efede896c0>",
+        "doc_to_target": "{{choices.label.index(answer)}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "acc_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "acc_mutual_info",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "prob_correct",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "prob_correct_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "prob_correct_mutual_info",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "loglikelihood_correct",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "loglikelihood_correct_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "loglikelihood_correct_mutual_info",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.3,
+        "primary_metric": "acc_norm",
+        "random_baseline": 0.2,
+        "category": "world_knowledge_and_reasoning",
+        "language": "nob",
+        "pretrained": "/cluster/work/projects/nn12345k/noorfa/hf_ckpts/tnn-7b-it0035144",
+        "dtype": "bfloat16",
+        "config_source": "/cluster/work/projects/nn12345k/noorfa/noreval13/tasks/norcommonsenseqa/nob/norcommonsenseqa_nob_cf_p4.yaml"
+      }
+    },
+    "noropenbookqa_nob_cf_p0": {
+      "task": "noropenbookqa_nob_cf_p0",
+      "dataset_path": "ltg/noropenbookqa",
+      "dataset_name": "nb",
+      "dataset_kwargs": {
+        "revision": "b4712084a3d4610257cd3bfea53c4c5a582d9c9b"
+      },
+      "training_split": "train",
+      "test_split": "test",
+      "process_docs": "def filter_dataset(dataset: datasets.Dataset) -> datasets.Dataset:\n    return dataset.filter(lambda example: len(example[\"fact\"]) > 0)\n",
+      "doc_to_text": "{{fact}}\n{{question_stem}}",
+      "doc_to_target": "{{choices.label.index(answer)}}",
+      "unsafe_code": false,
+      "doc_to_choice": "def choices_text(doc):\n    return doc[\"choices\"][\"text\"]\n",
+      "process_results": "    def process_results(doc, results):\n        metrics, predictions = score_choices(\n            results, choices(doc), gold_indices(doc), expect_mutual_info\n        )\n        if postprocess is not None:\n            postprocess(metrics, predictions, doc)\n        return metrics\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": "<function filter_dataset at 0x14efed91cf40>",
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{fact}}\n{{question_stem}}",
+        "doc_to_choice": "<function choices_text at 0x14efed8532e0>",
+        "doc_to_target": "{{choices.label.index(answer)}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "acc_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "acc_mutual_info",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "prob_correct",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "prob_correct_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "prob_correct_mutual_info",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "loglikelihood_correct",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "loglikelihood_correct_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "loglikelihood_correct_mutual_info",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.3,
+        "primary_metric": "acc_norm",
+        "random_baseline": 0.25,
+        "category": "language_understanding",
+        "language": "nob",
+        "pretrained": "/cluster/work/projects/nn12345k/noorfa/hf_ckpts/tnn-7b-it0035144",
+        "dtype": "bfloat16",
+        "config_source": "/cluster/work/projects/nn12345k/noorfa/noreval13/tasks/noropenbookqa/nob/noropenbookqa_nob_cf_p0.yaml"
+      }
+    },
+    "noropenbookqa_nob_cf_p1": {
+      "task": "noropenbookqa_nob_cf_p1",
+      "dataset_path": "ltg/noropenbookqa",
+      "dataset_name": "nb",
+      "dataset_kwargs": {
+        "revision": "b4712084a3d4610257cd3bfea53c4c5a582d9c9b"
+      },
+      "training_split": "train",
+      "test_split": "test",
+      "process_docs": "def filter_dataset(dataset: datasets.Dataset) -> datasets.Dataset:\n    return dataset.filter(lambda example: len(example[\"fact\"]) > 0)\n",
+      "doc_to_text": "Faktatekst: {{fact}}\nSpørsmål til teksten: {{question_stem}}\n\nHva er riktig svar?",
+      "doc_to_target": "{{choices.label.index(answer)}}",
+      "unsafe_code": false,
+      "doc_to_choice": "def choices_text(doc):\n    return doc[\"choices\"][\"text\"]\n",
+      "process_results": "    def process_results(doc, results):\n        metrics, predictions = score_choices(\n            results, choices(doc), gold_indices(doc), expect_mutual_info\n        )\n        if postprocess is not None:\n            postprocess(metrics, predictions, doc)\n        return metrics\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": "<function filter_dataset at 0x14efed91cf40>",
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "Faktatekst: {{fact}}\nSpørsmål til teksten: {{question_stem}}\n\nHva er riktig svar?",
+        "doc_to_choice": "<function choices_text at 0x14efed8532e0>",
+        "doc_to_target": "{{choices.label.index(answer)}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "acc_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "acc_mutual_info",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "prob_correct",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "prob_correct_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "prob_correct_mutual_info",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "loglikelihood_correct",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "loglikelihood_correct_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "loglikelihood_correct_mutual_info",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.3,
+        "primary_metric": "acc_norm",
+        "random_baseline": 0.25,
+        "category": "language_understanding",
+        "language": "nob",
+        "pretrained": "/cluster/work/projects/nn12345k/noorfa/hf_ckpts/tnn-7b-it0035144",
+        "dtype": "bfloat16",
+        "config_source": "/cluster/work/projects/nn12345k/noorfa/noreval13/tasks/noropenbookqa/nob/noropenbookqa_nob_cf_p1.yaml"
+      }
+    },
+    "noropenbookqa_nob_cf_p2": {
+      "task": "noropenbookqa_nob_cf_p2",
+      "dataset_path": "ltg/noropenbookqa",
+      "dataset_name": "nb",
+      "dataset_kwargs": {
+        "revision": "b4712084a3d4610257cd3bfea53c4c5a582d9c9b"
+      },
+      "training_split": "train",
+      "test_split": "test",
+      "process_docs": "def filter_dataset(dataset: datasets.Dataset) -> datasets.Dataset:\n    return dataset.filter(lambda example: len(example[\"fact\"]) > 0)\n",
+      "doc_to_text": "{{fact}}\n{{question_stem}}\n\nHva er det riktige svaret?\n\nSvar:",
+      "doc_to_target": "{{choices.label.index(answer)}}",
+      "unsafe_code": false,
+      "doc_to_choice": "def choices_text(doc):\n    return doc[\"choices\"][\"text\"]\n",
+      "process_results": "    def process_results(doc, results):\n        metrics, predictions = score_choices(\n            results, choices(doc), gold_indices(doc), expect_mutual_info\n        )\n        if postprocess is not None:\n            postprocess(metrics, predictions, doc)\n        return metrics\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": "<function filter_dataset at 0x14efed91cf40>",
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "{{fact}}\n{{question_stem}}\n\nHva er det riktige svaret?\n\nSvar:",
+        "doc_to_choice": "<function choices_text at 0x14efed8532e0>",
+        "doc_to_target": "{{choices.label.index(answer)}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "acc_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "acc_mutual_info",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "prob_correct",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "prob_correct_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "prob_correct_mutual_info",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "loglikelihood_correct",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "loglikelihood_correct_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "loglikelihood_correct_mutual_info",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.3,
+        "primary_metric": "acc_norm",
+        "random_baseline": 0.25,
+        "category": "language_understanding",
+        "language": "nob",
+        "pretrained": "/cluster/work/projects/nn12345k/noorfa/hf_ckpts/tnn-7b-it0035144",
+        "dtype": "bfloat16",
+        "config_source": "/cluster/work/projects/nn12345k/noorfa/noreval13/tasks/noropenbookqa/nob/noropenbookqa_nob_cf_p2.yaml"
+      }
+    },
+    "noropenbookqa_nob_cf_p3": {
+      "task": "noropenbookqa_nob_cf_p3",
+      "dataset_path": "ltg/noropenbookqa",
+      "dataset_name": "nb",
+      "dataset_kwargs": {
+        "revision": "b4712084a3d4610257cd3bfea53c4c5a582d9c9b"
+      },
+      "training_split": "train",
+      "test_split": "test",
+      "process_docs": "def filter_dataset(dataset: datasets.Dataset) -> datasets.Dataset:\n    return dataset.filter(lambda example: len(example[\"fact\"]) > 0)\n",
+      "doc_to_text": "Bakgrunn: {{fact}}\n\nSpørsmål: {{question_stem}}\n\nSvar:",
+      "doc_to_target": "{{choices.label.index(answer)}}",
+      "unsafe_code": false,
+      "doc_to_choice": "def choices_text(doc):\n    return doc[\"choices\"][\"text\"]\n",
+      "process_results": "    def process_results(doc, results):\n        metrics, predictions = score_choices(\n            results, choices(doc), gold_indices(doc), expect_mutual_info\n        )\n        if postprocess is not None:\n            postprocess(metrics, predictions, doc)\n        return metrics\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": "<function filter_dataset at 0x14efed91cf40>",
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "Bakgrunn: {{fact}}\n\nSpørsmål: {{question_stem}}\n\nSvar:",
+        "doc_to_choice": "<function choices_text at 0x14efed8532e0>",
+        "doc_to_target": "{{choices.label.index(answer)}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "acc_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "acc_mutual_info",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "prob_correct",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "prob_correct_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "prob_correct_mutual_info",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "loglikelihood_correct",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "loglikelihood_correct_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "loglikelihood_correct_mutual_info",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.3,
+        "primary_metric": "acc_norm",
+        "random_baseline": 0.25,
+        "category": "language_understanding",
+        "language": "nob",
+        "pretrained": "/cluster/work/projects/nn12345k/noorfa/hf_ckpts/tnn-7b-it0035144",
+        "dtype": "bfloat16",
+        "config_source": "/cluster/work/projects/nn12345k/noorfa/noreval13/tasks/noropenbookqa/nob/noropenbookqa_nob_cf_p3.yaml"
+      }
+    },
+    "noropenbookqa_nob_cf_p4": {
+      "task": "noropenbookqa_nob_cf_p4",
+      "dataset_path": "ltg/noropenbookqa",
+      "dataset_name": "nb",
+      "dataset_kwargs": {
+        "revision": "b4712084a3d4610257cd3bfea53c4c5a582d9c9b"
+      },
+      "training_split": "train",
+      "test_split": "test",
+      "process_docs": "def filter_dataset(dataset: datasets.Dataset) -> datasets.Dataset:\n    return dataset.filter(lambda example: len(example[\"fact\"]) > 0)\n",
+      "doc_to_text": "Ta utgangspunkt i følgende fakta når du svarer på spørsmålet: {{fact}}\n\n{{question_stem}}\n\nSvar:",
+      "doc_to_target": "{{choices.label.index(answer)}}",
+      "unsafe_code": false,
+      "doc_to_choice": "def choices_text(doc):\n    return doc[\"choices\"][\"text\"]\n",
+      "process_results": "    def process_results(doc, results):\n        metrics, predictions = score_choices(\n            results, choices(doc), gold_indices(doc), expect_mutual_info\n        )\n        if postprocess is not None:\n            postprocess(metrics, predictions, doc)\n        return metrics\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": "<function filter_dataset at 0x14efed91cf40>",
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "Ta utgangspunkt i følgende fakta når du svarer på spørsmålet: {{fact}}\n\n{{question_stem}}\n\nSvar:",
+        "doc_to_choice": "<function choices_text at 0x14efed8532e0>",
+        "doc_to_target": "{{choices.label.index(answer)}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "acc_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "acc_mutual_info",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "prob_correct",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "prob_correct_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "prob_correct_mutual_info",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "loglikelihood_correct",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "loglikelihood_correct_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "loglikelihood_correct_mutual_info",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.3,
+        "primary_metric": "acc_norm",
+        "random_baseline": 0.25,
+        "category": "language_understanding",
+        "language": "nob",
+        "pretrained": "/cluster/work/projects/nn12345k/noorfa/hf_ckpts/tnn-7b-it0035144",
+        "dtype": "bfloat16",
+        "config_source": "/cluster/work/projects/nn12345k/noorfa/noreval13/tasks/noropenbookqa/nob/noropenbookqa_nob_cf_p4.yaml"
+      }
+    },
+    "nrk_quiz_qa_nob_cf_p0": {
+      "task": "nrk_quiz_qa_nob_cf_p0",
+      "dataset_path": "ltg/nrk_quiz_qa",
+      "dataset_name": "nb",
+      "dataset_kwargs": {
+        "revision": "4ca175fe5f406f29d2a53604f4a8b6d781b331e1"
+      },
+      "test_split": "test",
+      "fewshot_split": "test",
+      "doc_to_text": "def cf_p0_nb(doc):\n    return \"Spørsmål: {question}\\n\\nSvar:\".format(question=doc[\"question\"])\n",
+      "doc_to_target": "{{choices.label.index(answer)}}",
+      "unsafe_code": false,
+      "doc_to_choice": "def choices_text(doc):\n    return doc[\"choices\"][\"text\"]\n",
+      "process_results": "    def process_results(doc, results):\n        metrics, predictions = score_choices(\n            results, choices(doc), gold_indices(doc), expect_mutual_info\n        )\n        if postprocess is not None:\n            postprocess(metrics, predictions, doc)\n        return metrics\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": "test",
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "<function cf_p0_nb at 0x14efec241da0>",
+        "doc_to_choice": "<function choices_text at 0x14efec242700>",
+        "doc_to_target": "{{choices.label.index(answer)}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "acc_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "acc_mutual_info",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "prob_correct",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "prob_correct_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "prob_correct_mutual_info",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "loglikelihood_correct",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "loglikelihood_correct_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "loglikelihood_correct_mutual_info",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.3,
+        "primary_metric": "acc_norm",
+        "random_baseline": 0.2834613196814562,
+        "category": "world_knowledge_and_reasoning",
+        "language": "nob",
+        "pretrained": "/cluster/work/projects/nn12345k/noorfa/hf_ckpts/tnn-7b-it0035144",
+        "dtype": "bfloat16",
+        "config_source": "/cluster/work/projects/nn12345k/noorfa/noreval13/tasks/nrk_quiz_qa/nob/nrk_quiz_qa_nob_cf_p0.yaml"
+      }
+    },
+    "nrk_quiz_qa_nob_cf_p1": {
+      "task": "nrk_quiz_qa_nob_cf_p1",
+      "dataset_path": "ltg/nrk_quiz_qa",
+      "dataset_name": "nb",
+      "dataset_kwargs": {
+        "revision": "4ca175fe5f406f29d2a53604f4a8b6d781b331e1"
+      },
+      "test_split": "test",
+      "fewshot_split": "test",
+      "doc_to_text": "def cf_p1_nb(doc):\n    return \"{question}\\n\\nHva er riktig svar?\\n\\nSvar:\".format(question=doc[\"question\"])\n",
+      "doc_to_target": "{{choices.label.index(answer)}}",
+      "unsafe_code": false,
+      "doc_to_choice": "def choices_text(doc):\n    return doc[\"choices\"][\"text\"]\n",
+      "process_results": "    def process_results(doc, results):\n        metrics, predictions = score_choices(\n            results, choices(doc), gold_indices(doc), expect_mutual_info\n        )\n        if postprocess is not None:\n            postprocess(metrics, predictions, doc)\n        return metrics\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": "test",
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "<function cf_p1_nb at 0x14efec241f80>",
+        "doc_to_choice": "<function choices_text at 0x14efec242700>",
+        "doc_to_target": "{{choices.label.index(answer)}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "acc_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "acc_mutual_info",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "prob_correct",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "prob_correct_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "prob_correct_mutual_info",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "loglikelihood_correct",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "loglikelihood_correct_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "loglikelihood_correct_mutual_info",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.3,
+        "primary_metric": "acc_norm",
+        "random_baseline": 0.2834613196814562,
+        "category": "world_knowledge_and_reasoning",
+        "language": "nob",
+        "pretrained": "/cluster/work/projects/nn12345k/noorfa/hf_ckpts/tnn-7b-it0035144",
+        "dtype": "bfloat16",
+        "config_source": "/cluster/work/projects/nn12345k/noorfa/noreval13/tasks/nrk_quiz_qa/nob/nrk_quiz_qa_nob_cf_p1.yaml"
+      }
+    },
+    "nrk_quiz_qa_nob_cf_p2": {
+      "task": "nrk_quiz_qa_nob_cf_p2",
+      "dataset_path": "ltg/nrk_quiz_qa",
+      "dataset_name": "nb",
+      "dataset_kwargs": {
+        "revision": "4ca175fe5f406f29d2a53604f4a8b6d781b331e1"
+      },
+      "test_split": "test",
+      "fewshot_split": "test",
+      "doc_to_text": "def cf_p2_nb(doc):\n    return \"{question}\\n\\nHva er det riktige svaret?\\n\\nSvar:\".format(\n        question=doc[\"question\"]\n    )\n",
+      "doc_to_target": "{{choices.label.index(answer)}}",
+      "unsafe_code": false,
+      "doc_to_choice": "def choices_text(doc):\n    return doc[\"choices\"][\"text\"]\n",
+      "process_results": "    def process_results(doc, results):\n        metrics, predictions = score_choices(\n            results, choices(doc), gold_indices(doc), expect_mutual_info\n        )\n        if postprocess is not None:\n            postprocess(metrics, predictions, doc)\n        return metrics\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": "test",
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "<function cf_p2_nb at 0x14efec242160>",
+        "doc_to_choice": "<function choices_text at 0x14efec242700>",
+        "doc_to_target": "{{choices.label.index(answer)}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "acc_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "acc_mutual_info",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "prob_correct",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "prob_correct_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "prob_correct_mutual_info",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "loglikelihood_correct",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "loglikelihood_correct_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "loglikelihood_correct_mutual_info",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.3,
+        "primary_metric": "acc_norm",
+        "random_baseline": 0.2834613196814562,
+        "category": "world_knowledge_and_reasoning",
+        "language": "nob",
+        "pretrained": "/cluster/work/projects/nn12345k/noorfa/hf_ckpts/tnn-7b-it0035144",
+        "dtype": "bfloat16",
+        "config_source": "/cluster/work/projects/nn12345k/noorfa/noreval13/tasks/nrk_quiz_qa/nob/nrk_quiz_qa_nob_cf_p2.yaml"
+      }
+    },
+    "nrk_quiz_qa_nob_cf_p3": {
+      "task": "nrk_quiz_qa_nob_cf_p3",
+      "dataset_path": "ltg/nrk_quiz_qa",
+      "dataset_name": "nb",
+      "dataset_kwargs": {
+        "revision": "4ca175fe5f406f29d2a53604f4a8b6d781b331e1"
+      },
+      "test_split": "test",
+      "fewshot_split": "test",
+      "doc_to_text": "def cf_p3_nb(doc):\n    return \"Spørsmål: {question}\\n\\nSvar:\".format(question=doc[\"question\"])\n",
+      "doc_to_target": "{{choices.label.index(answer)}}",
+      "unsafe_code": false,
+      "doc_to_choice": "def choices_text(doc):\n    return doc[\"choices\"][\"text\"]\n",
+      "process_results": "    def process_results(doc, results):\n        metrics, predictions = score_choices(\n            results, choices(doc), gold_indices(doc), expect_mutual_info\n        )\n        if postprocess is not None:\n            postprocess(metrics, predictions, doc)\n        return metrics\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": "test",
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "<function cf_p3_nb at 0x14efec242340>",
+        "doc_to_choice": "<function choices_text at 0x14efec242700>",
+        "doc_to_target": "{{choices.label.index(answer)}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "acc_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "acc_mutual_info",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "prob_correct",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "prob_correct_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "prob_correct_mutual_info",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "loglikelihood_correct",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "loglikelihood_correct_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "loglikelihood_correct_mutual_info",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.3,
+        "primary_metric": "acc_norm",
+        "random_baseline": 0.2834613196814562,
+        "category": "world_knowledge_and_reasoning",
+        "language": "nob",
+        "pretrained": "/cluster/work/projects/nn12345k/noorfa/hf_ckpts/tnn-7b-it0035144",
+        "dtype": "bfloat16",
+        "config_source": "/cluster/work/projects/nn12345k/noorfa/noreval13/tasks/nrk_quiz_qa/nob/nrk_quiz_qa_nob_cf_p3.yaml"
+      }
+    },
+    "nrk_quiz_qa_nob_cf_p4": {
+      "task": "nrk_quiz_qa_nob_cf_p4",
+      "dataset_path": "ltg/nrk_quiz_qa",
+      "dataset_name": "nb",
+      "dataset_kwargs": {
+        "revision": "4ca175fe5f406f29d2a53604f4a8b6d781b331e1"
+      },
+      "test_split": "test",
+      "fewshot_split": "test",
+      "doc_to_text": "def cf_p4_nb(doc):\n    return \"{question}\\n\\nSvar:\".format(question=doc[\"question\"])\n",
+      "doc_to_target": "{{choices.label.index(answer)}}",
+      "unsafe_code": false,
+      "doc_to_choice": "def choices_text(doc):\n    return doc[\"choices\"][\"text\"]\n",
+      "process_results": "    def process_results(doc, results):\n        metrics, predictions = score_choices(\n            results, choices(doc), gold_indices(doc), expect_mutual_info\n        )\n        if postprocess is not None:\n            postprocess(metrics, predictions, doc)\n        return metrics\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": "test",
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "<function cf_p4_nb at 0x14efec242520>",
+        "doc_to_choice": "<function choices_text at 0x14efec242700>",
+        "doc_to_target": "{{choices.label.index(answer)}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "acc_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "acc_mutual_info",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "prob_correct",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "prob_correct_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "prob_correct_mutual_info",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "loglikelihood_correct",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "loglikelihood_correct_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "loglikelihood_correct_mutual_info",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.3,
+        "primary_metric": "acc_norm",
+        "random_baseline": 0.2834613196814562,
+        "category": "world_knowledge_and_reasoning",
+        "language": "nob",
+        "pretrained": "/cluster/work/projects/nn12345k/noorfa/hf_ckpts/tnn-7b-it0035144",
+        "dtype": "bfloat16",
+        "config_source": "/cluster/work/projects/nn12345k/noorfa/noreval13/tasks/nrk_quiz_qa/nob/nrk_quiz_qa_nob_cf_p4.yaml"
+      }
+    }
+  },
+  "versions": {
+    "ncb_nob": 1.3,
+    "nocola_nob": 1.3,
+    "norcommonsenseqa_nno_cf_p0": 1.3,
+    "norcommonsenseqa_nno_cf_p1": 1.3,
+    "norcommonsenseqa_nno_cf_p2": 1.3,
+    "norcommonsenseqa_nno_cf_p3": 1.3,
+    "norcommonsenseqa_nno_cf_p4": 1.3,
+    "norcommonsenseqa_nob_cf_p0": 1.3,
+    "norcommonsenseqa_nob_cf_p1": 1.3,
+    "norcommonsenseqa_nob_cf_p2": 1.3,
+    "norcommonsenseqa_nob_cf_p3": 1.3,
+    "norcommonsenseqa_nob_cf_p4": 1.3,
+    "noropenbookqa_nob_cf_p0": 1.3,
+    "noropenbookqa_nob_cf_p1": 1.3,
+    "noropenbookqa_nob_cf_p2": 1.3,
+    "noropenbookqa_nob_cf_p3": 1.3,
+    "noropenbookqa_nob_cf_p4": 1.3,
+    "nrk_quiz_qa_nob_cf_p0": 1.3,
+    "nrk_quiz_qa_nob_cf_p1": 1.3,
+    "nrk_quiz_qa_nob_cf_p2": 1.3,
+    "nrk_quiz_qa_nob_cf_p3": 1.3,
+    "nrk_quiz_qa_nob_cf_p4": 1.3
+  },
+  "n-shot": {
+    "ncb_nob": 0,
+    "nocola_nob": 0,
+    "norcommonsenseqa_nno_cf_p0": 0,
+    "norcommonsenseqa_nno_cf_p1": 0,
+    "norcommonsenseqa_nno_cf_p2": 0,
+    "norcommonsenseqa_nno_cf_p3": 0,
+    "norcommonsenseqa_nno_cf_p4": 0,
+    "norcommonsenseqa_nob_cf_p0": 0,
+    "norcommonsenseqa_nob_cf_p1": 0,
+    "norcommonsenseqa_nob_cf_p2": 0,
+    "norcommonsenseqa_nob_cf_p3": 0,
+    "norcommonsenseqa_nob_cf_p4": 0,
+    "noropenbookqa_nob_cf_p0": 0,
+    "noropenbookqa_nob_cf_p1": 0,
+    "noropenbookqa_nob_cf_p2": 0,
+    "noropenbookqa_nob_cf_p3": 0,
+    "noropenbookqa_nob_cf_p4": 0,
+    "nrk_quiz_qa_nob_cf_p0": 0,
+    "nrk_quiz_qa_nob_cf_p1": 0,
+    "nrk_quiz_qa_nob_cf_p2": 0,
+    "nrk_quiz_qa_nob_cf_p3": 0,
+    "nrk_quiz_qa_nob_cf_p4": 0
+  },
+  "higher_is_better": {
+    "ncb_nob": {
+      "acc": true,
+      "acc_norm": true,
+      "prob_correct": true,
+      "prob_correct_norm": true,
+      "loglikelihood_correct": true,
+      "loglikelihood_correct_norm": true
+    },
+    "nocola_nob": {
+      "acc": true,
+      "acc_norm": true,
+      "prob_correct": true,
+      "prob_correct_norm": true,
+      "loglikelihood_correct": true,
+      "loglikelihood_correct_norm": true
+    },
+    "norcommonsenseqa_nno_cf_p0": {
+      "acc": true,
+      "acc_norm": true,
+      "acc_mutual_info": true,
+      "prob_correct": true,
+      "prob_correct_norm": true,
+      "prob_correct_mutual_info": true,
+      "loglikelihood_correct": true,
+      "loglikelihood_correct_norm": true,
+      "loglikelihood_correct_mutual_info": true
+    },
+    "norcommonsenseqa_nno_cf_p1": {
+      "acc": true,
+      "acc_norm": true,
+      "acc_mutual_info": true,
+      "prob_correct": true,
+      "prob_correct_norm": true,
+      "prob_correct_mutual_info": true,
+      "loglikelihood_correct": true,
+      "loglikelihood_correct_norm": true,
+      "loglikelihood_correct_mutual_info": true
+    },
+    "norcommonsenseqa_nno_cf_p2": {
+      "acc": true,
+      "acc_norm": true,
+      "acc_mutual_info": true,
+      "prob_correct": true,
+      "prob_correct_norm": true,
+      "prob_correct_mutual_info": true,
+      "loglikelihood_correct": true,
+      "loglikelihood_correct_norm": true,
+      "loglikelihood_correct_mutual_info": true
+    },
+    "norcommonsenseqa_nno_cf_p3": {
+      "acc": true,
+      "acc_norm": true,
+      "acc_mutual_info": true,
+      "prob_correct": true,
+      "prob_correct_norm": true,
+      "prob_correct_mutual_info": true,
+      "loglikelihood_correct": true,
+      "loglikelihood_correct_norm": true,
+      "loglikelihood_correct_mutual_info": true
+    },
+    "norcommonsenseqa_nno_cf_p4": {
+      "acc": true,
+      "acc_norm": true,
+      "acc_mutual_info": true,
+      "prob_correct": true,
+      "prob_correct_norm": true,
+      "prob_correct_mutual_info": true,
+      "loglikelihood_correct": true,
+      "loglikelihood_correct_norm": true,
+      "loglikelihood_correct_mutual_info": true
+    },
+    "norcommonsenseqa_nob_cf_p0": {
+      "acc": true,
+      "acc_norm": true,
+      "acc_mutual_info": true,
+      "prob_correct": true,
+      "prob_correct_norm": true,
+      "prob_correct_mutual_info": true,
+      "loglikelihood_correct": true,
+      "loglikelihood_correct_norm": true,
+      "loglikelihood_correct_mutual_info": true
+    },
+    "norcommonsenseqa_nob_cf_p1": {
+      "acc": true,
+      "acc_norm": true,
+      "acc_mutual_info": true,
+      "prob_correct": true,
+      "prob_correct_norm": true,
+      "prob_correct_mutual_info": true,
+      "loglikelihood_correct": true,
+      "loglikelihood_correct_norm": true,
+      "loglikelihood_correct_mutual_info": true
+    },
+    "norcommonsenseqa_nob_cf_p2": {
+      "acc": true,
+      "acc_norm": true,
+      "acc_mutual_info": true,
+      "prob_correct": true,
+      "prob_correct_norm": true,
+      "prob_correct_mutual_info": true,
+      "loglikelihood_correct": true,
+      "loglikelihood_correct_norm": true,
+      "loglikelihood_correct_mutual_info": true
+    },
+    "norcommonsenseqa_nob_cf_p3": {
+      "acc": true,
+      "acc_norm": true,
+      "acc_mutual_info": true,
+      "prob_correct": true,
+      "prob_correct_norm": true,
+      "prob_correct_mutual_info": true,
+      "loglikelihood_correct": true,
+      "loglikelihood_correct_norm": true,
+      "loglikelihood_correct_mutual_info": true
+    },
+    "norcommonsenseqa_nob_cf_p4": {
+      "acc": true,
+      "acc_norm": true,
+      "acc_mutual_info": true,
+      "prob_correct": true,
+      "prob_correct_norm": true,
+      "prob_correct_mutual_info": true,
+      "loglikelihood_correct": true,
+      "loglikelihood_correct_norm": true,
+      "loglikelihood_correct_mutual_info": true
+    },
+    "noropenbookqa_nob_cf_p0": {
+      "acc": true,
+      "acc_norm": true,
+      "acc_mutual_info": true,
+      "prob_correct": true,
+      "prob_correct_norm": true,
+      "prob_correct_mutual_info": true,
+      "loglikelihood_correct": true,
+      "loglikelihood_correct_norm": true,
+      "loglikelihood_correct_mutual_info": true
+    },
+    "noropenbookqa_nob_cf_p1": {
+      "acc": true,
+      "acc_norm": true,
+      "acc_mutual_info": true,
+      "prob_correct": true,
+      "prob_correct_norm": true,
+      "prob_correct_mutual_info": true,
+      "loglikelihood_correct": true,
+      "loglikelihood_correct_norm": true,
+      "loglikelihood_correct_mutual_info": true
+    },
+    "noropenbookqa_nob_cf_p2": {
+      "acc": true,
+      "acc_norm": true,
+      "acc_mutual_info": true,
+      "prob_correct": true,
+      "prob_correct_norm": true,
+      "prob_correct_mutual_info": true,
+      "loglikelihood_correct": true,
+      "loglikelihood_correct_norm": true,
+      "loglikelihood_correct_mutual_info": true
+    },
+    "noropenbookqa_nob_cf_p3": {
+      "acc": true,
+      "acc_norm": true,
+      "acc_mutual_info": true,
+      "prob_correct": true,
+      "prob_correct_norm": true,
+      "prob_correct_mutual_info": true,
+      "loglikelihood_correct": true,
+      "loglikelihood_correct_norm": true,
+      "loglikelihood_correct_mutual_info": true
+    },
+    "noropenbookqa_nob_cf_p4": {
+      "acc": true,
+      "acc_norm": true,
+      "acc_mutual_info": true,
+      "prob_correct": true,
+      "prob_correct_norm": true,
+      "prob_correct_mutual_info": true,
+      "loglikelihood_correct": true,
+      "loglikelihood_correct_norm": true,
+      "loglikelihood_correct_mutual_info": true
+    },
+    "nrk_quiz_qa_nob_cf_p0": {
+      "acc": true,
+      "acc_norm": true,
+      "acc_mutual_info": true,
+      "prob_correct": true,
+      "prob_correct_norm": true,
+      "prob_correct_mutual_info": true,
+      "loglikelihood_correct": true,
+      "loglikelihood_correct_norm": true,
+      "loglikelihood_correct_mutual_info": true
+    },
+    "nrk_quiz_qa_nob_cf_p1": {
+      "acc": true,
+      "acc_norm": true,
+      "acc_mutual_info": true,
+      "prob_correct": true,
+      "prob_correct_norm": true,
+      "prob_correct_mutual_info": true,
+      "loglikelihood_correct": true,
+      "loglikelihood_correct_norm": true,
+      "loglikelihood_correct_mutual_info": true
+    },
+    "nrk_quiz_qa_nob_cf_p2": {
+      "acc": true,
+      "acc_norm": true,
+      "acc_mutual_info": true,
+      "prob_correct": true,
+      "prob_correct_norm": true,
+      "prob_correct_mutual_info": true,
+      "loglikelihood_correct": true,
+      "loglikelihood_correct_norm": true,
+      "loglikelihood_correct_mutual_info": true
+    },
+    "nrk_quiz_qa_nob_cf_p3": {
+      "acc": true,
+      "acc_norm": true,
+      "acc_mutual_info": true,
+      "prob_correct": true,
+      "prob_correct_norm": true,
+      "prob_correct_mutual_info": true,
+      "loglikelihood_correct": true,
+      "loglikelihood_correct_norm": true,
+      "loglikelihood_correct_mutual_info": true
+    },
+    "nrk_quiz_qa_nob_cf_p4": {
+      "acc": true,
+      "acc_norm": true,
+      "acc_mutual_info": true,
+      "prob_correct": true,
+      "prob_correct_norm": true,
+      "prob_correct_mutual_info": true,
+      "loglikelihood_correct": true,
+      "loglikelihood_correct_norm": true,
+      "loglikelihood_correct_mutual_info": true
+    }
+  },
+  "n-samples": {
+    "ncb_nob": {
+      "original": 840,
+      "effective": 840
+    },
+    "nocola_nob": {
+      "original": 99116,
+      "effective": 99116
+    },
+    "norcommonsenseqa_nob_cf_p0": {
+      "original": 998,
+      "effective": 998
+    },
+    "norcommonsenseqa_nob_cf_p1": {
+      "original": 998,
+      "effective": 998
+    },
+    "norcommonsenseqa_nob_cf_p2": {
+      "original": 998,
+      "effective": 998
+    },
+    "norcommonsenseqa_nob_cf_p3": {
+      "original": 998,
+      "effective": 998
+    },
+    "norcommonsenseqa_nob_cf_p4": {
+      "original": 998,
+      "effective": 998
+    },
+    "norcommonsenseqa_nno_cf_p0": {
+      "original": 95,
+      "effective": 95
+    },
+    "norcommonsenseqa_nno_cf_p1": {
+      "original": 95,
+      "effective": 95
+    },
+    "norcommonsenseqa_nno_cf_p2": {
+      "original": 95,
+      "effective": 95
+    },
+    "norcommonsenseqa_nno_cf_p3": {
+      "original": 95,
+      "effective": 95
+    },
+    "norcommonsenseqa_nno_cf_p4": {
+      "original": 95,
+      "effective": 95
+    },
+    "noropenbookqa_nob_cf_p0": {
+      "original": 374,
+      "effective": 374
+    },
+    "noropenbookqa_nob_cf_p1": {
+      "original": 374,
+      "effective": 374
+    },
+    "noropenbookqa_nob_cf_p2": {
+      "original": 374,
+      "effective": 374
+    },
+    "noropenbookqa_nob_cf_p3": {
+      "original": 374,
+      "effective": 374
+    },
+    "noropenbookqa_nob_cf_p4": {
+      "original": 374,
+      "effective": 374
+    },
+    "nrk_quiz_qa_nob_cf_p0": {
+      "original": 3516,
+      "effective": 3516
+    },
+    "nrk_quiz_qa_nob_cf_p1": {
+      "original": 3516,
+      "effective": 3516
+    },
+    "nrk_quiz_qa_nob_cf_p2": {
+      "original": 3516,
+      "effective": 3516
+    },
+    "nrk_quiz_qa_nob_cf_p3": {
+      "original": 3516,
+      "effective": 3516
+    },
+    "nrk_quiz_qa_nob_cf_p4": {
+      "original": 3516,
+      "effective": 3516
+    }
+  },
+  "config": {
+    "model": "hf",
+    "model_args": {
+      "pretrained": "/cluster/work/projects/nn12345k/noorfa/hf_ckpts/tnn-7b-it0035144",
+      "dtype": "bfloat16"
+    },
+    "model_num_parameters": 7104444416,
+    "model_dtype": "torch.bfloat16",
+    "model_revision": "main",
+    "model_sha": "",
+    "batch_size": "32",
+    "batch_sizes": [],
+    "device": "cpu",
+    "use_cache": null,
+    "limit": null,
+    "bootstrap_iters": 100000,
+    "gen_kwargs": {},
+    "random_seed": 0,
+    "numpy_seed": 1234,
+    "torch_seed": 1234,
+    "fewshot_seed": 1234
+  },
+  "git_hash": null,
+  "date": 1796138270.4842696,
+  "pretty_env_info": "PyTorch version: 2.13.0+cpu\nIs debug build: False\nCUDA used to build PyTorch: Could not collect\nROCM used to build PyTorch: N/A\n\nOS: Ubuntu 24.04.4 LTS (x86_64)\nGCC version: (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0\nClang version: Could not collect\nCMake version: version 3.31.6\nLibc version: glibc-2.39\n\nPython version: 3.12.3 (main, Mar 23 2026, 19:04:32) [GCC 13.3.0] (64-bit runtime)\nPython platform: Linux-6.4.0-150700.53.31-default-x86_64-with-glibc2.39\nIs CUDA available: False\nCUDA runtime version: 13.3.33\nCUDA_MODULE_LOADING set to: N/A\nGPU models and configuration: Could not collect\nNvidia driver version: Could not collect\ncuDNN version: Probably one of the following:\n/usr/lib/x86_64-linux-gnu/libcudnn.so.9.23.0\n/usr/lib/x86_64-linux-gnu/libcudnn_adv.so.9.23.0\n/usr/lib/x86_64-linux-gnu/libcudnn_cnn.so.9.23.0\n/usr/lib/x86_64-linux-gnu/libcudnn_engines_runtime_compiled.so.9.23.0\n/usr/lib/x86_64-linux-gnu/libcudnn_engines_tensor_ir.so.9.23.0\n/usr/lib/x86_64-linux-gnu/libcudnn_ext.so.9.23.0\n/usr/lib/x86_64-linux-gnu/libcudnn_graph.so.9.23.0\n/usr/lib/x86_64-linux-gnu/libcudnn_heuristic.so.9.23.0\n/usr/lib/x86_64-linux-gnu/libcudnn_ops.so.9.23.0\nIs XPU available: False\nHIP runtime version: N/A\nMIOpen runtime version: N/A\nIs XNNPACK available: False\nCaching allocator config: N/A\n\nCPU:\nArchitecture:                            x86_64\nCPU op-mode(s):                          32-bit, 64-bit\nAddress sizes:                           52 bits physical, 57 bits virtual\nByte Order:                              Little Endian\nCPU(s):                                  512\nOn-line CPU(s) list:                     0-255\nOff-line CPU(s) list:                    256-511\nVendor ID:                               AuthenticAMD\nModel name:                              AMD EPYC 9745 128-Core Processor\nCPU family:                              26\nModel:                                   17\nThread(s) per core:                      1\nCore(s) per socket:                      128\nSocket(s):                               2\nStepping:                                0\nFrequency boost:                         enabled\nCPU(s) scaling MHz:                      65%\nCPU max MHz:                             3707.8120\nCPU min MHz:                             0.0000\nBogoMIPS:                                4792.43\nFlags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good amd_lbr_v2 nopl nonstop_tsc cpuid extd_apicid aperfmperf rapl pni pclmulqdq monitor ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt aes xsave avx f16c rdrand lahf_lm cmp_legacy svm extapic cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw ibs skinit wdt tce topoext perfctr_core perfctr_nb bpext perfctr_llc mwaitx cpb cat_l3 cdp_l3 hw_pstate ssbd mba perfmon_v2 ibrs ibpb stibp ibrs_enhanced vmmcall fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid cqm rdt_a avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves cqm_llc cqm_occup_llc cqm_mbm_total cqm_mbm_local user_shstk avx_vnni avx512_bf16 clzero irperf xsaveerptr rdpru wbnoinvd amd_ppin cppc amd_ibpb_ret arat npt lbrv svm_lock nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold avic v_vmsave_vmload vgif x2avic v_spec_ctrl vnmi avx512vbmi umip pku ospke avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq la57 rdpid bus_lock_detect movdiri movdir64b overflow_recov succor smca fsrm avx512_vp2intersect flush_l1d debug_swap hv_inuse_wr_allowed srso_user_kernel_no amd_lbr_pmc_freeze tsa_sq_no tsa_l1_no\nVirtualization:                          AMD-V\nL1d cache:                               12 MiB (256 instances)\nL1i cache:                               8 MiB (256 instances)\nL2 cache:                                256 MiB (256 instances)\nL3 cache:                                512 MiB (16 instances)\nNUMA node(s):                            4\nNUMA node0 CPU(s):                       0-63\nNUMA node1 CPU(s):                       64-127\nNUMA node2 CPU(s):                       128-191\nNUMA node3 CPU(s):                       192-255\nVulnerability Gather data sampling:      Not affected\nVulnerability Indirect target selection: Not affected\nVulnerability Itlb multihit:             Not affected\nVulnerability L1tf:                      Not affected\nVulnerability Mds:                       Not affected\nVulnerability Meltdown:                  Not affected\nVulnerability Mmio stale data:           Not affected\nVulnerability Reg file data sampling:    Not affected\nVulnerability Retbleed:                  Not affected\nVulnerability Spec rstack overflow:      Mitigation; IBPB on VMEXIT only\nVulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl\nVulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization\nVulnerability Spectre v2:                Mitigation; Enhanced / Automatic IBRS; IBPB conditional; STIBP always-on; PBRSB-eIBRS Not affected; BHI Not affected\nVulnerability Srbds:                     Not affected\nVulnerability Tsa:                       Not affected\nVulnerability Tsx async abort:           Not affected\nVulnerability Vmscape:                   Mitigation; IBPB on VMEXIT\n\nVersions of relevant libraries:\n[pip3] intel-openmp==2021.4.0\n[pip3] mkl==2021.1.1\n[pip3] mkl-devel==2021.1.1\n[pip3] mkl-include==2021.1.1\n[pip3] numpy==2.2.2\n[pip3] nvidia-cuda-nvrtc==13.3.33\n[pip3] nvidia-cuda-runtime==13.3.29\n[pip3] nvidia-cudnn-frontend==1.18.0\n[pip3] nvidia-nvjitlink==13.3.33\n[pip3] pytorch-lightning==2.6.6\n[pip3] pytorch-metric-learning==2.9.0\n[pip3] tbb==2021.13.1\n[pip3] tokenspeed-triton==3.7.10.post20260531\n[pip3] torch==2.13.0+cpu\n[pip3] torch-audiomentations==0.12.0\n[pip3] torch_c_dlpack_ext==0.1.5\n[pip3] torch_pitch_shift==1.2.5\n[pip3] torchaudio==2.11.0+cpu\n[pip3] torchcodec==0.17.0+cpu\n[pip3] torchdata==0.11.0\n[pip3] torchmetrics==1.9.0\n[pip3] torchvision==0.28.0+cpu\n[pip3] triton==3.6.0+git5d72932fc5.nv26.3\n[conda] Could not collect",
+  "transformers_version": "5.6.2",
+  "lm_eval_version": "0.4.13",
+  "upper_git_hash": null,
+  "tokenizer_pad_token": [
+    "<|pad|>",
+    "1"
+  ],
+  "tokenizer_eos_token": [
+    "<|endoftext|>",
+    "0"
+  ],
+  "tokenizer_bos_token": [
+    null,
+    "None"
+  ],
+  "eot_token_id": 0,
+  "max_length": 4096,
+  "task_hashes": {
+    "ncb_nob": "b30523c51dd00705b0a0f79b93a6bd70ad0e86c343cb2d59685535cb66600f71",
+    "nocola_nob": "92f17a047352fb31dfe6bbbbad52a267d291731f56517a93fb48d68b7c9326cf",
+    "norcommonsenseqa_nob_cf_p0": "12eb95ac8ccb6cf113dccfd20f934cf7b12bfc73dd41291f91e80fd82cfdf9e2",
+    "norcommonsenseqa_nob_cf_p1": "6fe0883e35346de4c198b6e51ef63397f53987a599244def94b9db843f7d88c4",
+    "norcommonsenseqa_nob_cf_p2": "1df579f89164556637d2169be798dc3a31428178a82156dea75597b6bd74b712",
+    "norcommonsenseqa_nob_cf_p3": "fd9f96c4ff27d0bfd94ea9f9b3ed901b91a5741bec2f5de9926f42d08ea50d41",
+    "norcommonsenseqa_nob_cf_p4": "3524fe5b500865bffcdc885af6744cac05f021cbbb6a55d10d0c0771b459516a",
+    "norcommonsenseqa_nno_cf_p0": "0ac09f8f19c8859b568a7895150a2ad02bca6d3fa4c9036b66efc473065637ac",
+    "norcommonsenseqa_nno_cf_p1": "afc08553875d1eddb38a7fcbbb5c3b42aaf5ca43f9b5b6e50cfa0791e76a183d",
+    "norcommonsenseqa_nno_cf_p2": "8c054a1501d2a80a578855e016d71693e907fc497252910b8137cecf0ad633f8",
+    "norcommonsenseqa_nno_cf_p3": "b265dc350c49528b1714d43cd4ba1624b6270c84aa92e49953db8d360e069f72",
+    "norcommonsenseqa_nno_cf_p4": "7c9577847416bdff773ae6477b5a87beed6e3cac30ca366c26faa2f99825895d",
+    "noropenbookqa_nob_cf_p0": "fa07f0d4eeb0aba4b04e0eef166f41f6097d9fc6382627663a8210d9cff60ae2",
+    "noropenbookqa_nob_cf_p1": "b859ddbd35bdae6895625a522c244781629bb38178ae9d93ba1abfeefc1a384e",
+    "noropenbookqa_nob_cf_p2": "015e36f1023f25d922bba858458f5d56e440c2efd8c5dbd9c8e825c7640da884",
+    "noropenbookqa_nob_cf_p3": "b6963121ad2a2dd98a9a799755ea70d9e42f1a1d20dfbe4b88b6fc1337eb6352",
+    "noropenbookqa_nob_cf_p4": "5978f534679c596754704d8e6ea3bb5814c9a461643e9cd73235157a7a920aae",
+    "nrk_quiz_qa_nob_cf_p0": "a4588e075ba762689df26f3715d5903eabac7e4433a76088018bbdd83e9f2a02",
+    "nrk_quiz_qa_nob_cf_p1": "972a149a9e236ca9ca24ca45cbd6f4e7d2d1dc8f4ccd6c7b15c332063e8a3601",
+    "nrk_quiz_qa_nob_cf_p2": "5ded9d2dfc201f2b65b5c220416cb6c1faa4ab8eb436cce21dfc8006f317a682",
+    "nrk_quiz_qa_nob_cf_p3": "a4588e075ba762689df26f3715d5903eabac7e4433a76088018bbdd83e9f2a02",
+    "nrk_quiz_qa_nob_cf_p4": "2c1694ae28e992960043a8c51c4ca5405aced99d6ff2b0dd0aaf581c63f0bbb8"
+  },
+  "model_source": "hf",
+  "model_name": "/cluster/work/projects/nn12345k/noorfa/hf_ckpts/tnn-7b-it0035144",
+  "model_name_sanitized": "__cluster__work__projects__nn12345k__noorfa__hf_ckpts__tnn-7b-it0035144",
+  "system_instruction": null,
+  "system_instruction_sha": null,
+  "fewshot_as_multiturn": null,
+  "chat_template": null,
+  "chat_template_sha": null,
+  "total_evaluation_time_seconds": "6739.952539528953"
+}
