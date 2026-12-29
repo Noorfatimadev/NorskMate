@@ -1,0 +1,22 @@
+{
+ "norwegian_tokens": 8358221282,
+ "english_tokens": 6114531352,
+ "edu_tokens": 5011560747,
+ "norwegian_share": 0.5775142775787181,
+ "mixtures": {
+  "A": {
+   "edu_share_of_norwegian": null,
+   "files": 22
+  },
+  "B1": {
+   "edu_share_of_norwegian": 0.1,
+   "files": 36,
+   "edu_upsampling": 0.167
+  },
+  "B2": {
+   "edu_share_of_norwegian": 0.2,
+   "files": 36,
+   "edu_upsampling": 0.334
+  }
+ }
+}

@@ -1,0 +1,116 @@
+{
+  "model": "/cluster/work/projects/nn12345k/noorfa/hf_ckpts/tnn-7b-it0035144",
+  "pairs_file": "tutor_pairs_nob_hard.jsonl",
+  "n_pairs": 73,
+  "pair_sum": 0.9863,
+  "pair_norm": 0.9863,
+  "locate_top1": 0.0274,
+  "locate_top2": 0.6438,
+  "correct_exact": 0.3562,
+  "per_category": {
+    "adverb_in_long_subclause": {
+      "n": 6,
+      "pair_sum": 1.0,
+      "pair_norm": 1.0,
+      "locate_top1": 0.0,
+      "locate_top2": 0.667,
+      "correct_exact": 0.5
+    },
+    "agreement_at_distance": {
+      "n": 6,
+      "pair_sum": 1.0,
+      "pair_norm": 1.0,
+      "locate_top1": 0.0,
+      "locate_top2": 0.833,
+      "correct_exact": 0.333
+    },
+    "compound_splitting": {
+      "n": 6,
+      "pair_sum": 1.0,
+      "pair_norm": 1.0,
+      "locate_top1": 0.0,
+      "locate_top2": 1.0,
+      "correct_exact": 0.5
+    },
+    "conjunction_and_comparison": {
+      "n": 6,
+      "pair_sum": 0.833,
+      "pair_norm": 0.833,
+      "locate_top1": 0.167,
+      "locate_top2": 0.5,
+      "correct_exact": 0.333
+    },
+    "definiteness_rules": {
+      "n": 6,
+      "pair_sum": 1.0,
+      "pair_norm": 1.0,
+      "locate_top1": 0.0,
+      "locate_top2": 0.667,
+      "correct_exact": 0.5
+    },
+    "fixed_prepositions": {
+      "n": 6,
+      "pair_sum": 1.0,
+      "pair_norm": 1.0,
+      "locate_top1": 0.0,
+      "locate_top2": 0.5,
+      "correct_exact": 0.0
+    },
+    "gender_less_common": {
+      "n": 6,
+      "pair_sum": 1.0,
+      "pair_norm": 1.0,
+      "locate_top1": 0.0,
+      "locate_top2": 0.0,
+      "correct_exact": 0.0
+    },
+    "indirect_question": {
+      "n": 5,
+      "pair_sum": 1.0,
+      "pair_norm": 1.0,
+      "locate_top1": 0.0,
+      "locate_top2": 1.0,
+      "correct_exact": 0.2
+    },
+    "infinitive_hard": {
+      "n": 5,
+      "pair_sum": 1.0,
+      "pair_norm": 1.0,
+      "locate_top1": 0.2,
+      "locate_top2": 0.8,
+      "correct_exact": 0.6
+    },
+    "reflexive_possessive_hard": {
+      "n": 4,
+      "pair_sum": 1.0,
+      "pair_norm": 1.0,
+      "locate_top1": 0.0,
+      "locate_top2": 0.25,
+      "correct_exact": 0.75
+    },
+    "reflexive_verbs": {
+      "n": 5,
+      "pair_sum": 1.0,
+      "pair_norm": 1.0,
+      "locate_top1": 0.0,
+      "locate_top2": 0.6,
+      "correct_exact": 0.2
+    },
+    "tense_hard": {
+      "n": 6,
+      "pair_sum": 1.0,
+      "pair_norm": 1.0,
+      "locate_top1": 0.0,
+      "locate_top2": 0.667,
+      "correct_exact": 0.5
+    },
+    "v2_after_subclause": {
+      "n": 6,
+      "pair_sum": 1.0,
+      "pair_norm": 1.0,
+      "locate_top1": 0.0,
+      "locate_top2": 0.833,
+      "correct_exact": 0.333
+    }
+  }
+}

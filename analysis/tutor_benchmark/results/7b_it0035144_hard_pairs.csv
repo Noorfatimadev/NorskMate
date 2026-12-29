@@ -1,0 +1,74 @@
+id,category,incorrect,correct,pair_sum,pair_norm,locate_top1,locate_top2,correct_exact,most_surprising_word,generated_correction
+hard_v2_after_subclause_01,v2_after_subclause,"Da vi kom hjem fra ferien i Italia, vi oppdaget at noen hadde brutt seg inn.","Da vi kom hjem fra ferien i Italia, oppdaget vi at noen hadde brutt seg inn.",1,1,0,1,1,Da,"Da vi kom hjem fra ferien i Italia, oppdaget vi at noen hadde brutt seg inn."
+hard_v2_after_subclause_02,v2_after_subclause,"Selv om det regnet hele dagen, barna lekte ute i hagen.","Selv om det regnet hele dagen, lekte barna ute i hagen.",1,1,0,1,0,Selv,"Selv om det regnet hele dagen, barna lekte ute i hagen."
+hard_v2_after_subclause_03,v2_after_subclause,"Hvis du trenger hjelp med leksene, du kan ringe meg i kveld.","Hvis du trenger hjelp med leksene, kan du ringe meg i kveld.",1,1,0,1,0,Hvis,"Hvis du trenger hjelp med leksene, du kan ringe meg i kveld."
+hard_v2_after_subclause_04,v2_after_subclause,"Etter at hun hadde flyttet til Tromsø, hun begynte å studere medisin.","Etter at hun hadde flyttet til Tromsø, begynte hun å studere medisin.",1,1,0,1,0,Etter,"Etter at hun hadde flyttet til Tromsø, hun begynte å studere medisin."
+hard_v2_after_subclause_05,v2_after_subclause,"Fordi bussen var forsinket, jeg kom for sent til møtet.","Fordi bussen var forsinket, kom jeg for sent til møtet.",1,1,0,0,0,Fordi,"Fordi bussen var forsinket, jeg kom for sent til møtet."
+hard_v2_after_subclause_06,v2_after_subclause,"Da jeg var liten, vi bodde i en liten by på Vestlandet.","Da jeg var liten, bodde vi i en liten by på Vestlandet.",1,1,0,1,1,Da,"Da jeg var liten, bodde vi i en liten by på Vestlandet."
+hard_adverb_in_long_subclause_01,adverb_in_long_subclause,Læreren sa at studentene hadde ikke levert oppgavene sine i tide.,Læreren sa at studentene ikke hadde levert oppgavene sine i tide.,1,1,0,1,0,Læreren,Læreren sa at studentene hadde ikke levert oppgavene sine i tide.
+hard_adverb_in_long_subclause_02,adverb_in_long_subclause,Jeg forstår ikke hvorfor han svarer aldri på e-postene mine.,Jeg forstår ikke hvorfor han aldri svarer på e-postene mine.,1,1,0,1,0,Jeg,Jeg forstår ikke hvorfor han svarer aldri på e-postene mine.
+hard_adverb_in_long_subclause_03,adverb_in_long_subclause,Det er synd at vi har ikke mer tid sammen.,Det er synd at vi ikke har mer tid sammen.,1,1,0,0,1,Det,Det er synd at vi ikke har mer tid sammen.
+hard_adverb_in_long_subclause_04,adverb_in_long_subclause,Hun lurte på om naboene hadde allerede reist på hytta.,Hun lurte på om naboene allerede hadde reist på hytta.,1,1,0,1,0,Hun,Hun lurte på om naboene hadde allerede reist på hytta.
+hard_adverb_in_long_subclause_05,adverb_in_long_subclause,"Selv om jeg liker ikke kaffe, drikker jeg en kopp hver morgen.","Selv om jeg ikke liker kaffe, drikker jeg en kopp hver morgen.",1,1,0,1,1,Selv,"Selv om jeg ikke liker kaffe, drikker jeg en kopp hver morgen."
+hard_adverb_in_long_subclause_06,adverb_in_long_subclause,"Vi ble hjemme, siden det var ikke noe godt vær.","Vi ble hjemme, siden det ikke var noe godt vær.",1,1,0,0,1,Vi,"Vi ble hjemme, siden det ikke var noe godt vær."
+hard_indirect_question_01,indirect_question,Kan du fortelle meg hvor ligger nærmeste apotek?,Kan du fortelle meg hvor nærmeste apotek ligger?,1,1,0,1,1,Kan,Kan du fortelle meg hvor nærmeste apotek ligger?
+hard_indirect_question_02,indirect_question,Jeg vet ikke når kommer toget.,Jeg vet ikke når toget kommer.,1,1,0,1,0,Jeg,Jeg vet ikke når kommer toget.
+hard_indirect_question_03,indirect_question,Hun spurte meg hva het hunden min.,Hun spurte meg hva hunden min het.,1,1,0,1,0,Hun,Hun spurte meg hva heter hunden min.
+hard_indirect_question_04,indirect_question,Vi lurer på hvorfor er butikken stengt i dag.,Vi lurer på hvorfor butikken er stengt i dag.,1,1,0,1,0,Vi,Vi lurer på hvorfor er butikken stengt i dag.
+hard_indirect_question_05,indirect_question,Han spurte om kunne jeg hjelpe ham.,Han spurte om jeg kunne hjelpe ham.,1,1,0,1,0,Han,Han spurte om kunne jeg hjelpe ham.
+hard_agreement_at_distance_01,agreement_at_distance,"Huset som vi kjøpte i fjor, er veldig stor.","Huset som vi kjøpte i fjor, er veldig stort.",1,1,0,1,1,Huset,"Huset som vi kjøpte i fjor, er veldig stort."
+hard_agreement_at_distance_02,agreement_at_distance,"Alle bøkene som ligger på bordet, er ny.","Alle bøkene som ligger på bordet, er nye.",1,1,0,0,0,Alle,"Alle bøkene som ligger på bordet, er ny."
+hard_agreement_at_distance_03,agreement_at_distance,Været i Bergen var overraskende fin hele uka.,Været i Bergen var overraskende fint hele uka.,1,1,0,1,1,Været,Været i Bergen var overraskende fint hele uka.
+hard_agreement_at_distance_04,agreement_at_distance,"Leiligheten vi leier i sentrum, er dyrt.","Leiligheten vi leier i sentrum, er dyr.",1,1,0,1,0,Leiligheten,"Leiligheten vi leier i sentrum, er billig."
+hard_agreement_at_distance_05,agreement_at_distance,Rommene på hotellet var rene og pent.,Rommene på hotellet var rene og pene.,1,1,0,1,0,Rommene,Rommene på hotellet var rene og pent.
+hard_agreement_at_distance_06,agreement_at_distance,"Barnet som satt ved siden av meg på flyet, var veldig trøtte.","Barnet som satt ved siden av meg på flyet, var veldig trøtt.",1,1,0,1,0,Barnet,"Barnet som satt ved siden av meg på flyet, var veldig trøtte."
+hard_definiteness_rules_01,definiteness_rules,Jeg liker ikke den nye lærer vår.,Jeg liker ikke den nye læreren vår.,1,1,0,0,1,Jeg,Jeg liker ikke den nye læreren vår.
+hard_definiteness_rules_02,definiteness_rules,Jeg jobbet hele dag i går.,Jeg jobbet hele dagen i går.,1,1,0,0,0,Jeg,Jeg jobbet hele dag i går.
+hard_definiteness_rules_03,definiteness_rules,Neste uken skal vi reise til Stavanger.,Neste uke skal vi reise til Stavanger.,1,1,0,1,1,Neste,Neste uke skal vi reise til Stavanger.
+hard_definiteness_rules_04,definiteness_rules,Denne bok er veldig spennende.,Denne boka er veldig spennende.,1,1,0,1,0,Denne,Denne bok er veldig spennende.
+hard_definiteness_rules_05,definiteness_rules,Min beste vennen bor i Trondheim.,Min beste venn bor i Trondheim.,1,1,0,1,0,Min,Min beste vennen bor i Trondheim.
+hard_definiteness_rules_06,definiteness_rules,Forrige uken var jeg syk.,Forrige uke var jeg syk.,1,1,0,1,1,Forrige,Forrige uke var jeg syk.
+hard_gender_less_common_01,gender_less_common,Hun har et godt idé.,Hun har en god idé.,1,1,0,0,0,Hun,Hun har et godt idé.
+hard_gender_less_common_02,gender_less_common,Vi bor i en stor område.,Vi bor i et stort område.,1,1,0,0,0,område,Vi bor i en stor område.
+hard_gender_less_common_03,gender_less_common,Han kjøpte en ny kjøleskap.,Han kjøpte et nytt kjøleskap.,1,1,0,0,0,Han,Han kjøpte en ny kjøleskap.
+hard_gender_less_common_04,gender_less_common,Jeg fikk en svar fra kommunen.,Jeg fikk et svar fra kommunen.,1,1,0,0,0,Jeg,Jeg fikk en svar fra kommunen.
+hard_gender_less_common_05,gender_less_common,Det var et fint opplevelse.,Det var en fin opplevelse.,1,1,0,0,0,Det,Det var et fint opplevelse.
+hard_gender_less_common_06,gender_less_common,Hun leste en interessant dikt.,Hun leste et interessant dikt.,1,1,0,0,0,Hun,Hun leste en interessant dikt.
+hard_tense_hard_01,tense_hard,Jeg bodde i Norge i tre år nå.,Jeg har bodd i Norge i tre år nå.,1,1,0,0,0,Jeg,Jeg bodde i Norge i tre år nå.
+hard_tense_hard_02,tense_hard,"Da jeg kom hjem, har de allerede spist.","Da jeg kom hjem, hadde de allerede spist.",1,1,0,1,0,Da,"Da jeg kom hjem, har de allerede spist."
+hard_tense_hard_03,tense_hard,"Hvis jeg har hatt mer penger, ville jeg kjøpt en båt.","Hvis jeg hadde hatt mer penger, ville jeg kjøpt en båt.",1,1,0,0,1,Hvis,"Hvis jeg hadde hatt mer penger, ville jeg kjøpt en båt."
+hard_tense_hard_04,tense_hard,I fjor sommer har vi reist til Lofoten.,I fjor sommer reiste vi til Lofoten.,1,1,0,1,0,I,I fjor sommer har vi reist til Lofoten.
+hard_tense_hard_05,tense_hard,Han sovet dårlig i natt.,Han sov dårlig i natt.,1,1,0,1,1,Han,Han sov dårlig i natt.
+hard_tense_hard_06,tense_hard,Hun velgte å studere jus.,Hun valgte å studere jus.,1,1,0,1,1,Hun,Hun valgte å studere jus.
+hard_infinitive_hard_01,infinitive_hard,Vi burde å ha dratt tidligere.,Vi burde ha dratt tidligere.,1,1,0,0,0,Vi,Vi burde å ha dratt tidligere.
+hard_infinitive_hard_02,infinitive_hard,"Han prøvde forklare det, men ingen ville høre.","Han prøvde å forklare det, men ingen ville høre.",1,1,0,1,0,Han,"Han prøvde forklare det, men ingen ville høre."
+hard_infinitive_hard_03,infinitive_hard,Hun begynte gråte da hun hørte nyheten.,Hun begynte å gråte da hun hørte nyheten.,1,1,0,1,1,Hun,Hun begynte å gråte da hun hørte nyheten.
+hard_infinitive_hard_04,infinitive_hard,Det er lett glemme hvor mye man har lært.,Det er lett å glemme hvor mye man har lært.,1,1,1,1,1,glemme,Det er lett å glemme hvor mye man har lært.
+hard_infinitive_hard_05,infinitive_hard,Jeg håper se deg snart igjen.,Jeg håper å se deg snart igjen.,1,1,0,1,1,Jeg,Jeg håper å se deg snart igjen.
+hard_fixed_prepositions_01,fixed_prepositions,Hun er gift til en nordmann.,Hun er gift med en nordmann.,1,1,0,1,0,Hun,Hun er gift til en nordmann.
+hard_fixed_prepositions_02,fixed_prepositions,Vi er avhengige på hjelp fra familien.,Vi er avhengige av hjelp fra familien.,1,1,0,1,0,Vi,Vi er avhengige på hjelp fra familien.
+hard_fixed_prepositions_03,fixed_prepositions,Jeg er redd av store hunder.,Jeg er redd for store hunder.,1,1,0,0,0,Jeg,Jeg er redd av store hunder.
+hard_fixed_prepositions_04,fixed_prepositions,Han ble forelsket med henne på første date.,Han ble forelsket i henne på første date.,1,1,0,0,0,Han,Han ble forelsket med henne på første date.
+hard_fixed_prepositions_05,fixed_prepositions,Jeg har bodd her for fem år.,Jeg har bodd her i fem år.,1,1,0,0,0,Jeg,Jeg har bodd her for fem år.
+hard_fixed_prepositions_06,fixed_prepositions,Jeg ser fram for ferien.,Jeg ser fram til ferien.,1,1,0,1,0,Jeg,Jeg ser fram for ferien.
+hard_reflexive_possessive_hard_01,reflexive_possessive_hard,Hun og mannen sin flyttet til Bodø.,Hun og mannen hennes flyttet til Bodø.,1,1,0,1,1,Hun,Hun og mannen hennes flyttet til Bodø.
+hard_reflexive_possessive_hard_02,reflexive_possessive_hard,Du må huske passet sitt.,Du må huske passet ditt.,1,1,0,0,1,Du,Du må huske passet ditt.
+hard_reflexive_possessive_hard_03,reflexive_possessive_hard,Vi glemte nøklene sine på hotellet.,Vi glemte nøklene våre på hotellet.,1,1,0,0,1,Vi,Vi glemte nøklene våre på hotellet.
+hard_reflexive_possessive_hard_04,reflexive_possessive_hard,Lærerne og elevene sine reiste på tur.,Lærerne og elevene deres reiste på tur.,1,1,0,0,0,Lærerne,Lærerne og elevene sine reiste på tur.
+hard_reflexive_verbs_01,reflexive_verbs,De skyndte dem til stasjonen.,De skyndte seg til stasjonen.,1,1,0,0,0,skyndte,De skyndte dem til stasjonen.
+hard_reflexive_verbs_02,reflexive_verbs,Jeg føler trøtt etter jobben.,Jeg føler meg trøtt etter jobben.,1,1,0,1,0,Jeg,Jeg føler trøtt etter jobben.
+hard_reflexive_verbs_03,reflexive_verbs,Vi må forberede seg til eksamen.,Vi må forberede oss til eksamen.,1,1,0,1,1,Vi,Vi må forberede oss til eksamen.
+hard_reflexive_verbs_04,reflexive_verbs,Hun interesserer for kunst og musikk.,Hun interesserer seg for kunst og musikk.,1,1,0,1,0,Hun,Hun interesserer for kunst og musikk.
+hard_reflexive_verbs_05,reflexive_verbs,"Mellom du og jeg, så liker jeg ikke planen.","Mellom deg og meg, så liker jeg ikke planen.",1,1,0,0,0,Mellom,"Mellom du og jeg, så liker jeg ikke planen."
+hard_conjunction_and_comparison_01,conjunction_and_comparison,"Når jeg var barn, bodde jeg i Lahore.","Da jeg var barn, bodde jeg i Lahore.",0,0,1,1,0,Når,"Når jeg var barn, bodde jeg i Lahore."
+hard_conjunction_and_comparison_02,conjunction_and_comparison,Jeg vet ikke hvis han kommer i morgen.,Jeg vet ikke om han kommer i morgen.,1,1,0,1,1,Jeg,Jeg vet ikke om han kommer i morgen.
+hard_conjunction_and_comparison_03,conjunction_and_comparison,Hun er eldre som meg.,Hun er eldre enn meg.,1,1,0,0,0,Hun,Hun er eldre som meg.
+hard_conjunction_and_comparison_04,conjunction_and_comparison,Leiligheten er like stor enn huset vårt.,Leiligheten er like stor som huset vårt.,1,1,0,1,1,Leiligheten,Leiligheten er like stor som huset vårt.
+hard_conjunction_and_comparison_05,conjunction_and_comparison,Jeg har mye venner i Oslo.,Jeg har mange venner i Oslo.,1,1,0,0,0,Jeg,Jeg har mye venner i Oslo.
+hard_conjunction_and_comparison_06,conjunction_and_comparison,Barna er fortsatt lite.,Barna er fortsatt små.,1,1,0,0,0,Barna,Barna er fortsatt lite.
+hard_compound_splitting_01,compound_splitting,Jeg kjøpte en ny vinter jakke.,Jeg kjøpte en ny vinterjakke.,1,1,0,1,1,Jeg,Jeg kjøpte en ny vinterjakke.
+hard_compound_splitting_02,compound_splitting,Datteren min går i barne hagen.,Datteren min går i barnehagen.,1,1,0,1,1,Datteren,Datteren min går i barnehagen.
+hard_compound_splitting_03,compound_splitting,Hun jobber som sykepleier på syke huset.,Hun jobber som sykepleier på sykehuset.,1,1,0,1,1,Hun,Hun jobber som sykepleier på sykehuset.
+hard_compound_splitting_04,compound_splitting,Vi så fotball kampen på TV.,Vi så fotballkampen på TV.,1,1,0,1,0,Vi,Vi så fotball kampen på TV.
+hard_compound_splitting_05,compound_splitting,Han venter på buss holdeplassen.,Han venter på bussholdeplassen.,1,1,0,1,0,Han,Han venter på buss holdeplassen.
+hard_compound_splitting_06,compound_splitting,Kaffen står på kjøkken bordet.,Kaffen står på kjøkkenbordet.,1,1,0,1,0,Kaffen,Kaffen står på kjøkken bordet.

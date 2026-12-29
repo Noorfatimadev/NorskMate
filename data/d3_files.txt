@@ -1,0 +1,23 @@
+# path  lang  sample_rate   (English: all WDS-10 shards kept; the 55/45 mix is enforced with Megatron blend weights (issue #9))
+/cluster/projects/nn12345k/hplt/four/clean/nob_Latn/10_1.jsonl.zst nob_Latn 1.0
+/cluster/projects/nn12345k/hplt/four/clean/nob_Latn/9_1.jsonl.zst nob_Latn 1.0
+/cluster/projects/nn12345k/hplt/four/clean/nob_Latn/8_1.jsonl.zst nob_Latn 1.0
+/cluster/projects/nn12345k/hplt/four/clean/nob_Latn/8_2.jsonl.zst nob_Latn 1.0
+/cluster/projects/nn12345k/hplt/four/clean/nob_Latn/7_1.jsonl.zst nob_Latn 1.0
+/cluster/projects/nn12345k/hplt/four/clean/nob_Latn/7_2.jsonl.zst nob_Latn 1.0
+/cluster/projects/nn12345k/hplt/four/clean/nob_Latn/6_1.jsonl.zst nob_Latn 1.0
+/cluster/projects/nn12345k/hplt/four/clean/nob_Latn/5_1.jsonl.zst nob_Latn 1.0
+/cluster/projects/nn12345k/hplt/four/clean/nno_Latn/10_1.jsonl.zst nno_Latn 1.0
+/cluster/projects/nn12345k/hplt/four/clean/nno_Latn/9_1.jsonl.zst nno_Latn 1.0
+/cluster/projects/nn12345k/hplt/four/clean/nno_Latn/8_1.jsonl.zst nno_Latn 1.0
+/cluster/projects/nn12345k/hplt/four/clean/nno_Latn/7_1.jsonl.zst nno_Latn 1.0
+/cluster/projects/nn12345k/hplt/four/clean/nno_Latn/6_1.jsonl.zst nno_Latn 1.0
+/cluster/projects/nn12345k/hplt/four/clean/nno_Latn/5_1.jsonl.zst nno_Latn 1.0
+/cluster/work/projects/nn12345k/<user>/data/eng_Latn/10_1.ab.jsonl.zst eng_Latn 1.0
+/cluster/work/projects/nn12345k/<user>/data/eng_Latn/10_1.ia.jsonl.zst eng_Latn 1.0
+/cluster/work/projects/nn12345k/<user>/data/eng_Latn/10_1.cc.jsonl.zst eng_Latn 1.0
+/cluster/work/projects/nn12345k/<user>/data/eng_Latn/10_2.cc.jsonl.zst eng_Latn 1.0
+/cluster/work/projects/nn12345k/<user>/data/eng_Latn/10_3.cc.jsonl.zst eng_Latn 1.0
+/cluster/work/projects/nn12345k/<user>/data/eng_Latn/10_4.cc.jsonl.zst eng_Latn 1.0
+/cluster/work/projects/nn12345k/<user>/data/eng_Latn/10_5.cc.jsonl.zst eng_Latn 1.0
+/cluster/work/projects/nn12345k/<user>/data/eng_Latn/10_6.cc.jsonl.zst eng_Latn 1.0

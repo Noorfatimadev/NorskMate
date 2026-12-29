@@ -1,0 +1,12 @@
+run,size,r_target,tokens_B,last_iter,lr_decayed,final_val_loss,state,gpu_count,peak_tflops_per_gpu
+800m,800m,10,8.0,15259,yes,2.459,done,4,331
+400m,400m,10,4.0,7630,yes,2.692,done,4,296
+200m,200m,10,2.0,3815,yes,2.977,done,4,246
+100m,100m,10,1.0,1908,yes,3.323,done,4,181
+200m_20d,200m,20,4.0,7630,yes,2.803,done,4,240
+100m_20d,100m,20,2.0,3815,yes,3.119,done,4,
+400m_20d,400m,20,8.0,15259,no,2.710,needs decay branch,4,253
+200m_40d,200m,40,6.0,11445,no,2.877,stopped early (target ~15259),4,207
+100m_40d,100m,40,4.0,7630,no,3.074,needs decay branch,4,246
+150m,150m,30,4.5,8584,no,2.982,extra size; no decay,4,
+50m,50m,40,2.0,3815,no,3.388,extra size; no decay,4,97

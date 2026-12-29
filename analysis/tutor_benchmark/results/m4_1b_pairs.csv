@@ -1,0 +1,81 @@
+id,category,incorrect,correct,pair_sum,pair_norm,locate_top1,locate_top2,correct_exact,most_surprising_word,generated_correction
+word_order_v2_01,word_order_v2,I går jeg spiste fisk til middag.,I går spiste jeg fisk til middag.,1,1,1,1,0,jeg,Jeg spiste fisk til middag.
+word_order_v2_02,word_order_v2,Nå jeg bor i Oslo.,Nå bor jeg i Oslo.,1,1,1,1,0,jeg,Jeg bor i Oslo.
+word_order_v2_03,word_order_v2,På mandag vi skal reise til Bergen.,På mandag skal vi reise til Bergen.,1,1,1,1,0,vi,Vi skal reise til Bergen.
+word_order_v2_04,word_order_v2,Om sommeren det er lyst hele natten.,Om sommeren er det lyst hele natten.,1,1,1,1,0,det,Om sommeren det er lyst hele natten.
+word_order_v2_05,word_order_v2,Etter jobben hun trener på treningssenteret.,Etter jobben trener hun på treningssenteret.,1,1,1,1,0,trener,Etter jobben hun trener på treningssenteret.
+word_order_v2_06,word_order_v2,Derfor jeg lærer norsk.,Derfor lærer jeg norsk.,1,1,1,1,0,Derfor,Jeg lærer norsk fordi jeg liker det.
+negation_main_clause_01,negation_main_clause,Jeg ikke liker kaffe.,Jeg liker ikke kaffe.,1,1,1,1,1,ikke,Jeg liker ikke kaffe.
+negation_main_clause_02,negation_main_clause,Han ikke kommer i dag.,Han kommer ikke i dag.,1,1,1,1,1,ikke,Han kommer ikke i dag.
+negation_main_clause_03,negation_main_clause,Vi ikke har tid nå.,Vi har ikke tid nå.,1,1,1,1,1,ikke,Vi har ikke tid nå.
+negation_main_clause_04,negation_main_clause,Hun har sett ikke filmen.,Hun har ikke sett filmen.,1,1,0,1,0,filmen,Hun har sett ikke filmen.
+negation_main_clause_05,negation_main_clause,I dag ikke jeg jobber.,I dag jobber jeg ikke.,1,1,1,1,0,ikke,Jeg jobber ikke.
+subordinate_clause_order_01,subordinate_clause_order,Jeg vet at han kommer ikke i morgen.,Jeg vet at han ikke kommer i morgen.,1,1,1,1,0,ikke,Han kommer ikke i morgen.
+subordinate_clause_order_02,subordinate_clause_order,Hun sier at hun liker ikke vinteren.,Hun sier at hun ikke liker vinteren.,1,1,0,0,0,vinteren,Hun liker ikke vinteren.
+subordinate_clause_order_03,subordinate_clause_order,Jeg blir lei meg når du ringer ikke.,Jeg blir lei meg når du ikke ringer.,1,1,1,1,0,ikke,Jeg blir lei meg når du ringer ikke.
+subordinate_clause_order_04,subordinate_clause_order,Vi lurer på om de kommer alltid for sent.,Vi lurer på om de alltid kommer for sent.,1,1,1,1,0,alltid,Vi lurer på om de kommer alltid for sent.
+subordinate_clause_order_05,subordinate_clause_order,"Hvis du har ikke tid, kan vi møtes senere.","Hvis du ikke har tid, kan vi møtes senere.",1,1,1,1,0,ikke,Vi kan møtes senere.
+subordinate_clause_order_06,subordinate_clause_order,Jeg vet ikke hvor bor han.,Jeg vet ikke hvor han bor.,1,1,1,1,0,bor,Han bor i Bergen.
+adjective_agreement_01,adjective_agreement,Vi har et stor hus.,Vi har et stort hus.,1,1,1,1,1,stor,Vi har et stort hus.
+adjective_agreement_02,adjective_agreement,Hun kjøpte to ny bøker.,Hun kjøpte to nye bøker.,1,1,0,1,1,kjøpte,Hun kjøpte to nye bøker.
+adjective_agreement_03,adjective_agreement,Været er fin i dag.,Været er fint i dag.,1,1,0,1,0,Været,Det er fint vær i dag.
+adjective_agreement_04,adjective_agreement,Bilene er dyr.,Bilene er dyre.,1,1,0,1,0,Bilene,Bilene er dyr.
+adjective_agreement_05,adjective_agreement,Han har en rødt bil.,Han har en rød bil.,1,1,1,1,1,rødt,Han har en rød bil.
+adjective_agreement_06,adjective_agreement,Barna er glad.,Barna er glade.,1,1,0,0,0,Barna,Barna er glad i å leke.
+definiteness_01,definiteness,Den gamle mann sitter på benken.,Den gamle mannen sitter på benken.,1,1,1,1,0,mann,Den gamle mann sitter på benken.
+definiteness_02,definiteness,Jeg liker den rød bilen.,Jeg liker den røde bilen.,1,1,0,1,1,bilen,Jeg liker den røde bilen.
+definiteness_03,definiteness,Det nytt huset er stort.,Det nye huset er stort.,1,1,1,1,0,nytt,Det er stort.
+definiteness_04,definiteness,Den liten jenta leker ute.,Den lille jenta leker ute.,1,1,1,1,0,liten,Hun leker ute i snøen.
+definiteness_05,definiteness,Jeg har mistet den nye telefon.,Jeg har mistet den nye telefonen.,1,1,1,1,0,telefon,Jeg har mistet den gamle telefonen min.
+definiteness_06,definiteness,Hus mitt er gammelt.,Huset mitt er gammelt.,1,1,0,1,1,mitt,Huset mitt er gammelt.
+noun_gender_01,noun_gender,Jeg har en eple.,Jeg har et eple.,1,1,0,0,0,eple,Jeg har en eple.
+noun_gender_02,noun_gender,Hun bor i et leilighet.,Hun bor i en leilighet.,1,1,0,0,0,.,Hun bor i et leilighet.
+noun_gender_03,noun_gender,Vi kjøpte en hus.,Vi kjøpte et hus.,1,1,0,0,0,.,Vi kjøpte en hus.
+noun_gender_04,noun_gender,Han skrev en brev.,Han skrev et brev.,1,1,0,0,0,.,Han skrev et brev til en venn.
+noun_gender_05,noun_gender,Jeg trenger et nøkkel.,Jeg trenger en nøkkel.,1,1,0,0,0,nøkkel,Jeg trenger et nøkkelkort.
+noun_gender_06,noun_gender,Han spiste eplen.,Han spiste eplet.,1,0,1,1,0,eplen,Han spiste eplen.
+verb_tense_01,verb_tense,Jeg har bodd i Oslo i fjor.,Jeg bodde i Oslo i fjor.,1,1,0,1,0,fjor,Jeg har bodd i Oslo i to år.
+verb_tense_02,verb_tense,I går har vi spist pizza.,I går spiste vi pizza.,1,1,1,1,0,har,Vi har spist pizza.
+verb_tense_03,verb_tense,"Hun bodde her siden 2020, og hun bor her fortsatt.","Hun har bodd her siden 2020, og hun bor her fortsatt.",1,1,0,1,0,Hun,Hun bor fortsatt her.
+verb_tense_04,verb_tense,Jeg skrivde et brev.,Jeg skrev et brev.,1,1,1,1,0,skrivde,Jeg skrev et brev til en venn.
+verb_tense_05,verb_tense,Han gådde hjem.,Han gikk hjem.,1,1,1,1,1,gådde,Han gikk hjem.
+verb_tense_06,verb_tense,Vi har sett filmen forrige uke.,Vi så filmen forrige uke.,1,0,0,0,0,forrige,Vi har sett filmen forrige uke.
+infinitive_marker_01,infinitive_marker,Jeg kan å snakke norsk.,Jeg kan snakke norsk.,1,1,1,1,0,å,Jeg kan å snakke norsk.
+infinitive_marker_02,infinitive_marker,Vi må å gå nå.,Vi må gå nå.,1,1,1,1,1,å,Vi må gå nå.
+infinitive_marker_03,infinitive_marker,Hun vil å reise til Spania.,Hun vil reise til Spania.,1,1,1,1,0,å,Hun vil å reise til Spania.
+infinitive_marker_04,infinitive_marker,Jeg liker svømme.,Jeg liker å svømme.,1,1,1,1,1,svømme,Jeg liker å svømme.
+infinitive_marker_05,infinitive_marker,Det er vanskelig lære norsk.,Det er vanskelig å lære norsk.,1,1,1,1,1,lære,Det er vanskelig å lære norsk.
+infinitive_marker_06,infinitive_marker,Han skal kjøper mat.,Han skal kjøpe mat.,1,1,1,1,1,kjøper,Han skal kjøpe mat.
+prepositions_01,prepositions,Jeg bor på Oslo.,Jeg bor i Oslo.,1,1,0,0,0,Oslo,Jeg bor på Oslo.
+prepositions_02,prepositions,Hun jobber i et sykehus.,Hun jobber på et sykehus.,1,1,0,0,0,Hun,Hun jobber i et sykehus.
+prepositions_03,prepositions,Vi møtes i mandag.,Vi møtes på mandag.,1,1,0,0,0,mandag,Vi møtes i mandag.
+prepositions_04,prepositions,Jeg venter for bussen.,Jeg venter på bussen.,1,1,0,0,0,bussen,Jeg venter for bussen.
+prepositions_05,prepositions,Han er interessert på musikk.,Han er interessert i musikk.,1,1,0,0,0,interessert,Han er interessert på musikk.
+prepositions_06,prepositions,Jeg tenker om deg.,Jeg tenker på deg.,1,1,1,1,0,om,Jeg tenker om deg.
+reflexive_possessive_01,reflexive_possessive,Bilen sin er rød.,Bilen hans er rød.,1,1,0,0,0,rød,Bilen er rød.
+reflexive_possessive_02,reflexive_possessive,Kari og søsteren sin kom på festen.,Kari og søsteren hennes kom på festen.,1,1,0,0,0,Kari,Kari og søsteren kom på festen.
+reflexive_possessive_03,reflexive_possessive,Jeg besøkte moren sin.,Jeg besøkte moren min.,1,1,0,1,1,besøkte,Jeg besøkte moren min.
+reflexive_possessive_04,reflexive_possessive,Vi tok med barna sine.,Vi tok med barna våre.,1,1,1,1,1,sine,Vi tok med barna våre.
+pronouns_reflexive_01,pronouns_reflexive,Jeg gleder seg til ferien.,Jeg gleder meg til ferien.,1,1,1,1,1,seg,Jeg gleder meg til ferien.
+pronouns_reflexive_02,pronouns_reflexive,Vi må skynde seg.,Vi må skynde oss.,1,1,0,1,1,skynde,Vi må skynde oss.
+pronouns_reflexive_03,pronouns_reflexive,Hun ga boka til jeg.,Hun ga boka til meg.,1,1,0,0,0,boka,Hun ga boka til jeg.
+pronouns_reflexive_04,pronouns_reflexive,Han så jeg i byen.,Han så meg i byen.,1,1,1,1,0,jeg,Han så jeg i byen.
+pronouns_reflexive_05,pronouns_reflexive,Du må sette seg.,Du må sette deg.,1,1,0,1,1,.,Du må sette deg.
+plurals_01,plurals,Jeg har to bil.,Jeg har to biler.,1,1,1,1,0,bil,Jeg har to bil.
+plurals_02,plurals,Vi har tre barner.,Vi har tre barn.,1,1,1,1,1,barner,Vi har tre barn.
+plurals_03,plurals,Hun kjøpte fem eple.,Hun kjøpte fem epler.,1,1,1,1,1,eple,Hun kjøpte fem epler.
+plurals_04,plurals,Det er mange mann her.,Det er mange menn her.,1,1,1,1,0,mann,Det er mange mann her.
+plurals_05,plurals,Jeg har to boker.,Jeg har to bøker.,1,1,1,1,1,boker,Jeg har to bøker.
+plurals_06,plurals,Det er mange huser i gata.,Det er mange hus i gata.,1,1,1,1,1,huser,Det er mange hus i gata.
+expletive_det_01,expletive_det,Regner i dag.,Det regner i dag.,1,1,1,1,0,Regner,Regn i dag.
+expletive_det_02,expletive_det,Er kaldt ute.,Det er kaldt ute.,1,1,0,1,0,kaldt,Er kaldt ute.
+expletive_det_03,expletive_det,Er mange folk på stranden.,Det er mange folk på stranden.,1,1,0,0,1,mange,Det er mange folk på stranden.
+expletive_det_04,expletive_det,I dag snør.,I dag snør det.,1,1,1,1,1,.,I dag snør det.
+expletive_det_05,expletive_det,Er viktig å sove godt.,Det er viktig å sove godt.,1,1,0,0,1,viktig,Det er viktig å sove godt.
+word_choice_01,word_choice,Jeg kjenner ikke hvor han bor.,Jeg vet ikke hvor han bor.,1,1,0,1,0,hvor,Han bor i en leilighet i Bergen.
+word_choice_02,word_choice,Jeg vet Kari godt.,Jeg kjenner Kari godt.,1,1,0,0,0,Kari,Jeg vet Kari godt.
+word_choice_03,word_choice,Jeg har lyst å reise.,Jeg har lyst til å reise.,1,1,0,1,0,reise,Jeg har lyst å reise.
+word_choice_04,word_choice,Jeg er glad på sjokolade.,Jeg er glad i sjokolade.,1,1,0,1,0,sjokolade,Jeg er glad på sjokolade.
+word_choice_05,word_choice,Han sa meg at han var sliten.,Han fortalte meg at han var sliten.,1,1,0,0,0,Han,Han sa meg at han var sliten.
+word_choice_06,word_choice,Jeg gjør en dusj hver morgen.,Jeg tar en dusj hver morgen.,1,1,0,1,0,dusj,Jeg gjør en dusj hver morgen.
+word_choice_07,word_choice,Kan du lage et bilde av oss?,Kan du ta et bilde av oss?,1,1,0,0,0,Kan,Jeg kan lage et bilde av oss.

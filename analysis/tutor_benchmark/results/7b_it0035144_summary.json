@@ -1,0 +1,124 @@
+{
+  "model": "/cluster/work/projects/nn12345k/noorfa/hf_ckpts/tnn-7b-it0035144",
+  "pairs_file": "/cluster/projects/nn12345k/teams/tnn/tutor_benchmark/tutor_pairs_nob.jsonl",
+  "n_pairs": 80,
+  "pair_sum": 1.0,
+  "pair_norm": 0.9625,
+  "locate_top1": 0.175,
+  "locate_top2": 0.65,
+  "correct_exact": 0.3375,
+  "per_category": {
+    "adjective_agreement": {
+      "n": 6,
+      "pair_sum": 1.0,
+      "pair_norm": 1.0,
+      "locate_top1": 0.0,
+      "locate_top2": 0.833,
+      "correct_exact": 0.667
+    },
+    "definiteness": {
+      "n": 6,
+      "pair_sum": 1.0,
+      "pair_norm": 1.0,
+      "locate_top1": 0.167,
+      "locate_top2": 0.667,
+      "correct_exact": 0.833
+    },
+    "expletive_det": {
+      "n": 5,
+      "pair_sum": 1.0,
+      "pair_norm": 1.0,
+      "locate_top1": 0.8,
+      "locate_top2": 1.0,
+      "correct_exact": 0.2
+    },
+    "infinitive_marker": {
+      "n": 6,
+      "pair_sum": 1.0,
+      "pair_norm": 0.833,
+      "locate_top1": 0.167,
+      "locate_top2": 1.0,
+      "correct_exact": 0.333
+    },
+    "negation_main_clause": {
+      "n": 5,
+      "pair_sum": 1.0,
+      "pair_norm": 1.0,
+      "locate_top1": 0.6,
+      "locate_top2": 0.8,
+      "correct_exact": 0.0
+    },
+    "noun_gender": {
+      "n": 6,
+      "pair_sum": 1.0,
+      "pair_norm": 1.0,
+      "locate_top1": 0.0,
+      "locate_top2": 0.167,
+      "correct_exact": 0.333
+    },
+    "plurals": {
+      "n": 6,
+      "pair_sum": 1.0,
+      "pair_norm": 1.0,
+      "locate_top1": 0.167,
+      "locate_top2": 1.0,
+      "correct_exact": 1.0
+    },
+    "prepositions": {
+      "n": 6,
+      "pair_sum": 1.0,
+      "pair_norm": 1.0,
+      "locate_top1": 0.0,
+      "locate_top2": 0.167,
+      "correct_exact": 0.167
+    },
+    "pronouns_reflexive": {
+      "n": 5,
+      "pair_sum": 1.0,
+      "pair_norm": 1.0,
+      "locate_top1": 0.0,
+      "locate_top2": 0.6,
+      "correct_exact": 0.6
+    },
+    "reflexive_possessive": {
+      "n": 4,
+      "pair_sum": 1.0,
+      "pair_norm": 1.0,
+      "locate_top1": 0.0,
+      "locate_top2": 0.5,
+      "correct_exact": 0.25
+    },
+    "subordinate_clause_order": {
+      "n": 6,
+      "pair_sum": 1.0,
+      "pair_norm": 1.0,
+      "locate_top1": 0.0,
+      "locate_top2": 0.833,
+      "correct_exact": 0.0
+    },
+    "verb_tense": {
+      "n": 6,
+      "pair_sum": 1.0,
+      "pair_norm": 0.667,
+      "locate_top1": 0.333,
+      "locate_top2": 0.5,
+      "correct_exact": 0.333
+    },
+    "word_choice": {
+      "n": 7,
+      "pair_sum": 1.0,
+      "pair_norm": 1.0,
+      "locate_top1": 0.0,
+      "locate_top2": 0.143,
+      "correct_exact": 0.0
+    },
+    "word_order_v2": {
+      "n": 6,
+      "pair_sum": 1.0,
+      "pair_norm": 1.0,
+      "locate_top1": 0.333,
+      "locate_top2": 1.0,
+      "correct_exact": 0.0
+    }
+  }
+}
